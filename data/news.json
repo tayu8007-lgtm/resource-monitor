@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:38:26.149228+00:00",
+  "updated_at": "2026-12-20T19:33:43.243304+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -115,17 +115,6 @@
           ]
         },
         {
-          "title_original": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power",
-          "title_ja": "中国、米国、そして重要な鉱物を巡る戦い: 戦略的管理、サプライチェーン、地政学的権力",
-          "source_name": "www.inss.org.il",
-          "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd1VBREF5ZkRjUFRqZldmZTBuWTB6M015WlpoQ3AyZzNhNFA3dGdpb1h0X0dzOXI1aTlzUEJCaDVzY2RvWDhLanNpekxVbmJSbnd6S25qRjA4cEE0bjBwSTRQRjc?oc=5",
-          "published_at": "Sat, 19 Dec 2026 22:18:49 GMT",
-          "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
-        },
-        {
           "title_original": "From Panic to Planning on Rare Earths",
           "title_ja": "パニックからレアアースの計画まで",
           "source_name": "Democracy Journal",
@@ -140,6 +129,15 @@
           "source_name": "Crux Investor",
           "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVA4TDNnTjZaak5qOC1EYTFnV0dsT1AyTEk1ZXVKMUFzZmtNWkZZOHBjMHIzV2l1UW5tRFA3Y01ZTF94ZkhMQkJMNDlRRW5sLTBKY3RnUU5keTh3SUdPMnVySFZ2dmNRMFE2aEFpOEhQQUFQLVNVOWdWSXdzNmJrM3lNU3laa0JfNjNGWF9qODFOV2F2UEdjeFhiUG45dm5UOFhEb2hUNA?oc=5",
           "published_at": "Fri, 18 Dec 2026 06:18:39 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Tom Drivas on Appia’s Athabasca Uranium Target and the Rare Earths Market for 2027",
+          "title_ja": "トム・ドリバス氏、アッピアのアサバスカウラン目標と2027年のレアアース市場について語る",
+          "source_name": "InvestorNews",
+          "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWm5Sbk5iekxCWF9raVlHMHl1WXRYb1BWSjZQRFVaQ2FBZXBUSkJ5OTVJM2NJNHlpS1h6UjhoUF9hNU40RVdMU0xrbUJ0czNIOXRzWHJ5TW83Ump4TVNNWXRURUtJTnJ1RW41eW5sTzhwRVZNMDVCQlRRdEQ3bHhDVVdtRWdPOVpLNko1OUNHZDRiMzQ0STR1VjJBNGx4MFpqSzlmUjR1QWRGd3JQdG1nc3pNWG9yXzByZHBTZV81UjllWGpzNXBtVUJ3WVZDZ2JNRm1R?oc=5",
+          "published_at": "Fri, 18 Dec 2026 09:30:19 GMT",
           "lang": "en",
           "tags": []
         }
@@ -185,20 +183,20 @@
           "tags": []
         },
         {
-          "title_original": "War in Ukraine | Global Conflict Tracker",
-          "title_ja": "ウクライナでの戦争 |世界的な紛争追跡者",
-          "source_name": "Council on Foreign Relations",
-          "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzNzUzWFZFa3dRQ094S3NlRzRSbVloSUU5ZGhYSHZBLUYxdTlvdGdaTmN6b09EOGZlYmVTaGRnSFVzbk12T0Z4bDJJTnF6bGI4S1ZaVXhNUDY3cEJweFJVVWZZQ2c4T0NOT3lWVy1BMHFFRGJNdUQ5Rg?oc=5",
-          "published_at": "Fri, 18 Dec 2026 10:00:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
           "title_ja": "ロシア・ウクライナ戦争波及：なぜ黒海で船舶攻撃が急増しているのか",
           "source_name": "Al Jazeera",
           "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmPSAbwBQVVfeXFMUEZGRlpqbzNHVVhtdUY0ZkFxRWtBcWRLQ1JfQ1BwVGlrdmFlYmlwTnlNVkphQ3RJMzA2WWp0dFVqdXJDRW1Hck1FT3QzYkY1azRTeGRMNllneW9RTzFrX3kxM2ktLUwyaXdGUzRVTWJlSkpLOTkxVlVYU04wNEZ0YXNaeGRScHVHQVliTGtMVUVoOWdLX0ZmdmNrUWJfZlZnaDJiRVViWkw5aHFhX1JOMngyWGVXNzRPRTI1SmY?oc=5",
           "published_at": "Sun, 20 Dec 2026 16:56:51 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "ANALYSIS: Drones, Sabotage and Grain – Russia’s Black Sea War at NATO’s Doorstep",
+          "title_ja": "分析：無人機、妨害行為、穀物 – NATOの目前にあるロシアの黒海戦争",
+          "source_name": "Kyiv Post",
+          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Rm5WYjNGbzA5ZWotOWphaGRlNWhJeEhDd3V6S0VMZWNuZU5ZNkpXV2tEaHM5cXk2SWxnZWh5WFNBQmpqand6aG1xSG9QdlRL?oc=5",
+          "published_at": "Sat, 19 Dec 2026 08:20:58 GMT",
           "lang": "en",
           "tags": []
         },
@@ -237,15 +235,6 @@
           "tags": []
         },
         {
-          "title_original": "トランプ大統領 イスラエル首相と中東の紛争解決に向けた計画策定へ",
-          "title_ja": "トランプ大統領 イスラエル首相と中東の紛争解決に向けた計画策定へ",
-          "source_name": "TBS NEWS DIG",
-          "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CbVpIaUY5Vl9uU0NtZ2NwTlRzcHhjM3lQaXROTlJDb191YXl3MmstOFlRT3VGRzVLNnUyLVBDRXoxTzFtY2xzelB4a3Y5MDZOWkVvcjBpZw?oc=5",
-          "published_at": "Sat, 19 Dec 2026 16:25:35 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "貿易統計26年11月－原油輸入価格が中東情勢緊迫化後の最高値に",
           "title_ja": "貿易統計26年11月－原油輸入価格が中東情勢緊迫化後の最高値に",
           "source_name": "ニッセイ基礎研究所",
@@ -253,6 +242,28 @@
           "published_at": "Tue, 15 Dec 2026 15:00:00 GMT",
           "lang": "ja",
           "tags": []
+        },
+        {
+          "title_original": "海運コスト、中東紛争終結まで高止まりへ＝ゴールドマン（ロイター）",
+          "title_ja": "海運コスト、中東紛争終結まで高止まりへ＝ゴールドマン（ロイター）",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuUnZzbWlnTklZM25LM0t6bTNIaG5QR2c4YkFORjlsRk9oQWJ0eDlpWjEybFR1RXZlU1FkMlh5bVR3ZGVjLWpqcVN2b0x2dXJmYTBoMVkzWkptN1U5TVlEZEpxcXRvSEprUnMyQjFMVW1pbTJPajJwamFMUVRrZE0?oc=5",
+          "published_at": "Fri, 18 Dec 2026 05:08:43 GMT",
+          "lang": "ja",
+          "tags": [
+            "海運"
+          ]
+        },
+        {
+          "title_original": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+          "title_ja": "中東の石油パイプライン拡張により、2027年にはホルムズ海峡への依存度が低下する",
+          "source_name": "CNBC",
+          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmxUN3JOSnhVekFjWWdYUXJyYnNSaE1vQlFHaW92TFgwSVVZbFhqRktiZEZ3dnJTNEg2M1o2azREcjFYVHpFZlhuckR2SG1USVA4SkN0RE9ZM3NGT0JYZUhPaGpJbTR5RTU0eHNZNDhSRGc5ZUtvbXZXSDFBZHNmUDdkU25zRHFVeERWNTYyYTV4Q3N5NVlIWU5ZUERpTDVIMS1JVE1R?oc=5",
+          "published_at": "Sun, 20 Dec 2026 12:33:47 GMT",
+          "lang": "en",
+          "tags": [
+            "インフラ"
+          ]
         },
         {
           "title_original": "India widens oil supplier base to over 40 countries as Hormuz crisis exposes energy vulnerability",
@@ -271,15 +282,6 @@
           "published_at": "Sun, 20 Dec 2026 08:22:15 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "Will gas prices keep falling? Experts weigh in - ABC News",
-          "title_ja": "ガソリン価格は下がり続けるのでしょうか？専門家が意見を述べる - ABCニュース",
-          "source_name": "ABC News - Breaking News, Latest News and Videos",
-          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT2pCZXZaTE5Kb1FndUYtNlQyaG14YkV5YXBna2JxaE43bzNvOFozSFhvMm5MZkNPTnFJLVVwMXRGWnotWEZTRkZfYWxCZldsMk45OHpscTBoajVQWHVQU1ZfOTh5R2hFMklMZTYzTDhzTzhPMXVzYWRnUGU1S1l6MlpXNmg4M0XSAYwBQVVfeXFMTVhwb1BidmEwS1JMUWM1c2JXLU15Nld5RHlDdHhFMDhqMDhhdThoZkxpd2tMLUZPSjdESWZGem5sLThDZzdQbE9fc20yVzRzSHNQdWd4TlhuZEVJTGJvZklIc0NtaDVGMzJiNVEzZGsyNVBtd0RueUVtV0REY09uT0oxVHNUMGFhc2JJTTI?oc=5",
-          "published_at": "Sun, 20 Dec 2026 08:17:00 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -292,6 +294,15 @@
           "source_name": "AFPBB News",
           "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04MV9PNkNKWmNoOG9TUGJjbGZ0SmdLY1VJUk5hQ25QZTd1RlpNRDY4aC1JTFBqY0tUS1FTc1FZcGZZbURqNXdRcGNzNXhnLXVpUnfSAVRBVV95cUxNdG1wRzNSWDZRcXpPMFhKMEhmeWxSRVFSVmhncnRjSkhmaDZfYnpYVmZDek0zX09zREVHYXR2S2NDLUJXSnZ6UnRibjNBVlNGTEoyS0s?oc=5",
           "published_at": "Mon, 27 Apr 2026 07:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "ロシアのアフリカ重要拠点・マリで高まる情勢不安…イスラーム過激派の脅威、鉱物資源掌握にも影響か？",
+          "title_ja": "ロシアのアフリカ重要拠点・マリで高まる情勢不安…イスラーム過激派の脅威、鉱物資源掌握にも影響か？",
+          "source_name": "Wedge ONLINE(ウェッジ・オンライン)",
+          "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vbUV0LUlhMXFWSl9zN29EeS0ydzRsZDVPeHFZdUhTdWMtWVI4QUZLSDVMUkNJdTc5NjNGdllhRGhhcXpHdXdOb1kzNDREQ1lOb0R2WGp0NVRpLXFvbmo5ckpzSFRvZnAz?oc=5",
+          "published_at": "Mon, 25 May 2026 07:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -310,15 +321,6 @@
           "source_name": "ジェトロ（日本貿易振興機構）",
           "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ob2xxWGptaFpJeUVnWHJIckpVVmo2U2dUblZxRmpzVXA0TGo1dHJNMTk0dUZqdVI1aGNLR0x5eU1MYWhVQlVuTlRFYlozd2NNWkgzYXN1ZmpNSXdmYnlMOWVvOEtNX09xMHBnNmNsaE5SNGdD?oc=5",
           "published_at": "Tue, 19 Sep 2023 07:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "仏、ニジェールから自国民退避へ 紛争激化の恐れ",
-          "title_ja": "仏、ニジェールから自国民退避へ 紛争激化の恐れ",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oQ2ZsRjZLVktmT0ZCQjBfQTV1eXd1eXpMNkxfTUZJYkVvVkVTQjRXam1aR3JmTFppX1JxaENGS0pFQzZqUmI5OW0wNFlURUkyQzE1N1NHWEFFUllHTzhzLTBYbw?oc=5",
-          "published_at": "Tue, 01 Aug 2023 07:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -529,15 +531,6 @@
           "tags": []
         },
         {
-          "title_original": "What Oil Markets Got Wrong Twice About Hormuz In 2026",
-          "title_ja": "2026年にホルムズに関して石油市場が2度間違えたこと",
-          "source_name": "Forbes",
-          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2wxZjNBS0Z4b1pYbDFpN2haVGpfZ2xPdW82b2NHWWpiOHZKV0d0Sk5udDR3MmQ2VWhDV0lSSmtYZmdWS2syOWlQSkx5YmtFNUl0OXB5M2R4SWtzWXVER0lXZk1OellSbFI5UjI4S0ZUcWdQcDdwc09xbWl2akZzOGhRY254RTVoWVhjQmpxeVFmRHF4eWRMRElNRWFEb3BXNUV2c3ZHVDU2Zw?oc=5",
-          "published_at": "Sun, 20 Dec 2026 16:54:42 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
           "title_ja": "中東の石油パイプライン拡張により、2027年にはホルムズ海峡への依存度が低下する",
           "source_name": "CNBC",
@@ -547,6 +540,15 @@
           "tags": [
             "インフラ"
           ]
+        },
+        {
+          "title_original": "What Oil Markets Got Wrong Twice About Hormuz In 2026",
+          "title_ja": "2026年にホルムズに関して石油市場が2度間違えたこと",
+          "source_name": "Forbes",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2wxZjNBS0Z4b1pYbDFpN2haVGpfZ2xPdW82b2NHWWpiOHZKV0d0Sk5udDR3MmQ2VWhDV0lSSmtYZmdWS2syOWlQSkx5YmtFNUl0OXB5M2R4SWtzWXVER0lXZk1OellSbFI5UjI4S0ZUcWdQcDdwc09xbWl2akZzOGhRY254RTVoWVhjQmpxeVFmRHF4eWRMRElNRWFEb3BXNUV2c3ZHVDU2Zw?oc=5",
+          "published_at": "Sun, 20 Dec 2026 16:54:42 GMT",
+          "lang": "en",
+          "tags": []
         },
         {
           "title_original": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz",
@@ -970,17 +972,6 @@
           ]
         },
         {
-          "title_original": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power",
-          "title_ja": "中国、米国、そして重要な鉱物を巡る戦い: 戦略的管理、サプライチェーン、地政学的権力",
-          "source_name": "www.inss.org.il",
-          "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd1VBREF5ZkRjUFRqZldmZTBuWTB6M015WlpoQ3AyZzNhNFA3dGdpb1h0X0dzOXI1aTlzUEJCaDVzY2RvWDhLanNpekxVbmJSbnd6S25qRjA4cEE0bjBwSTRQRjc?oc=5",
-          "published_at": "Sat, 19 Dec 2026 22:18:49 GMT",
-          "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
-        },
-        {
           "title_original": "How Brazil's Export Threat Puts New US Heavy Rare Earth Supply at Risk",
           "title_ja": "ブラジルの輸出脅威が米国の新たな重レアアース供給をいかに危機にさらしているか",
           "source_name": "Crux Investor",
@@ -995,6 +986,17 @@
           "source_name": "Startup Fortune",
           "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDM4NjdmYmQ2X0FKSUxNb0xDUXAxamlRbGdfVHRoeGg2bVNDanl4ZDdvcGJuM3FOZmJ0ZG9sX0VsQkRScjE3NkVnOThyQmkzRV9xeXlKLWRkTG5oYkIxMWdtMUNzWG9Md3k5MjA1dDhVRTY5WWF4dW53NjVuNFh4X2t2YWctVUdncFE?oc=5",
           "published_at": "Sat, 19 Dec 2026 13:48:06 GMT",
+          "lang": "en",
+          "tags": [
+            "規制・制裁"
+          ]
+        },
+        {
+          "title_original": "US suspended export control rule to secure rare earth supplies from China, says Lutnick",
+          "title_ja": "ラトニック氏、米国は中国からのレアアース供給を確保するため輸出管理規則を一時停止したと語る",
+          "source_name": "联合早报",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHR2anllcy1JZ1RtT0k0NmpzeXo1UWNLdFhJNGc5SklZMnhxVnhZcEM1R2VEQVVrMDVhaXhaS2NoN1E5QndQVXlDeHA4OEdGS290ZVJ2dlAxMmlSbk1TS2pnb0lLUDlnRFlzbDZ4djV3cGtBM29vMW5SRXBqeUNvbmhfOHJIcmgyNTRwNmNvMlBwMGMtcGI3dGNuTE9KbkNFSDh4T0ViNGxOSVphSThBNnRzYkdwT2RCa3c?oc=5",
+          "published_at": "Fri, 18 Dec 2026 00:13:50 GMT",
           "lang": "en",
           "tags": [
             "規制・制裁"
@@ -1019,7 +1021,7 @@
           "title_ja": "世界初の「低濃縮ウラン（LEU）備蓄バンク」を取材",
           "source_name": "INPS Japan",
           "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGFFVzdNMHY5SlpkNnZHeDhPM3RNcmJKbjhWdEd4OHhLZGVLNmRvR1Y5R0RiTEZOanhvVEwyM3Z4VmQ3M284T09NNnVOTHVsNU5nS25NeGpTejhBU0JUZUNrbDNrcURTZ3JHYWpySUpMUUZoVHQtN1FCbEtudmdSdEowelFEeDdYbUgwOQ?oc=5",
-          "published_at": "Thu, 01 Jan 1970 00:00:00 GMT",
+          "published_at": "Sun, 06 Dec 2026 19:10:13 GMT",
           "lang": "ja",
           "tags": []
         },
