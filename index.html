@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Resource, Conflict & Defense Monitor</title>
+  <style>
+    :root {
+      --bg-base: #070b12;
+      --bg-panel: #0d1320;
+      --bg-card: #131b2c;
+      --bg-hover: #1a253b;
+      --border: #24324a;
+      --text-main: #e2e8f0;
+      --text-sub: #94a3b8;
+      --text-muted: #64748b;
+      --accent: #38bdf8;
+      --warn: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif;
+      background: var(--bg-base); color: var(--text-main);
+      height: 100vh; display: flex; flex-direction: column; overflow: hidden; font-size: 13px;
+    }
+    header {
+      height: 52px; background: var(--bg-panel); border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; padding: 0 14px; gap: 10px; flex-shrink: 0;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; white-space: nowrap; }
+    .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 8px #ef4444; }
+    .header-meta { display: flex; gap: 8px; font-size: 11px; color: var(--text-sub); align-items: center; }
+    .badge { padding: 3px 8px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); white-space: nowrap; }
+    .ctrl-inline {
+      background: var(--bg-card); border: 1px solid var(--border); color: var(--text-main);
+      border-radius: 6px; padding: 4px 8px; font-size: 11px; cursor: pointer;
+    }
+    .ctrl-inline.active { border-color: #22c55e; color: #86efac; }
+
+    main { flex: 1; display: grid; grid-template-columns: 250px 1fr 410px; min-height: 0; }
+    .left-panel, .right-panel {
+      background: var(--bg-panel); overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .left-panel { border-right: 1px solid var(--border); }
+    .right-panel { border-left: 1px solid var(--border); }
+    .section-title { font-size: 11px; font-weight: 700; color: var(--text-sub); margin-bottom: 6px; display: flex; justify-content: space-between; }
+
+    .layer-list, .node-list { display: flex; flex-direction: column; gap: 5px; }
+    .layer-btn, .node-item {
+      padding: 7px 9px; border-radius: 6px; background: var(--bg-card); border: 1px solid var(--border);
+      color: var(--text-main); cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 12px;
+    }
+    .layer-btn.inactive { opacity: 0.4; }
+    .node-item.active { border-color: var(--accent); background: #16243a; }
+    .dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+
+    .map-container { position: relative; background: radial-gradient(circle at center, #0f1b2e 0%, #060a10 100%); overflow: hidden; }
+    #map-svg { width: 100%; height: 100%; display: block; cursor: grab; }
+    .country { fill: #1a273b; stroke: #334966; stroke-width: 0.55; }
+    .country:hover { fill: #263a57; }
+    .marker-group { cursor: pointer; }
+    .label-text { font-size: 10px; fill: #f1f5f9; paint-order: stroke; stroke: #070b12; stroke-width: 3px; pointer-events: none; }
+
+    .tab-row { display: flex; gap: 6px; margin-bottom: 8px; }
+    .tab-btn {
+      flex: 1; padding: 6px 8px; font-size: 11px; border-radius: 5px;
+      background: var(--bg-card); border: 1px solid var(--border); color: var(--text-sub); cursor: pointer;
+    }
+    .tab-btn.active { background: #16243a; border-color: var(--accent); color: var(--text-main); font-weight: 700; }
+
+    .card {
+      display: block; text-decoration: none; color: inherit;
+      padding: 9px 10px; border-radius: 6px; background: var(--bg-card); border: 1px solid var(--border);
+    }
+    .card:hover { border-color: var(--accent); background: var(--bg-hover); }
+    .meta { display: flex; justify-content: space-between; font-size: 10px; color: var(--text-muted); margin-bottom: 4px; gap: 6px; }
+    .source { color: var(--accent); font-weight: 600; }
+    .title { font-size: 12px; line-height: 1.45; }
+    .orig { font-size: 10px; color: var(--text-muted); margin-top: 3px; }
+    .spec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-top: 6px; font-size: 11px; }
+    .spec-box { background: #0f1623; border: 1px solid #1e293b; border-radius: 4px; padding: 4px 6px; }
+    .unknown { color: #fcd34d; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="brand-dot"></span>
+    <span>GLOBAL RESOURCE, CONFLICT & DEFENSE MONITOR</span>
+  </div>
+  <div class="header-meta">
+    <span class="badge" id="news-updated">JSON更新: --</span>
+    <button class="ctrl-inline active" id="btn-auto">自動更新: ON</button>
+    <span class="badge" id="countdown">15:00</span>
+    <button class="ctrl-inline" id="btn-reload">↻ 再読込</button>
+  </div>
+</header>
+
+<main>
+  <aside class="left-panel">
+    <div>
+      <div class="section-title">レイヤー</div>
+      <div class="layer-list" id="layer-list"></div>
+    </div>
+    <div>
+      <div class="section-title">拠点一覧</div>
+      <div class="node-list" id="node-list"></div>
+    </div>
+  </aside>
+
+  <section class="map-container">
+    <svg id="map-svg" viewBox="0 0 1000 520">
+      <g id="map-root">
+        <g id="countries-layer"></g>
+        <g id="markers-layer"></g>
+      </g>
+    </svg>
+  </section>
+
+  <aside class="right-panel">
+    <div class="tab-row">
+      <button class="tab-btn active" id="tab-local">地域ニュース</button>
+      <button class="tab-btn" id="tab-war">戦争・紛争</button>
+      <button class="tab-btn" id="tab-weapons">兵器・装備（一次資料）</button>
+    </div>
+    <div id="panel-body" style="display:flex; flex-direction:column; gap:7px;"></div>
+  </aside>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/d3-array@3/dist/d3-array.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-geo@3/dist/d3-geo.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script>
+  const CATEGORIES = {
+    conflict: { label: "紛争・戦争", color: "#ef4444" },
+    choke:    { label: "チョークポイント", color: "#f59e0b" },
+    energy:   { label: "エネルギー", color: "#eab308" },
+    mineral:  { label: "重要鉱物", color: "#06b6d4" },
+    metal:    { label: "貴金属", color: "#a855f7" },
+    food:     { label: "食糧", color: "#22c55e" }
+  };
+
+  const MONITOR_DATA = [
+    { id: "c1", name: "ウクライナ東部・南部", cat: "conflict", lat: 48.0, lon: 37.5 },
+    { id: "c2", name: "中東・レバント周辺", cat: "conflict", lat: 31.8, lon: 35.2 },
+    { id: "c3", name: "サヘル地域（マリ・ニジェール等）", cat: "conflict", lat: 14.5, lon: 2.0 },
+    { id: "c4", name: "コンゴ民主共和国東部", cat: "conflict", lat: -1.6, lon: 29.2 },
+    { id: "c5", name: "台湾海峡", cat: "conflict", lat: 24.5, lon: 119.5 },
+    { id: "k1", name: "ホルムズ海峡", cat: "choke", lat: 26.5, lon: 56.2 },
+    { id: "k2", name: "バブ・エル・マンデブ海峡（紅海）", cat: "choke", lat: 12.6, lon: 43.3 },
+    { id: "k3", name: "マラッカ海峡", cat: "choke", lat: 2.5, lon: 101.5 },
+    { id: "k4", name: "パナマ運河", cat: "choke", lat: 9.1, lon: -79.7 },
+    { id: "k5", name: "ボスポラス海峡", cat: "choke", lat: 41.1, lon: 29.0 },
+    { id: "m1", name: "チリ北部・アタカマ", cat: "mineral", lat: -23.5, lon: -68.5 },
+    { id: "m3", name: "中国・内モンゴル", cat: "mineral", lat: 41.8, lon: 110.0 },
+    { id: "e4", name: "カザフスタン", cat: "energy", lat: 45.0, lon: 67.0 }
+  ];
+
+  const activeLayers = new Set(Object.keys(CATEGORIES));
+  let selectedId = "k1";
+  let currentTab = "local";
+  let newsData = null;
+  let weaponsData = null;
+  let autoRefresh = true;
+  let remaining = 900;
+
+  const projection = (window.d3 && d3.geoNaturalEarth1)
+    ? d3.geoNaturalEarth1().scale(185).translate([500, 265]) : null;
+  const pathGen = projection ? d3.geoPath(projection) : null;
+
+  async function loadMap() {
+    if (!pathGen || !window.topojson) return;
+    const res = await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json");
+    const topo = await res.json();
+    const geo = topojson.feature(topo, topo.objects.countries);
+    const layer = document.getElementById("countries-layer");
+    layer.innerHTML = "";
+    geo.features.forEach(f => {
+      const d = pathGen(f);
+      if (!d) return;
+      const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      p.setAttribute("d", d);
+      p.setAttribute("class", "country");
+      layer.appendChild(p);
+    });
+  }
+
+  async function fetchJsonData() {
+    const ts = Date.now();
+    try {
+      const r = await fetch(`./data/news.json?t=${ts}`, { cache: "no-store" });
+      if (r.ok) {
+        newsData = await r.json();
+        document.getElementById("news-updated").textContent = `JSON更新: ${new Date(newsData.updated_at).toLocaleTimeString("ja-JP")}`;
+      }
+    } catch (_) {}
+    try {
+      const r = await fetch(`./data/weapons.json?t=${ts}`, { cache: "no-store" });
+      if (r.ok) weaponsData = await r.json();
+    } catch (_) {}
+    renderRightPanel();
+  }
+
+  function renderMarkers() {
+    const layer = document.getElementById("markers-layer");
+    layer.innerHTML = "";
+    MONITOR_DATA.filter(d => activeLayers.has(d.cat)).forEach(item => {
+      const pt = projection ? projection([item.lon, item.lat]) : [500, 260];
+      if (!pt) return;
+      const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+      g.setAttribute("class", "marker-group");
+      g.setAttribute("transform", `translate(${pt[0]}, ${pt[1]})`);
+      g.onclick = () => { selectedId = item.id; currentTab = "local"; syncTabs(); renderAll(); };
+      const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      c.setAttribute("r", item.id === selectedId ? 7.5 : 5.5);
+      c.setAttribute("fill", CATEGORIES[item.cat].color);
+      c.setAttribute("stroke", item.id === selectedId ? "#fff" : "#070b12");
+      c.setAttribute("stroke-width", 1.5);
+      g.appendChild(c);
+      const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      t.setAttribute("class", "label-text");
+      t.setAttribute("y", -10);
+      t.setAttribute("text-anchor", "middle");
+      t.textContent = item.name;
+      g.appendChild(t);
+      layer.appendChild(g);
+    });
+  }
+
+  function renderNewsCards(items) {
+    const body = document.getElementById("panel-body");
+    if (!items || !items.length) {
+      body.innerHTML = `<div class="card">該当ニュースがまだありません（data/news.jsonを確認してください）。</div>`;
+      return;
+    }
+    body.innerHTML = items.map(a => {
+      const ja = a.title_ja || a.title_original;
+      const showOrig = a.title_ja && a.title_original && a.title_ja !== a.title_original;
+      return `
+        <a class="card" href="${a.source_url}" target="_blank" rel="noopener noreferrer">
+          <div class="meta">
+            <span class="source">出典: ${a.source_name || "不明"}</span>
+            <span>${a.published_at || ""}</span>
+          </div>
+          <div class="title">${ja}</div>
+          ${showOrig ? `<div class="orig">原文: ${a.title_original}</div>` : ""}
+        </a>
+      `;
+    }).join("");
+  }
+
+  function renderWeapons() {
+    const body = document.getElementById("panel-body");
+    if (!weaponsData || !Array.isArray(weaponsData.items)) {
+      body.innerHTML = `<div class="card">data/weapons.json を読み込めませんでした。</div>`;
+      return;
+    }
+    const policy = `<div class="card" style="border-color:var(--warn);font-size:11px;color:#fcd34d;">${weaponsData.policy}</div>`;
+    const cards = weaponsData.items.map(w => {
+      const specs = Object.entries(w.specs || {}).map(([k, v]) => {
+        const cls = String(v).includes("不明") ? "unknown" : "";
+        return `<div class="spec-box"><div style="color:var(--text-muted);font-size:9px;">${k}</div><div class="${cls}">${v}</div></div>`;
+      }).join("");
+      return `
+        <div class="card">
+          <div class="meta"><span class="source">${w.country} / ${w.category}</span></div>
+          <div class="title" style="font-weight:700;">${w.name}</div>
+          <div class="spec-grid">${specs}</div>
+          <div class="orig" style="margin-top:6px;">
+            一次資料: <a href="${w.primary_source.url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">${w.primary_source.title}</a>
+          </div>
+        </div>
+      `;
+    }).join("");
+    body.innerHTML = policy + cards;
+  }
+
+  function renderRightPanel() {
+    if (currentTab === "weapons") return renderWeapons();
+    const feeds = newsData?.feeds || {};
+    if (currentTab === "war") {
+      return renderNewsCards(feeds.global_conflict?.items || []);
+    }
+    const localItems = feeds[selectedId]?.items || feeds.global_resources?.items || [];
+    renderNewsCards(localItems);
+  }
+
+  function renderLeft() {
+    const ll = document.getElementById("layer-list");
+    ll.innerHTML = Object.entries(CATEGORIES).map(([k, v]) => `
+      <button class="layer-btn ${activeLayers.has(k) ? "" : "inactive"}" onclick="toggleLayer('${k}')">
+        <span style="display:flex;align-items:center;gap:7px;"><span class="dot" style="background:${v.color}"></span>${v.label}</span>
+      </button>
+    `).join("");
+
+    const nl = document.getElementById("node-list");
+    nl.innerHTML = MONITOR_DATA.filter(d => activeLayers.has(d.cat)).map(d => `
+      <div class="node-item ${d.id === selectedId ? "active" : ""}" onclick="selectNode('${d.id}')">
+        <span>${d.name}</span>
+      </div>
+    `).join("");
+  }
+
+  window.toggleLayer = (k) => { activeLayers.has(k) ? activeLayers.delete(k) : activeLayers.add(k); renderAll(); };
+  window.selectNode = (id) => { selectedId = id; currentTab = "local"; syncTabs(); renderAll(); };
+
+  function syncTabs() {
+    document.getElementById("tab-local").classList.toggle("active", currentTab === "local");
+    document.getElementById("tab-war").classList.toggle("active", currentTab === "war");
+    document.getElementById("tab-weapons").classList.toggle("active", currentTab === "weapons");
+  }
+
+  document.getElementById("tab-local").onclick = () => { currentTab = "local"; syncTabs(); renderRightPanel(); };
+  document.getElementById("tab-war").onclick = () => { currentTab = "war"; syncTabs(); renderRightPanel(); };
+  document.getElementById("tab-weapons").onclick = () => { currentTab = "weapons"; syncTabs(); renderRightPanel(); };
+  document.getElementById("btn-reload").onclick = () => { remaining = 900; fetchJsonData(); };
+  document.getElementById("btn-auto").onclick = (e) => {
+    autoRefresh = !autoRefresh;
+    e.target.textContent = `自動更新: ${autoRefresh ? "ON" : "OFF"}`;
+    e.target.classList.toggle("active", autoRefresh);
+  };
+
+  setInterval(() => {
+    if (!autoRefresh) return;
+    remaining -= 1;
+    if (remaining <= 0) { remaining = 900; fetchJsonData(); }
+    const m = String(Math.floor(remaining / 60)).padStart(2, "0");
+    const s = String(remaining % 60).padStart(2, "0");
+    document.getElementById("countdown").textContent = `${m}:${s}`;
+  }, 1000);
+
+  function renderAll() { renderLeft(); renderMarkers(); renderRightPanel(); }
+  renderAll();
+  loadMap();
+  fetchJsonData();
+</script>
+</body>
+</html>
