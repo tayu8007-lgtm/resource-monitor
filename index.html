@@ -172,19 +172,21 @@
 
   async function loadMap() {
     if (!pathGen || !window.topojson) return;
-    const res = await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json");
-    const topo = await res.json();
-    const geo = topojson.feature(topo, topo.objects.countries);
-    const layer = document.getElementById("countries-layer");
-    layer.innerHTML = "";
-    geo.features.forEach(f => {
-      const d = pathGen(f);
-      if (!d) return;
-      const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
-      p.setAttribute("d", d);
-      p.setAttribute("class", "country");
-      layer.appendChild(p);
-    });
+    try {
+      const res = await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json");
+      const topo = await res.json();
+      const geo = topojson.feature(topo, topo.objects.countries);
+      const layer = document.getElementById("countries-layer");
+      layer.innerHTML = "";
+      geo.features.forEach(f => {
+        const d = pathGen(f);
+        if (!d) return;
+        const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+        p.setAttribute("d", d);
+        p.setAttribute("class", "country");
+        layer.appendChild(p);
+      });
+    } catch (_) {}
   }
 
   async function fetchJsonData() {
@@ -193,7 +195,9 @@
       const r = await fetch(`./data/news.json?t=${ts}`, { cache: "no-store" });
       if (r.ok) {
         newsData = await r.json();
-        document.getElementById("news-updated").textContent = `JSON更新: ${new Date(newsData.updated_at).toLocaleTimeString("ja-JP")}`;
+        const dt = new Date(newsData.updated_at);
+        document.getElementById("news-updated").textContent =
+          `JSON更新: ${Number.isNaN(dt.getTime()) ? "--" : dt.toLocaleTimeString("ja-JP")}`;
       }
     } catch (_) {}
     try {
@@ -346,3 +350,24 @@
   document.getElementById("tab-deploy").onclick = () => { currentTab = "deploy"; syncTabs(); renderRightPanel(); };
   document.getElementById("btn-reload").onclick = () => { remaining = 900; fetchJsonData(); };
   document.getElementById("btn-auto").onclick = (e) => {
+    autoRefresh = !autoRefresh;
+    e.target.textContent = `自動更新: ${autoRefresh ? "ON" : "OFF"}`;
+    e.target.classList.toggle("active", autoRefresh);
+  };
+
+  setInterval(() => {
+    if (!autoRefresh) return;
+    remaining -= 1;
+    if (remaining <= 0) { remaining = 900; fetchJsonData(); }
+    const m = String(Math.floor(remaining / 60)).padStart(2, "0");
+    const s = String(remaining % 60).padStart(2, "0");
+    document.getElementById("countdown").textContent = `${m}:${s}`;
+  }, 1000);
+
+  function renderAll() { renderLeft(); renderMarkers(); renderRightPanel(); }
+  renderAll();
+  loadMap();
+  fetchJsonData();
+</script>
+</body>
+</html>
