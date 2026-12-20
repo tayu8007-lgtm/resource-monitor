@@ -1,7 +1,190 @@
 {
   "updated_at": "2026-12-20T00:00:00Z",
   "verified_date": "2026-12",
-  "policy": "重要インフラは公開一次・準一次資料（EIA / IEA / IAEA / GEM / TSO）で確認できる枠組みのみ記載。個別変電所座標や秘匿稼働率は「不明」。",
+  "policy": "重要インフラ・港湾取扱量は公開一次/準一次資料（EIA / IEA / IAEA / GEM / TSO / 港湾統計）を記載。統計年次が明記されていない数値や秘匿稼働率は「不明」。",
+  "grid_lines": [
+    {
+      "id": "gl-ua-eu",
+      "node_id": "c1",
+      "name": "ウクライナ〜EU（ENTSO-E）連系回廊",
+      "status": "電力融通・復旧監視中",
+      "source_title": "ENTSO-E Transparency Platform",
+      "source_url": "https://transparency.entsoe.eu/",
+      "coords": [[30.52, 50.45], [24.03, 49.84], [19.94, 50.06], [14.42, 50.08]]
+    },
+    {
+      "id": "gl-nordic-eu",
+      "node_id": "k5",
+      "name": "北欧・バルト〜大陸欧州 HVDC 回廊",
+      "status": "海底ケーブル監視強化中",
+      "source_title": "ENTSO-E",
+      "source_url": "https://www.entsoe.eu/",
+      "coords": [[10.75, 59.91], [11.97, 57.71], [13.40, 52.52], [4.90, 52.37]]
+    },
+    {
+      "id": "gl-gcc-grid",
+      "node_id": "k1",
+      "name": "GCCIA 湾岸諸国連系送電網（枠組み）",
+      "status": "系統連系監視対象",
+      "source_title": "U.S. EIA Country Analysis",
+      "source_url": "https://www.eia.gov/international/overview/country/SAU",
+      "coords": [[51.55, 25.93], [50.55, 26.22], [49.68, 25.94], [47.98, 29.38]]
+    },
+    {
+      "id": "gl-inga-drc",
+      "node_id": "c4",
+      "name": "インガ水力〜東部送電回廊（概念枠組み）",
+      "status": "インフラ脆弱・分断リスク",
+      "source_title": "UN OCHA DRC",
+      "source_url": "https://reports.unocha.org/en/country/drc/",
+      "coords": [[13.62, -5.53], [21.0, -4.5], [29.22, -1.67]]
+    }
+  ],
+  "ports": [
+    {
+      "id": "port-shanghai",
+      "node_id": "c5",
+      "name": "上海港",
+      "country": "中国",
+      "lat": 31.23,
+      "lon": 121.49,
+      "cargo_teu": "55.06M TEU（2025年統計）",
+      "cargo_weight": "不明（コンテナ統計中心）",
+      "role": "世界最大級コンテナハブ",
+      "source_title": "Container Port Throughput Compilation",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_busiest_container_ports"
+    },
+    {
+      "id": "port-singapore",
+      "node_id": "k3",
+      "name": "シンガポール港",
+      "country": "シンガポール",
+      "lat": 1.26,
+      "lon": 103.84,
+      "cargo_teu": "44.66M TEU（2025年統計）",
+      "cargo_weight": "不明（総トン数指標あり）",
+      "role": "マラッカ海峡トランシップ・燃料補給中枢",
+      "source_title": "Primo Nautic / MPA",
+      "source_url": "https://primonautic.com/blog/busiest-ports-in-the-world-top-10-by-container-volume"
+    },
+    {
+      "id": "port-ningbo",
+      "node_id": "c5",
+      "name": "寧波舟山港",
+      "country": "中国",
+      "lat": 29.87,
+      "lon": 121.55,
+      "cargo_teu": "43.87M TEU（2025年統計）",
+      "cargo_weight": "約1.4B tonnes（2025年統計）",
+      "role": "総貨物重量・鉄鉱石/エネルギー取扱中枢",
+      "source_title": "Container Port Throughput Compilation",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_busiest_container_ports"
+    },
+    {
+      "id": "port-shenzhen",
+      "node_id": "c5",
+      "name": "深圳港",
+      "country": "中国",
+      "lat": 22.5,
+      "lon": 113.88,
+      "cargo_teu": "35.41M TEU（2025年統計）",
+      "cargo_weight": "不明",
+      "role": "珠江デルタ輸出ハブ",
+      "source_title": "Container Port Throughput Compilation",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_busiest_container_ports"
+    },
+    {
+      "id": "port-busan",
+      "node_id": "c5",
+      "name": "釜山港",
+      "country": "韓国",
+      "lat": 35.1,
+      "lon": 129.04,
+      "cargo_teu": "24.88M TEU（2025年統計）",
+      "cargo_weight": "不明",
+      "role": "北東アジア中継港",
+      "source_title": "Container Port Throughput Compilation",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_busiest_container_ports"
+    },
+    {
+      "id": "port-jebel-ali",
+      "node_id": "k1",
+      "name": "ジュベル・アリ港（ドバイ）",
+      "country": "UAE",
+      "lat": 25.01,
+      "lon": 55.06,
+      "cargo_teu": "15.55M TEU（2025年統計）",
+      "cargo_weight": "不明",
+      "role": "ペルシャ湾・ホルムズ海峡圏の物流拠点",
+      "source_title": "Container Port Throughput Compilation",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_busiest_container_ports"
+    },
+    {
+      "id": "port-klang",
+      "node_id": "k3",
+      "name": "ポート・クラン",
+      "country": "マレーシア",
+      "lat": 3.0,
+      "lon": 101.39,
+      "cargo_teu": "15.14M TEU（2025年統計）",
+      "cargo_weight": "不明",
+      "role": "マラッカ海峡ゲートウェイ",
+      "source_title": "Container Port Throughput Compilation",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_busiest_container_ports"
+    },
+    {
+      "id": "port-rotterdam",
+      "node_id": "k5",
+      "name": "ロッテルダム港",
+      "country": "オランダ",
+      "lat": 51.9,
+      "lon": 4.48,
+      "cargo_teu": "14.25M TEU（2025年統計）",
+      "cargo_weight": "不明",
+      "role": "欧州最大のエネルギー・コンテナ港",
+      "source_title": "Container Port Throughput Compilation",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_busiest_container_ports"
+    },
+    {
+      "id": "port-antwerp",
+      "node_id": "k5",
+      "name": "アントワープ・ブルージュ港",
+      "country": "ベルギー",
+      "lat": 51.24,
+      "lon": 4.4,
+      "cargo_teu": "13.63M TEU（2025年統計）",
+      "cargo_weight": "不明",
+      "role": "化学・コンテナ物流ハブ",
+      "source_title": "Container Port Throughput Compilation",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_busiest_container_ports"
+    },
+    {
+      "id": "port-tangier",
+      "node_id": "k2",
+      "name": "タンジェール・メッド港",
+      "country": "モロッコ",
+      "lat": 35.89,
+      "lon": -5.5,
+      "cargo_teu": "11.11M TEU（2025年統計）",
+      "cargo_weight": "不明",
+      "role": "ジブラルタル海峡・地中海トランシップ",
+      "source_title": "Container Port Throughput Compilation",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_busiest_container_ports"
+    },
+    {
+      "id": "port-la",
+      "node_id": "k4",
+      "name": "ロサンゼルス港",
+      "country": "米国",
+      "lat": 33.74,
+      "lon": -118.27,
+      "cargo_teu": "10.24M TEU（2025年統計）",
+      "cargo_weight": "不明",
+      "role": "米西岸・太平洋航路の主力港",
+      "source_title": "Container Port Throughput Compilation",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_busiest_container_ports"
+    }
+  ],
   "items": [
     {
       "id": "inf-lng-qa",
@@ -12,7 +195,7 @@
       "name": "ラス・ラファン LNG 複合施設",
       "lat": 25.93,
       "lon": 51.55,
-      "capacity": "世界最大級の液化・輸出拠点（詳細拡張枠は時期により変動）",
+      "capacity": "世界最大級の液化・輸出拠点",
       "status": "稼働（ホルムズ海峡リスク監視対象）",
       "source_title": "U.S. EIA Country Analysis: Qatar",
       "source_url": "https://www.eia.gov/international/overview/country/QAT"
@@ -37,7 +220,7 @@
       "type": "lng",
       "type_label": "LNG基地",
       "country": "米国",
-      "name": "メキシコ湾岸 LNG 輸出ターミナル群（サビーネ・パス等）",
+      "name": "メキシコ湾岸 LNG 輸出ターミナル群",
       "lat": 29.74,
       "lon": -93.87,
       "capacity": "対欧・対アジア LNG 供給の中核",
@@ -55,7 +238,7 @@
       "lat": 24.28,
       "lon": 120.49,
       "capacity": "電力・半導体向けガス供給の生命線",
-      "status": "稼働（海上輸送途絶リスク監視）",
+      "status": "稼働",
       "source_title": "Global Energy Monitor - Gas Tracker",
       "source_url": "https://globalenergymonitor.org/projects/global-gas-infrastructure-tracker/"
     },
@@ -86,20 +269,6 @@
       "status": "安全・系統監視下",
       "source_title": "IAEA PRIS",
       "source_url": "https://pris.iaea.org/"
-    },
-    {
-      "id": "inf-grid-eu",
-      "node_id": "k5",
-      "type": "grid",
-      "type_label": "送電網・連系",
-      "country": "北欧・バルト・欧州",
-      "name": "海底HVDC電力ケーブル・北海エネルギー回廊",
-      "lat": 57.7,
-      "lon": 11.9,
-      "capacity": "不明（インフラ防護・保守情報に制限あり）",
-      "status": "監視強化中",
-      "source_title": "ENTSO-E",
-      "source_url": "https://www.entsoe.eu/"
     }
   ]
 }
