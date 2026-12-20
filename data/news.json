@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:24:33.231735+00:00",
+  "updated_at": "2026-12-20T13:44:57.987747+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -64,7 +64,7 @@
         },
         {
           "title_original": "How Russia’s Shadow War Undermines the Trump Administration’s Goals in Europe",
-          "title_ja": "ロシアの「影の戦争」がトランプ政権の欧州目標をいかに損なうか",
+          "title_ja": "ロシアの影の戦争がヨーロッパにおけるトランプ政権の目標をいかに損なうか",
           "source_name": "Carnegie Endowment for International Peace",
           "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWtRUGZSR0JEMkdRaXB3RXQ3U1lDanJ2THdHdDFWU2FkcFJFNjM4SG9sN3huLW9ZMC03a3I3WHNOOF9WaGdlUzh3enpld25yRDlvTGQ5V1dYdmVMQWh5RnY2SzFWNEN1UmhWUERDejRFRTd0UWFWRkpHV2FlZTYtQU55Tzk5UWJFNmNQZnpQTlI0bjF1aHo4TnN0Z0d5R2RaOXVzUXZmdHA2dkpuaU9wWV9wUmRlSzFLRVJHMV9law?oc=5",
           "published_at": "Sat, 19 Dec 2026 01:08:26 GMT",
@@ -158,6 +158,15 @@
           "tags": []
         },
         {
+          "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月20日の動き）",
+          "title_ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月20日の動き）",
+          "source_name": "NHKニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzSVpGSjc1c21QVk9aeEhfakJGNE45VFhuSGlQWTdLVjJwY1VsaGtROEdCd2d2M3JMX29SbjkyNV8wSlF1VGpfTnUybzZYb250T2lSR2RtYkQtWUFRdVJV?oc=5",
+          "published_at": "Sun, 20 Dec 2026 13:30:12 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "プーチン氏に伝えられる戦況、実態より「楽観的」 CIA長官が見解",
           "title_ja": "プーチン氏に伝えられる戦況、実態より「楽観的」 CIA長官が見解",
           "source_name": "CNN.co.jp",
@@ -172,15 +181,6 @@
           "source_name": "BBC",
           "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54eDgxaWdhNUhxamdzY0tSWFFMc09BUXhuT0czZW42VXpVbk9TUW5xVnVzSjJHTldhVVdoSmptLWt4UnNnRFhlMlRxUkhXWEJ0NTZJdzJfZDYxTlk3SmpRUNIBZkFVX3lxTE9hYmROcFBtQ2Ruek1ZNDhxaXBEZ3hCeHlGbGhlQkE5TTFHMnVjMnZmRWExeXdQbTNnSjhxVk9PbE1NN3ladFVKcFpZaVZ0LTZRbG9BY2R3WGluNXdEMjBNRzR2cUF1dw?oc=5",
           "published_at": "Sat, 19 Dec 2026 02:59:02 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "【27年のロシア・ウクライナ戦争】終結の鍵を握るのはプーチン大統領、AI×ドローンで戦争の性格そのものが変わりつつある",
-          "title_ja": "【27年のロシア・ウクライナ戦争】終結の鍵を握るのはプーチン大統領、AI×ドローンで戦争の性格そのものが変わりつつある",
-          "source_name": "ダイヤモンド・オンライン",
-          "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uMWRXQXNJbnRpcE1nQl9URXIzQVdad01jX0pNczJJY2FjRHUxVHhYMXlFcW44UnltSFNKRDlHMGQtLUwwLVpXcS1ydTk?oc=5",
-          "published_at": "Thu, 17 Dec 2026 19:50:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -325,6 +325,15 @@
           "tags": []
         },
         {
+          "title_original": "How Nigeria is reaping the bitter fruit of Mali, Burkina Faso, Niger’s exit from ECOWAS",
+          "title_ja": "ナイジェリアはマリ、ブルキナファソ、ニジェールのECOWAS離脱の苦い果実をどのようにして刈り取っているのか",
+          "source_name": "Business News Nigeria",
+          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3BWMm4wMDdUMTNnVXhWNkI4S2ZnZnpMdFpDc21Vemp2UjZZT3AzNkhyNDFzaERmUUl3dHlNZ1dOTnBaZFJsSEFnYXV3enBna2o4Nk93OV94WE1hWE1VYzBTNFBMN0Ezd25iUWROVHR6UlJ4NWI3WkNPRzFBUE5EdERqeFFGMEZnTjYwNGRqQndxSm83RW1XR2lRaVFuald2VExlNzFjdVRpNWF6ZW0tY3pTa2pDa0JZV0RoSEVn?oc=5",
+          "published_at": "Sun, 20 Dec 2026 02:49:32 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
           "title_ja": "ニジェールから追放された数千人のアラブ遊牧民がナイジェリアに避難",
           "source_name": "Al Jazeera",
@@ -343,15 +352,6 @@
           "tags": [
             "規制・制裁"
           ]
-        },
-        {
-          "title_original": "Italy’s Strategic Foothold in Niger After the Western Withdrawal",
-          "title_ja": "西側諸国の撤退後、ニジェールにおけるイタリアの戦略的拠点",
-          "source_name": "https://debuglies.com",
-          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSFJpbkVpOUpqSTZPVGxzQzZGaE8wUC11aUQ5TkNXVEFYSFl0TmJCS1AtQ2FvdWdTTDN4UGhpQm5fdE5tc0haTFRWR21zSWpXNDJ1NmVXZHZJRklBWDdLN2g0QnctVXdEN3lGY0Jnbzg5R3JIaVVTZnE5WXZ1b29FeWdteG83UnQyNmp3M05vT05mVEhheXRwal83UGpiUQ?oc=5",
-          "published_at": "Sat, 19 Dec 2026 15:04:14 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -413,11 +413,11 @@
           "tags": []
         },
         {
-          "title_original": "Ebola Outbreak: Current Situation",
-          "title_ja": "エボラ出血熱の流行：現在の状況",
-          "source_name": "Centers for Disease Control and Prevention | CDC (.gov)",
-          "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xb2M3MTlzZjZoNFc5QlFXTkhpcDIxTFBQc050QnBtQkQwczJnM2daRUZGQzFfcl80RmZGYy1qLXRXeUF0Y1hmejlfemVQVk5uNldZclZscUpiQ1hSX1FsdXB1MG4?oc=5",
-          "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "title_original": "WHO chief visits region hit hard by Ebola and conflict in DR Congo",
+          "title_ja": "WHO事務局長、エボラ出血熱とコンゴ民主共和国の紛争で大きな被害を受けた地域を訪問",
+          "source_name": "联合早报",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT2xrbjk3SzR4Y1g5aXNPMnFhRVhmT3VCX1llUENJUjR2NWttNmtzSldEdFFMbXhrbEtnaEJ1TW56WWFXSDQ4b0I4Mi1TYWpiNjdvLXlWSW9EUVFmSVRjUmxZMXNZS3ppVHZuVi02ckpBc0JIVUVFZGpSdzBab213X2JadzRQclg2M0JMRmRiS1RUTWtTaEt2TFhSVkVEdENNblE?oc=5",
+          "published_at": "Sun, 20 Dec 2026 13:24:43 GMT",
           "lang": "en",
           "tags": []
         }
@@ -427,8 +427,8 @@
       "label": "台湾海峡",
       "items": [
         {
-          "title_original": "中国が台湾海峡で軍事演習 実弾射撃で船舶航行禁止（2026年7月23日掲載）｜日テレNEWS NNN",
-          "title_ja": "中国が台湾海峡で軍事演習 実弾射撃で船舶航行禁止（2026年7月23日掲載）｜日テレNEWS NNN",
+          "title_original": "中国が台湾海峡で軍事演習 実弾射撃で船舶航行禁止（2026年7月23日掲載）",
+          "title_ja": "中国が台湾海峡で軍事演習 実弾射撃で船舶航行禁止（2026年7月23日掲載）",
           "source_name": "日テレNEWS NNN",
           "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUd3UzhzQjlJTWdWMHgzOXBXZ2poVGJmNC1kUFF2OGhSd1NQc2RzRnpSbWNZSnk2YXZhWDlsanFOb3RhNEJsWjluX3hGLS1jZ1V4VEFTM2ZSOVYzZS1KUTMtTFgzVkpXMGtRM284OW52aUY1WVEyNXhRZ1d1VkhoNlJQbGY?oc=5",
           "published_at": "Thu, 23 Jul 2026 07:00:00 GMT",
@@ -463,6 +463,15 @@
           "tags": []
         },
         {
+          "title_original": "Taiwan Strait stability vital to India's interests: Taiwan envoy",
+          "title_ja": "台湾海峡の安定はインドの国益にとって極めて重要：台湾特使",
+          "source_name": "Focus Taiwan",
+          "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CMUR6QW5JUnVvLU80aWFEaVd4UjUzcExINXZROWFlVjN5Rmw0QW1DZkpTQ1Zoc0lVZmZTMFZvNnVETUFRSmMxb1pmUDFyYjlLRVdTR3V2WQ?oc=5",
+          "published_at": "Sun, 20 Dec 2026 12:01:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "DPP's bet on US support trumped by bigger picture",
           "title_ja": "民進党の米国支援への賭けは大局的に打ち破られる",
           "source_name": "China Daily Global Edition",
@@ -477,15 +486,6 @@
           "source_name": "Taiwan News",
           "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzT3B0aVJLSUtrVkN2N292aUNkV3o0UFdYaFVTdlpyWXNxMFFlc0F0b2czeVRnOTJWSGY0SnR5TVp6M1NlcHhfVXZ0clg2RFloeklEOXhsc1k?oc=5",
           "published_at": "Sun, 20 Dec 2026 11:35:39 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
-          "title_ja": "2年経っても、米国の無人機「地獄絵図」が台湾にとって依然として熱望されている理由",
-          "source_name": "South China Morning Post",
-          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXl6NWVna01KU2xBVWVfdGt2SE5MRWtJbl9xWUluMzdNZkdFMF9HY3hlODZaUnRqZ3RHb0M3Uk9OQUt4ZlozeDZsbktUOVRNR3FSdGdIS19QVllkb01zRC0wLUE2Z2MtXzFJeWpLVzJiYjBqN0xMcXJDZU8xbWZ0Qm1OVnd0M191ZDkxVzBaMC1TSV9EV1VNSXZUd2RnWnpDQVV2WHE0ZE5jV1ZkREdrM20xZ3dtUdIBtgFBVV95cUxOU1FUSE5TWEFFQ0czQ1d3QXcxSmhXTzE5dEYwOXF2Z19GQ1c0Wjkwdl9VZVRla0E0T1dod29yRjF4TGp4QVZjVzY4ZlJxQnAzdXB5V1ViSVEwY2dna0dXdkM0RFpsWl9aVFhtTm4yMFVfLWhHWVZOTWhrdTRlMmRtcVhLSXlEUEZtVGlmSU5yUTl4YklWSllndGFGV3FPVERTbktnSmMwdi1wenFDdGdDWHhPbmZJdw?oc=5",
-          "published_at": "Sat, 19 Dec 2026 00:00:11 GMT",
           "lang": "en",
           "tags": []
         }
@@ -773,20 +773,22 @@
           ]
         },
         {
+          "title_original": "European Buyers Hold Talks to Ship Canadian LNG via Panama Canal to Diversify Supply",
+          "title_ja": "欧州のバイヤー、供給多角化のためパナマ運河経由でカナダ産LNG輸送に向け協議",
+          "source_name": "EnergyNow",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkZGaVNycjBQQ2F5T0ZhaWJIbDZaOUJiTTdubV8zSWpUbTBRdG54dkxSXzR4S2ttVWtnRzRYcUdxMTFqbThwazhpZGdaVHBGNUpocnlBNE1BQmFFUXlITUJ3dXljbkdHc3pDcHBrMUlFMjZIbGplUl81WnROT1l5eGVjT2YyZS1FQUdraFhGQVEwOFpyVVlBZ0JXTGFoRVYtLXlPYmF6azdmOGoxWGI3VE5ZWDM?oc=5",
+          "published_at": "Fri, 18 Dec 2026 12:17:49 GMT",
+          "lang": "en",
+          "tags": [
+            "インフラ"
+          ]
+        },
+        {
           "title_original": "Panama Canal Authority delivers nearly $4bn to national coffers",
           "title_ja": "パナマ運河庁、約40億ドルを国庫に寄付",
           "source_name": "TradeWinds News",
           "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXZwQS0zM29taVI2aFVHVmxPN3g5N3cyQkkyMkktU3BWcDVvTEFiYmFmQnJVTmlwOU5LM3BmcWtDWnJ6SW1ESjRFdHM2enVJYzdEMmt6cW9uNkZHVkNBaDEyYTZDOUE4UzFEeU5DOVZ3bTRSRDdseXBaa2RJMXNEMFBLcWhNX2JTaW1vOGdVSUdxZGswNGRydW1KRXRYcE1iZ2VmdG53YzRfdzV3cElXTnc3RQ?oc=5",
           "published_at": "Fri, 18 Dec 2026 06:12:40 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Panama Canal brings record $3.73 bn revenues to government",
-          "title_ja": "パナマ運河が政府に記録的な37億3000万ドルの収入をもたらす",
-          "source_name": "Gulf News",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYTRaU0V3OGFwWEtZNk1HQ0kzcW1Ld292WW5fRTZXSldmbl9RNkJYVGs2blNnU01PcXBnUEpyNWlramR1WWtRLW1aZVFlcXhGdEZwOGVIemtoa0xiREpXVURJWVk1UHVNSmlfY3RHa0s1UEtJYU5Idm8zWjJTOU1CM0FvcS01R18tVjZnOHdrMDN6RDFPUG9wMjBQcHdwS0VFbUF3QWpVd9IBugFBVV95cUxPZmM3YnJqUlljamFteUJURjFkcElMdVNnT0JHeUgtTzRTNHF0Qmgxb0hfOUZGOGZja2RqQ1RGUm15SkNuTnl4S0ZoMzROdDdWV1lMZ09LWjdxeFotb0Z6UzJGcmV2cFBfc2RBSnhNT0U2UDhTbGR5d04zT01pa3pjNTBoVjFzQ0U5dk9EbWhQN3dBQ1l3b2hmYUJKcWlpTjNDQzh4SDNtbGtwTU5tY0F5cXJlcmZDMmgyaGc?oc=5",
-          "published_at": "Fri, 18 Dec 2026 02:03:09 GMT",
           "lang": "en",
           "tags": []
         }
@@ -835,7 +837,7 @@
         },
         {
           "title_original": "Moscow says Ukraine using Black Sea grain route for military cargo",
-          "title_ja": "モスクワ、ウクライナが軍用貨物に黒海の穀物ルートを利用していると発表",
+          "title_ja": "モスクワ、ウクライナが軍需貨物に黒海の穀物ルートを利用していると発表",
           "source_name": "Marine Link",
           "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2VFLWk3VG5JemVJZFlibEpMQWtTRG41elVfdzFSb2pWek1uSmJVUmJuT3hCTDhIZlVNS2g1NmF6VUxtaVMyWHljU0huaTZod2djY1VLb01vRXhXNTk1MUVRb3VPTENxQ3QwenRBOWF4NjUtTWk1X2pIbmNtbU1Qc1VFUWhoajVwTzk2OVdtQTFrSVhvWVRIQzZHZk9TT0Nnd09HcFc0M1o?oc=5",
           "published_at": "Sat, 19 Dec 2026 02:09:54 GMT",
@@ -899,33 +901,6 @@
           "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbFBpelNCT1dwUW1sbnRSVENnT1NPS1pWSGNLZWFCR1lJd2VmUnpjY0tjNk8wRnJud2pTZDh6cFZhWEVxQlFCbGZiZWdoWi1QaEJ6Y2ExNmRORW1WWmpZNFJTQzdCd2ttX1FfOXVtSnBPakYyVFlNdG1zTXhuaXVkeUI4b3NTZFVpUy1IVFpib1hMeUtmcG8tT2hLVk9XRUFKRmhobk5TWDQ4Q1owODg2RmxTNA?oc=5",
           "published_at": "Tue, 27 Oct 2026 08:23:53 GMT",
           "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "Chile suspends Anglo American's Los Bronces copper mine for 10 days after pollution spills into river",
-          "title_ja": "チリは汚染物質が川に流出したため、アングロ・アメリカンのロス・ブロンセス銅鉱山を10日間停止した",
-          "source_name": "DW.com",
-          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPemd6MjlXV0VKTlpFeFFmNTVxcjBuNkFDRlNBVWl6NDB0dXFpUU9neFctdTlVSWhCejNGd3lmU3FhRW1NRkF3UFJPZkZKYUY0VE5rRnc1blF5STQ4dmNocEpmcHBETE9tTEZGdHNkcXlNeWR1TzVDV3pHa0p5WFpNSjNjSGlMc2dFWGkySURvQXM2Ty1xX3luT3NDZ0bSAZwBQVVfeXFMTTVyNmh1bm0xTklCUUg2V3pJMThqVk1zbUNPMFZmWVFidVlXVzFHenZDdzlmaUZvbHNlUy1hamgzS3dSbWZjeTAzMWZPMklWY0pSanZmdkhNWDZKaUtHaGZMYUJXd2hsNDlxeEduV0RGNVR0RHlndWxlRENLZDdQSF8zTTFVOGtSNUJOanBNQ3VCUkpCTzNHUDhWbElf?oc=5",
-          "published_at": "Sun, 20 Dec 2026 09:24:22 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
-          "title_ja": "チリ、環境破壊を理由にアングロ・アメリカンのロス・ブロンセス銅鉱山の一時停止命令",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5",
-          "published_at": "Sat, 19 Dec 2026 22:42:47 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "A spill at an Anglo American copper mine in Chile pollutes Santiago's main waterway",
-          "title_ja": "チリのアングロ・アメリカン銅鉱山での流出により、サンティアゴの主要水路が汚染",
-          "source_name": "Daily Gate City",
-          "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVjZsemVXVE1Hd2JZbk45bWk3UUVYaHBiR0E4Z2tteUQyMEh2aUwzM0F6RnN1QmtXSkZwcGJKbzJlcXJpSXZQenpZU3dFYzIyTm9qMzFRai1BWmt2RWZvOV9obGQ4aDZtd3JaMVRvTjJTbGV0cnVxTENEdHdWbDhyNTVGOTZuTHR1dUMxMmx1eVU0NWRpYkx5RjUtS2lwYWt0eVVpa2VGVEl4TkFpYVYza1RhZ2xibUkzMXhGVVNIeUt6eUJ2MHVCQWN5VE82SXI4VjU2aW00Q05RcGs3aGItdUJsM29qc211WEduc3dkLWxXY19Ra2JBZ2k3d3pWaU9jMGJlQQ?oc=5",
-          "published_at": "Sun, 20 Dec 2026 09:20:00 GMT",
-          "lang": "en",
           "tags": []
         }
       ]
@@ -1042,35 +1017,6 @@
           "published_at": "Tue, 15 Sep 2026 07:00:00 GMT",
           "lang": "ja",
           "tags": []
-        },
-        {
-          "title_original": "Kazakhstan Signs Multi-Year Uranium Supply Agreement With US Next-Generation Nuclear Company",
-          "title_ja": "カザフスタン、米国の次世代原子力会社と複数年のウラン供給契約を締結",
-          "source_name": "NucNet",
-          "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMzhaSkRYaThsVE9rc2ZYWTQ0YUd6eXRrbzNYM0V1d1NUQUR0WFNVX2VhekdnNjNlT3lkX1RHc1FQYXljMFpsMlVLUkpaLVY5Y0VjUzdfRktrallYQXNWSXlXb1dlb3F2S2RZUWNzVGt2N0JNQVdGLVg5Qlo4YnBJSXcyMWhpMTJUUTJhTUMwWGdoc1puYldSSmdnTDc3RkpPLVNOdGphNlR2MDU5QjlTRHpBa1A1Z3lYQWQyRjJQeE9YLWVwYURrRExR?oc=5",
-          "published_at": "Fri, 18 Dec 2026 09:05:08 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Kazakhstan, U.S. to explore new nuclear cooperation -- ANS / Nuclear Newswire",
-          "title_ja": "カザフスタンと米国、新たな原子力協力を模索へ -- ANS / Nuclear Newswire",
-          "source_name": "American Nuclear Society -- ANS",
-          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDVIbXBRNHpPUVlBQ1lJeUN4bk5UVkluQzB2VUNBQm1BTHJyQmtrZnE0aDNhNDctU2RfNEJPcTRwWVBVZzFNZjRLUlZ5M05zNEFkd0JPcmF1S1ozQ1lKQk9DcGhQVHJCaVowOWlUMWxybk1qOThkQURHdV80U1RrUEZVYzA4LU9oMzdxal9zbWg?oc=5",
-          "published_at": "Sat, 19 Dec 2026 01:37:45 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Kazakhstan Joins The G20 As Central Asia's Energy Power Goes Global",
-          "title_ja": "中央アジアのエネルギー大国が世界へ、カザフスタンがG20に参加",
-          "source_name": "JD Supra",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcG84VmxhaDJKZmJxU2xENkFBZk85YWdvUnBSNF9yUmFvYmw1QndUamZDVEN6WDNOY21aR2lMbFJ5Rjk1SGdOODUtTk5lcVQyTy1WaWE2Mkd5N1UzUVBCMWN6WTRTUmJpb1JnMkE1bU5uVVd0RTI0RE4yNTg2SGx3QS1WS2M?oc=5",
-          "published_at": "Fri, 18 Dec 2026 14:38:01 GMT",
-          "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
         }
       ]
     }
