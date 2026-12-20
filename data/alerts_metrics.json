@@ -1,0 +1,35 @@
+{
+  "updated_at": "2026-12-20T00:00:00Z",
+  "metrics": [
+    { "label": "WTI原油", "value": "不明（要API/CSV連携）", "unit": "USD/bbl", "source": "EIA", "url": "https://www.eia.gov/" },
+    { "label": "LNG (TTF)", "value": "不明（要API/CSV連携）", "unit": "EUR/MWh", "source": "ENTSO-E/市場", "url": "https://www.entsoe.eu/" },
+    { "label": "金 (Gold)", "value": "不明（要API/CSV連携）", "unit": "USD/oz", "source": "FRED", "url": "https://fred.stlouisfed.org/" },
+    { "label": "銅 (Copper)", "value": "不明（要API/CSV連携）", "unit": "USD/t", "source": "FRED", "url": "https://fred.stlouisfed.org/" }
+  ],
+  "alerts": [
+    {
+      "node_id": "k2",
+      "level": "HIGH",
+      "region": "紅海・バブ・エル・マンデブ海峡",
+      "summary": "商船に対する対艦ミサイル・UAV脅威および航行注意喚起が継続。",
+      "source_title": "UKMTO",
+      "source_url": "https://www.ukmto.org/"
+    },
+    {
+      "node_id": "k1",
+      "level": "ELEVATED",
+      "region": "ペルシャ湾・ホルムズ海峡",
+      "summary": "周辺海域での拿捕・妨害・GPS干渉リスクに留意。",
+      "source_title": "U.S. MARAD Maritime Alerts",
+      "source_url": "https://maritime.dot.gov/msci/msi"
+    },
+    {
+      "node_id": "m3",
+      "level": "POLICY",
+      "region": "中国・重要鉱物/デュアルユース規制",
+      "summary": "レアアース・ガリウム等に関する輸出管理・許認可動向を監視。",
+      "source_title": "U.S. BIS / Export Controls",
+      "source_url": "https://www.bis.gov/"
+    }
+  ]
+}
