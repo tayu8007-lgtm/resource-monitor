@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:40:55.485720+00:00",
+  "updated_at": "2026-12-20T15:28:53.290106+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -64,7 +64,7 @@
         },
         {
           "title_original": "How Russia’s Shadow War Undermines the Trump Administration’s Goals in Europe",
-          "title_ja": "ロシアの「影の戦争」がトランプ政権の欧州目標をいかに損なうか",
+          "title_ja": "ロシアの影の戦争がヨーロッパにおけるトランプ政権の目標をいかに損なうか",
           "source_name": "Carnegie Endowment for International Peace",
           "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWtRUGZSR0JEMkdRaXB3RXQ3U1lDanJ2THdHdDFWU2FkcFJFNjM4SG9sN3huLW9ZMC03a3I3WHNOOF9WaGdlUzh3enpld25yRDlvTGQ5V1dYdmVMQWh5RnY2SzFWNEN1UmhWUERDejRFRTd0UWFWRkpHV2FlZTYtQU55Tzk5UWJFNmNQZnpQTlI0bjF1aHo4TnN0Z0d5R2RaOXVzUXZmdHA2dkpuaU9wWV9wUmRlSzFLRVJHMV9law?oc=5",
           "published_at": "Sat, 19 Dec 2026 01:08:26 GMT",
@@ -81,7 +81,7 @@
           "title_ja": "日本の原油・ナフサの代替調達は持続する？ 安定供給を巡る2つのリスク 野村證券エコノミストが解説",
           "source_name": "野村證券",
           "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tb1JuLVB0dC01bjFWY2JHdWN4LW9CZGZIWEVZbWI4eFNBOXZQdlE2RDNBRFpWNVNMTERQRnJGZlVrZ09iNmVWcHEzWU9RSEM4emZGQmUzUk00aEF3cG53?oc=5",
-          "published_at": "Thu, 01 Jan 1970 00:00:00 GMT",
+          "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -95,6 +95,15 @@
           "tags": []
         },
         {
+          "title_original": "南鳥島のレアアース開発、31年から商用利用可能な生産開始目指す＝高市首相 | ロイター",
+          "title_ja": "南鳥島のレアアース開発、31年から商用利用可能な生産開始目指す＝高市首相 | ロイター",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb21lWXBKVlBRNFdSRHYxemtLRXhLcW0tRExDS2pLYllyajNIOW90M2VZMld1WHV1cWRZcVE3SlgyT0JMcjNDUFhDSzdYVFdqbVNaRHpORHg4QlFjOFlNRl9NMHNlNksyTmRrQVI0ZkxKeHpnZEEzN1J5U0VMbHFJUVJDN19HWDJaWEtyWG5R?oc=5",
+          "published_at": "Wed, 16 Dec 2026 07:02:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "日韓、LNGの安定供給へ協力覚書を締結…需給危機には相互融通で共同対応（KOREA WAVE）",
           "title_ja": "日韓、LNGの安定供給へ協力覚書を締結…需給危機には相互融通で共同対応（KOREA WAVE）",
           "source_name": "Yahoo!ニュース",
@@ -104,15 +113,6 @@
           "tags": [
             "インフラ"
           ]
-        },
-        {
-          "title_original": "南鳥島のレアアース開発、31年から商用利用可能な生産開始目指す＝高市首相 | ロイター",
-          "title_ja": "南鳥島のレアアース開発、31年から商用利用可能な生産開始目指す＝高市首相 | ロイター",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb21lWXBKVlBRNFdSRHYxemtLRXhLcW0tRExDS2pLYllyajNIOW90M2VZMld1WHV1cWRZcVE3SlgyT0JMcjNDUFhDSzdYVFdqbVNaRHpORHg4QlFjOFlNRl9NMHNlNksyTmRrQVI0ZkxKeHpnZEEzN1J5U0VMbHFJUVJDN19HWDJaWEtyWG5R?oc=5",
-          "published_at": "Wed, 16 Dec 2026 07:02:00 GMT",
-          "lang": "ja",
-          "tags": []
         },
         {
           "title_original": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power",
@@ -203,11 +203,11 @@
           "tags": []
         },
         {
-          "title_original": "The US should do more to protect Ukraine's energy system",
-          "title_ja": "米国はウクライナのエネルギーシステムを守るためにもっと行動すべきだ",
-          "source_name": "The Kyiv Independent",
-          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVpyUG5qVVFhVllJcXNOV2JseWQ5c2FDWE5pUURlX3ViU0ZOOFBsN240ZjJOVXVjQlZEQTVyUTA3azhnZUVNMWUwRGZFR3RieG5TN0cxaC1PVEcyMkZkYU9SRUlSdks1VDdxRjJTOGhuV0d5bXB2eWJsT2RnZTFwa2tEazlEV0VGQUlLVg?oc=5",
-          "published_at": "Sat, 19 Dec 2026 16:18:52 GMT",
+          "title_original": "Romania says it foiled multiple Russian-linked sabotage attempts",
+          "title_ja": "ルーマニア、ロシア関連の複数の妨害行為を阻止したと発表",
+          "source_name": "Al Jazeera",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1ljVU1sU0xtUUg4Y2dQa0x4XzhMZUhnVERMbkhpWS1WVWtMVHNDVkZ1N0oyZktvS2NxRjRTcFNvb0V1RU80LS1QaUlRbE56YkhTUzlpRFdNTDlHU253YXhtWXo1ZmNBeVlwcDhyRWk3eFcxQ2xyb08yNDRZODA5Wk01RkJOMVJvMnV4NG1COVZVRUpPSFY4NHBld1ZQcFlYdHFFUkppRmZIUdIBrwFBVV95cUxOQlZuUjdmOUdxMWFuWUhJdXdOclQzcHVPeWlndlNwZExvUFhWMmRvdk55TzhESktlYkNhZDI1UGZBWUFTXzMyN3d2QXJlaUxGSHNPVFFCS3ZNZUJ1cnZ0YUxQTEhuWDNFV1FLY2psVENqNzlrUWs3UDJTQTNybFhFYW1xTU1lbTZWN3A2WVllOEJnejY0Rl8yVHBKTDlnbDVya0tBOTNOSE5ZVzRFZjRJ?oc=5",
+          "published_at": "Fri, 18 Dec 2026 03:45:11 GMT",
           "lang": "en",
           "tags": []
         }
@@ -255,6 +255,15 @@
           "tags": []
         },
         {
+          "title_original": "Top US Oilfield Services Firm SLB Beats Quarterly Profit Estimates",
+          "title_ja": "米国油田サービストップ企業SLB、四半期利益予想を上回る",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGRtYzlIS2xuT1N3NUlBZlUtTEx1TW5hTWh1SjViY2ZoZ0xsRTY3ZExIZkEtZG9TRS1ZV3J0QkE0Uk9ZaEJrR2wzUmxVZk5sY0NhTE9xWmE4Wmk4UXIxaVBIZWNjN2FiaGdtZTRpNDRSUFJENDhBRnhZaGtwWGRoTEZuWUlvMm9lV3lTc3pMY1R2SEVGNE9BS1NzNzNQUQ?oc=5",
+          "published_at": "Sun, 20 Dec 2026 08:22:15 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Will gas prices keep falling? Experts weigh in - ABC News",
           "title_ja": "ガソリン価格は下がり続けるのでしょうか？専門家が意見を述べる - ABCニュース",
           "source_name": "ABC News - Breaking News, Latest News and Videos",
@@ -271,17 +280,6 @@
           "published_at": "Thu, 17 Dec 2026 21:16:31 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-          "title_ja": "イランによる中東タンカーへの攻撃激化で原油価格が4%上昇",
-          "source_name": "CNBC",
-          "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
-          "published_at": "Thu, 17 Dec 2026 16:04:38 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
         }
       ]
     },
@@ -322,6 +320,35 @@
           "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oQ2ZsRjZLVktmT0ZCQjBfQTV1eXd1eXpMNkxfTUZJYkVvVkVTQjRXam1aR3JmTFppX1JxaENGS0pFQzZqUmI5OW0wNFlURUkyQzE1N1NHWEFFUllHTzhzLTBYbw?oc=5",
           "published_at": "Tue, 01 Aug 2023 07:00:00 GMT",
           "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
+          "title_ja": "イランのアフリカ進出で米国が3カ国に警告する厳しい制裁を発動",
+          "source_name": "Fox News",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONXAwWU1hUVh6b1FUb2RoVmY5Z2pva005a3lDblJyX0pMaEN4YWNfakJ2VkpGY3dIMUFjVFVqaE82aF9ZQ0xJRDRXSkhIbUE5LVlmSmZwbkNZWXRBZHExay1ZWmxJRUROYmc0Sm96SGgxcnRsWTMtTDh3T192R0JmamEzbm9UZGlNaS1mMG95eUZILXAxMTU0adIBngFBVV95cUxQbGx1OEhRclUxNG1tSjVBRC1XMllDY09TbXd3ZHE0dlVWS0d2ak4xeWlVb3J5LTRvU2E0emYwR0J2ZzlVbDEwXzh1WGdaNl8wZk4wd2paSzR6X2FmX3NoMy15NGMwaEZZaUttYlZCdzZ6QTYxbmsxRUpHMzFoRjZGMzFhbE9wU0JYYmtYX0FqSVRIMElRRU1EZUxrd1Radw?oc=5",
+          "published_at": "Thu, 17 Dec 2026 16:18:16 GMT",
+          "lang": "en",
+          "tags": [
+            "規制・制裁"
+          ]
+        },
+        {
+          "title_original": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+          "title_ja": "ニジェールから追放された数千人のアラブ遊牧民がナイジェリアに避難",
+          "source_name": "Al Jazeera",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY3lfVHdvQ3FwTnlyakdDeVJNYkZRbVZKM0hNbGVYWHNhWmtIQ1U2ZkI1ZzZ1N2xZaTBWaTBxQ2hZVlZtSmNrSlNYekY5VksxNUhaRE1jeTJSUk8tMS1BTzVpdURWdS04a0RCX0ljSXZIcFRmUlQ3N0N4cVV6LTBMU3h6Y29VX2VGN0JlcEdOQXpqN3l2dkRTSlJmNmp3RWM2d1pBeFhQMGNoR2JGQnJZTUowT0FZdXFrcGh30gHAAUFVX3lxTFBJMVAzTkkwU2dHdEZNRHlwRXZ0QTdTQW9qclZONGY5Q0hWdWN1d29zSFIwM19zU05idk4ydkNxdE9MSVc2OGppQUxkdEFNelBwMkg4dF9BbzVudUo0bDRLZVdUa2pSN2I2Q3FwT2twN1U5Qm1XSUxDUzZ2TEEwRHo1WkZUcVBsMWtXcWxOTHpyaGJzQ0hpbk9rbmVWeVZQdjFIM2c0TU1FZG03YU9UR2Q4MzR4TkhjaXZKOUVVX3gweQ?oc=5",
+          "published_at": "Sat, 19 Dec 2026 07:16:27 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "How Nigeria is reaping the bitter fruit of Mali, Burkina Faso, Niger’s exit from ECOWAS",
+          "title_ja": "ナイジェリアはマリ、ブルキナファソ、ニジェールのECOWAS離脱の苦い果実をどのようにして刈り取っているのか",
+          "source_name": "Business News Nigeria",
+          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3BWMm4wMDdUMTNnVXhWNkI4S2ZnZnpMdFpDc21Vemp2UjZZT3AzNkhyNDFzaERmUUl3dHlNZ1dOTnBaZFJsSEFnYXV3enBna2o4Nk93OV94WE1hWE1VYzBTNFBMN0Ezd25iUWROVHR6UlJ4NWI3WkNPRzFBUE5EdERqeFFGMEZnTjYwNGRqQndxSm83RW1XR2lRaVFuald2VExlNzFjdVRpNWF6ZW0tY3pTa2pDa0JZV0RoSEVn?oc=5",
+          "published_at": "Sun, 20 Dec 2026 02:49:32 GMT",
+          "lang": "en",
           "tags": []
         }
       ]
@@ -398,11 +425,20 @@
       "label": "台湾海峡",
       "items": [
         {
-          "title_original": "中国が台湾海峡で軍事演習 実弾射撃で船舶航行禁止（2026年7月23日掲載）",
-          "title_ja": "中国が台湾海峡で軍事演習 実弾射撃で船舶航行禁止（2026年7月23日掲載）",
-          "source_name": "日テレNEWS NNN",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUd3UzhzQjlJTWdWMHgzOXBXZ2poVGJmNC1kUFF2OGhSd1NQc2RzRnpSbWNZSnk2YXZhWDlsanFOb3RhNEJsWjluX3hGLS1jZ1V4VEFTM2ZSOVYzZS1KUTMtTFgzVkpXMGtRM284OW52aUY1WVEyNXhRZ1d1VkhoNlJQbGY?oc=5",
-          "published_at": "Thu, 23 Jul 2026 07:00:00 GMT",
+          "title_original": "台湾有事で米国民は軍事介入を支持するのか 半導体より重視された要因、日本の対応も鍵に | 編集部 | ニュース",
+          "title_ja": "台湾有事で米国民は軍事介入を支持するのか 半導体より重視された要因、日本の対応も鍵に | 編集部 | ニュース",
+          "source_name": "風傳媒日本語版",
+          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBodkJfbG96MHVtUURSTzJaMFNXWTdpOHdlUzhKX0dsb3hyM1hkMDFNOVpoOHVzY1Zwc1JiWkFBMjB6UU1VRDNsSHJkbkxUQTNs?oc=5",
+          "published_at": "Tue, 15 Dec 2026 05:21:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "Book Review：台湾海峡の平和と安定のために日本にできることを問う書 評者・近藤伸二",
+          "title_ja": "Book Review：台湾海峡の平和と安定のために日本にできることを問う書 評者・近藤伸二",
+          "source_name": "週刊エコノミスト Online",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JeWNXUlBlWHVEdHF2SzVxT1lIQnBFcmM5VkVWc1h1dkQxVEVDOHRpcTluN19zUy1nOS1tZ3Y5dG1zOGc2MUtjRm0zeW9nWDFRT21DMTFkSmVXUkQ0Wk1wOE5nOWFOX2Y3V3lMNUV1MkZwS2Y2cHRiWm9nc2tjTEE?oc=5",
+          "published_at": "Tue, 06 Oct 2026 07:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -416,20 +452,11 @@
           "tags": []
         },
         {
-          "title_original": "台湾有事で米国民は軍事介入を支持するのか 半導体より重視された要因、日本の対応も鍵に | 編集部 | ニュース",
-          "title_ja": "台湾有事で米国民は軍事介入を支持するのか 半導体より重視された要因、日本の対応も鍵に | 編集部 | ニュース",
-          "source_name": "風傳媒日本語版",
-          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBodkJfbG96MHVtUURSTzJaMFNXWTdpOHdlUzhKX0dsb3hyM1hkMDFNOVpoOHVzY1Zwc1JiWkFBMjB6UU1VRDNsSHJkbkxUQTNs?oc=5",
-          "published_at": "Tue, 15 Dec 2026 05:21:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "台湾海峡のグレーゾーン事態と複合的危機への対応 - アジア経済研究所",
-          "title_ja": "台湾海峡のグレーゾーン事態と複合的危機への対応 - アジア経済研究所",
-          "source_name": "Institute of Developing Economies",
-          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yMlZXcFpKeGVUZGlUa0pKVGJITkRMSXlrVVIzVmhOa0QzV1lZaExxazVLd0NTM2c0OU40eWE5ejc1WHNVQXhZU3V1VEltbDhZZjFRcXFEN2RVZW1tSVZzMWNxYnRSSDNXZllTZkN1c0l0WEdEZ0ZsWkxFTkQtQQ?oc=5",
-          "published_at": "Fri, 15 May 2026 07:00:00 GMT",
+          "title_original": "中国が台湾海峡で軍事演習 実弾射撃で船舶航行禁止（2026年7月23日掲載）",
+          "title_ja": "中国が台湾海峡で軍事演習 実弾射撃で船舶航行禁止（2026年7月23日掲載）",
+          "source_name": "日テレNEWS NNN",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUd3UzhzQjlJTWdWMHgzOXBXZ2poVGJmNC1kUFF2OGhSd1NQc2RzRnpSbWNZSnk2YXZhWDlsanFOb3RhNEJsWjluX3hGLS1jZ1V4VEFTM2ZSOVYzZS1KUTMtTFgzVkpXMGtRM284OW52aUY1WVEyNXhRZ1d1VkhoNlJQbGY?oc=5",
+          "published_at": "Thu, 23 Jul 2026 07:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -576,17 +603,6 @@
           ]
         },
         {
-          "title_original": "Spatio-temporal graph neural network for predicting Red Sea geopolitical shocks on global liner shipping networks and container flows",
-          "title_ja": "世界の定期船輸送ネットワークとコンテナの流れに対する紅海の地政学的ショックを予測するための時空間グラフ ニューラル ネットワーク",
-          "source_name": "Nature",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10MnFXOTkwX3p3RHBBWTh3el83NnNLZWpOcFZjRE5vY0FKbzhKMmtKSUE1V2ZYazJrdnI1LU1Ncl91bWNIWkcwb0tQd3Rxdkcwa0wwZm1MUEpPYm43QW44?oc=5",
-          "published_at": "Sun, 20 Dec 2026 03:35:20 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
-        },
-        {
           "title_original": "Saudi Port Threat Puts Red Sea Shipping Costs in Focus",
           "title_ja": "サウジアラビアの港湾の脅威により紅海の輸送コストが焦点に",
           "source_name": "CEOWORLD magazine",
@@ -598,15 +614,24 @@
           ]
         },
         {
-          "title_original": "Red Sea shipping faces renewed uncertainty after Yemen port operation",
-          "title_ja": "イエメンの港湾操業後、紅海の海運は新たな不確実性に直面する",
-          "source_name": "Goa Chronicle",
-          "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFBwRWw1M2lzRHpybkFMYU1PekNhcmppeEN0NHVGWFhEMlZSTXYtSFpVaDNkUXFtSHNReC1tQVFQSHJRYldHMDR4MUNGd1UzOFJobGg5VHIydUNBVk8yZkhsSWhlZmRSRGFjd0ZvZzNoMjFZSWNTcjVzajIzamRNS1A3UlhTSm1iaUVpMWU2d2FqbFJ0czk3dlZIOA?oc=5",
-          "published_at": "Sun, 20 Dec 2026 12:54:31 GMT",
+          "title_original": "Spatio-temporal graph neural network for predicting Red Sea geopolitical shocks on global liner shipping networks and container flows",
+          "title_ja": "世界の定期船輸送ネットワークとコンテナの流れに対する紅海の地政学的ショックを予測するための時空間グラフ ニューラル ネットワーク",
+          "source_name": "Nature",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10MnFXOTkwX3p3RHBBWTh3el83NnNLZWpOcFZjRE5vY0FKbzhKMmtKSUE1V2ZYazJrdnI1LU1Ncl91bWNIWkcwb0tQd3Rxdkcwa0wwZm1MUEpPYm43QW44?oc=5",
+          "published_at": "Sun, 20 Dec 2026 03:35:20 GMT",
           "lang": "en",
           "tags": [
             "海運"
           ]
+        },
+        {
+          "title_original": "Houthi drone strikes Saudi gas facility in Jeddah as Red Sea tensions escalate",
+          "title_ja": "紅海の緊張が高まる中、フーシ派の無人機がジッダのサウジのガス施設を攻撃",
+          "source_name": "Türkiye Today",
+          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlh4d0kxbmItdlp6cXNkZk1aSUJfclUxOTNpU2ZpRldac1hfZDVUaWFYVVNMUzVOVFhreV9zNUswMDdHQ0FLVFRuWkdFdnphclo0bkxZVzJzVDZEM196NmNFYnRjeHNvNEdYNERWLThKTDJBel9mMldjT18tRV9XZktlNmxsdzFXQzRSVlJtRno2MHkyTTlBMnJ1X0J4c1NSa2d1aHB0VnY4VXdtZWxMQ3ZtZW4ydllqMnMzTkhVcw?oc=5",
+          "published_at": "Sun, 20 Dec 2026 10:26:57 GMT",
+          "lang": "en",
+          "tags": []
         }
       ]
     },
@@ -808,7 +833,7 @@
         },
         {
           "title_original": "Moscow says Ukraine using Black Sea grain route for military cargo",
-          "title_ja": "モスクワ、ウクライナが軍用貨物に黒海の穀物ルートを利用していると発表",
+          "title_ja": "モスクワ、ウクライナが軍需貨物に黒海の穀物ルートを利用していると発表",
           "source_name": "Marine Link",
           "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2VFLWk3VG5JemVJZFlibEpMQWtTRG41elVfdzFSb2pWek1uSmJVUmJuT3hCTDhIZlVNS2g1NmF6VUxtaVMyWHljU0huaTZod2djY1VLb01vRXhXNTk1MUVRb3VPTENxQ3QwenRBOWF4NjUtTWk1X2pIbmNtbU1Qc1VFUWhoajVwTzk2OVdtQTFrSVhvWVRIQzZHZk9TT0Nnd09HcFc0M1o?oc=5",
           "published_at": "Sat, 19 Dec 2026 02:09:54 GMT",
@@ -816,20 +841,20 @@
           "tags": []
         },
         {
-          "title_original": "8 nations urge Black Sea grain ceasefire as ship attacks mount",
-          "title_ja": "船舶攻撃激化、8カ国が黒海の穀物停戦を要請",
-          "source_name": "Türkiye Today",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc1NnT3hWR2VTXzlkLXNvMlBGUGVBYnVNcjZpSG5RV3FyTmNPVUIweGpTenVsT0kwbnYwTjF6b2ZmSGdLTGcxSlpNVzg3a3phejF2ZW5ZTHEtclp1eHpqSjFMMk5nWkFEQ3lvOTVJWVZzOUswa2hra3kxampjYm1yenlWMGc1RGZIRmpEUFR0VFNNejZGcGN3bTNEMFZTVzJnU0ZpdHh5Tk4?oc=5",
-          "published_at": "Sat, 19 Dec 2026 06:33:18 GMT",
+          "title_original": "ANALYSIS: Drones, Sabotage and Grain – Russia’s Black Sea War at NATO’s Doorstep",
+          "title_ja": "分析：無人機、妨害行為、穀物 – NATOの目前にあるロシアの黒海戦争",
+          "source_name": "Kyiv Post",
+          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Rm5WYjNGbzA5ZWotOWphaGRlNWhJeEhDd3V6S0VMZWNuZU5ZNkpXV2tEaHM5cXk2SWxnZWh5WFNBQmpqand6aG1xSG9QdlRL?oc=5",
+          "published_at": "Sat, 19 Dec 2026 08:20:58 GMT",
           "lang": "en",
           "tags": []
         },
         {
-          "title_original": "Russia accuses Ukraine of Black Sea escalation",
-          "title_ja": "ロシア、黒海拡大でウクライナを非難",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
-          "published_at": "Sat, 19 Dec 2026 00:33:43 GMT",
+          "title_original": "8 nations urge Black Sea grain ceasefire as ship attacks mount",
+          "title_ja": "船舶攻撃激化で8カ国が黒海穀物停戦を要請",
+          "source_name": "Türkiye Today",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc1NnT3hWR2VTXzlkLXNvMlBGUGVBYnVNcjZpSG5RV3FyTmNPVUIweGpTenVsT0kwbnYwTjF6b2ZmSGdLTGcxSlpNVzg3a3phejF2ZW5ZTHEtclp1eHpqSjFMMk5nWkFEQ3lvOTVJWVZzOUswa2hra3kxampjYm1yenlWMGc1RGZIRmpEUFR0VFNNejZGcGN3bTNEMFZTVzJnU0ZpdHh5Tk4?oc=5",
+          "published_at": "Sat, 19 Dec 2026 06:33:18 GMT",
           "lang": "en",
           "tags": []
         }
@@ -876,7 +901,7 @@
         },
         {
           "title_original": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
-          "title_ja": "チリ、環境破壊を理由にアングロ・アメリカンのロス・ブロンセス銅鉱山の一時停止命令",
+          "title_ja": "チリ、環境破壊を理由にアングロ・アメリカンのロス・ブロンセス銅鉱山の停止命令",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5",
           "published_at": "Sat, 19 Dec 2026 22:42:47 GMT",
@@ -958,15 +983,6 @@
           ]
         },
         {
-          "title_original": "MTLX Launches a Month Before China’s Rare Earth Deadline",
-          "title_ja": "MTLX、中国のレアアース期限の1か月前に発売",
-          "source_name": "Direxion",
-          "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMzk4OUliWkd4MHRJLUtnX01obFdJNW1kU2p4WUxQTkRXNThtd2ZDQUJkdHZleW5WZkVsY0stU3Y1cF9oYnFCeEd5ZHJFQ2xRWERNTlktRVJ0cHNDLWI2ZmVzbmhrN205QzdHLUxVSS1jNkZDenlDNjR0ekdzSWkwT2xYaXc1bVEtNVZPSFhQcUhxZw?oc=5",
-          "published_at": "Thu, 17 Dec 2026 15:09:29 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "How Brazil's Export Threat Puts New US Heavy Rare Earth Supply at Risk",
           "title_ja": "ブラジルの輸出脅威が米国の新たな重レアアース供給をいかに危機にさらしているか",
           "source_name": "Crux Investor",
@@ -974,6 +990,17 @@
           "published_at": "Fri, 18 Dec 2026 06:18:39 GMT",
           "lang": "en",
           "tags": []
+        },
+        {
+          "title_original": "China rare earth export controls November deadline",
+          "title_ja": "中国のレアアース輸出規制11月期限",
+          "source_name": "Startup Fortune",
+          "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDM4NjdmYmQ2X0FKSUxNb0xDUXAxamlRbGdfVHRoeGg2bVNDanl4ZDdvcGJuM3FOZmJ0ZG9sX0VsQkRScjE3NkVnOThyQmkzRV9xeXlKLWRkTG5oYkIxMWdtMUNzWG9Md3k5MjA1dDhVRTY5WWF4dW53NjVuNFh4X2t2YWctVUdncFE?oc=5",
+          "published_at": "Sat, 19 Dec 2026 13:48:06 GMT",
+          "lang": "en",
+          "tags": [
+            "規制・制裁"
+          ]
         }
       ]
     },
