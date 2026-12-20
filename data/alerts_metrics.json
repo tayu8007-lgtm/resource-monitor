@@ -1,5 +1,7 @@
 {
   "updated_at": "2026-12-20T00:00:00Z",
+  "verified_date": "2026-12",
+  "policy": "海上安全アラート・輸出管理/制裁・定量指標は一次/準一次資料の枠組みのみ記載。リアルタイム相場や個別船舶位置は「不明」または連携待ちと明記。",
   "metrics": [
     { "label": "WTI原油", "value": "不明（要API/CSV連携）", "unit": "USD/bbl", "source": "EIA", "url": "https://www.eia.gov/" },
     { "label": "LNG (TTF)", "value": "不明（要API/CSV連携）", "unit": "EUR/MWh", "source": "ENTSO-E/市場", "url": "https://www.entsoe.eu/" },
@@ -9,6 +11,8 @@
   "alerts": [
     {
       "node_id": "k2",
+      "lat": 14.8,
+      "lon": 42.1,
       "level": "HIGH",
       "region": "紅海・バブ・エル・マンデブ海峡",
       "summary": "商船に対する対艦ミサイル・UAV脅威および航行注意喚起が継続。",
@@ -17,6 +21,8 @@
     },
     {
       "node_id": "k1",
+      "lat": 26.8,
+      "lon": 56.5,
       "level": "ELEVATED",
       "region": "ペルシャ湾・ホルムズ海峡",
       "summary": "周辺海域での拿捕・妨害・GPS干渉リスクに留意。",
@@ -25,6 +31,8 @@
     },
     {
       "node_id": "m3",
+      "lat": 39.9,
+      "lon": 116.4,
       "level": "POLICY",
       "region": "中国・重要鉱物/デュアルユース規制",
       "summary": "レアアース・ガリウム等に関する輸出管理・許認可動向を監視。",
