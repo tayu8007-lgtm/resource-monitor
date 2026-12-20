@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-12-20T00:00:00Z",
   "verified_date": "2026-12",
-  "policy": "重要インフラ・港湾・鉄鉱石拠点は公開一次/準一次資料の枠組みを記載。秘匿稼働率や未取得の港湾在庫は「不明」。",
+  "policy": "重要インフラ・港湾・鉄鉱石拠点は公開一次/準一次資料の数値と年次を明記。秘匿稼働率や未取得の港湾在庫は「不明」。",
   "grid_lines": [
     {
       "id": "gl-ua-eu",
@@ -130,10 +130,10 @@
       "name": "ラス・ラファン LNG 複合施設",
       "lat": 25.93,
       "lon": 51.55,
-      "capacity": "世界最大級の液化・輸出拠点（貯蔵枠は非公開）",
-      "status": "稼働（ホルムズ海峡リスク監視対象）",
-      "source_title": "U.S. EIA Country Analysis: Qatar",
-      "source_url": "https://www.eia.gov/international/overview/country/QAT"
+      "capacity": "14系列・77 mtpa（輸出実績: 2025年80.5Mt / 世界貿易の19%）。GTL 17.4万b/d（Pearl 14万+Oryx 3.4万）、コンデンセート精製 30.66万bpsd、ヘリウム3プラント併設。拡張計画: NFE 32mtpa・NFS 16mtpa（2030年までに142mtpa目標）。",
+      "status": "2026年3月に生産停止・Train 4/6（12.8mtpa・約17%）が損傷（修復に約3年見込み）。NFE初号機稼働は2027年上期以降に遅延。",
+      "source_title": "Oil & Gas Middle East / IEA",
+      "source_url": "https://www.oilandgasmiddleeast.com/news/ras-laffan"
     },
     {
       "id": "inf-ref-sa",
@@ -144,7 +144,7 @@
       "name": "アブカイク / ラス・タヌラ エネルギー回廊",
       "lat": 25.94,
       "lon": 49.68,
-      "capacity": "原油処理・輸出ターミナル中枢",
+      "capacity": "原油処理・輸出ターミナル中枢（詳細稼働率は非公開）",
       "status": "稼働（防空・UAV警戒継続）",
       "source_title": "U.S. EIA Country Analysis: Saudi Arabia",
       "source_url": "https://www.eia.gov/international/overview/country/SAU"
@@ -155,13 +155,27 @@
       "type": "lng",
       "type_label": "LNG基地",
       "country": "米国",
-      "name": "メキシコ湾岸 LNG 輸出ターミナル群",
+      "name": "サビーネ・パス LNG 輸出ターミナル（Cheniere）",
       "lat": 29.74,
       "lon": -93.87,
-      "capacity": "対欧・対アジア LNG 供給の中核",
-      "status": "稼働",
-      "source_title": "U.S. EIA LNG Data",
-      "source_url": "https://www.eia.gov/naturalgas/u.s.liquefactioncapacity/"
+      "capacity": "現行液化能力 30 mtpa超。2026年11月末のPhase 1最終投資決定（FID）により、完了後は約36〜38 mtpaへ拡張予定。",
+      "status": "稼働・拡張中（対欧・対アジア供給の中核）",
+      "source_title": "Cheniere Press Release (Nov 2026)",
+      "source_url": "https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on"
+    },
+    {
+      "id": "inf-lng-tw",
+      "node_id": "c5",
+      "type": "lng",
+      "type_label": "LNG基地",
+      "country": "台湾",
+      "name": "台中 LNG 受入基地（CPC第2基地）",
+      "lat": 24.25,
+      "lon": 120.5,
+      "capacity": "稼働中 8.0 mtpa（Phase 1: 1.5 + Phase 2: 4.5 + 拡張: 2.0）。建設中 Phase 3: 2.0 mtpa、計画 Phase 4: 3.0 mtpa（総計13.0 mtpa計画）。16万kLタンク3基稼働。",
+      "status": "稼働（大潭・通霄・台中発電所へ供給）",
+      "source_title": "Global Energy Monitor (Dec 2026)",
+      "source_url": "https://www.gem.wiki/Taichung_LNG_Terminal"
     },
     {
       "id": "inf-ore-au",
