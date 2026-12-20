@@ -1,0 +1,46 @@
+{
+  "updated_at": "2026-12-20T00:00:00Z",
+  "policy": "部隊・兵器の展開情報は公式発表・定例ローテーション・公開資料で確認できる枠組みのみ記載。戦術上の秘匿配置やリアルタイム動静は「不明」と明記。",
+  "deployments": [
+    {
+      "node_id": "c5",
+      "theater": "インド太平洋・台湾海峡周辺",
+      "actor": "米軍 / 同盟国・パートナー",
+      "assets": "空母打撃群・駆逐艦・哨戒機（ローテーション運用）",
+      "status": "定例プレゼンス・航行の自由作戦（時期により変動）",
+      "exact_realtime_position": "不明（作戦保全のため非公開）",
+      "source_title": "U.S. Indo-Pacific Command",
+      "source_url": "https://www.pacom.mil/"
+    },
+    {
+      "node_id": "k1",
+      "theater": "ペルシャ湾・ホルムズ海峡周辺",
+      "actor": "米中央軍（CENTCOM） / 地域海軍",
+      "assets": "水上戦闘艦・掃海/哨戒アセット・UAV監視網",
+      "status": "シーレーン監視・抑止態勢",
+      "exact_realtime_position": "不明（公開情報では一部艦艇のみ断片確認）",
+      "source_title": "U.S. Central Command",
+      "source_url": "https://www.centcom.mil/"
+    },
+    {
+      "node_id": "k2",
+      "theater": "紅海・バブ・エル・マンデブ海峡",
+      "actor": "多国籍 maritime task force / 地域武装勢力",
+      "assets": "防空駆逐艦・対艦ミサイル/UAV脅威圏",
+      "status": "商船防護・迎撃事案が断続発生",
+      "exact_realtime_position": "不明（交戦・退避に伴い常時変動）",
+      "source_title": "Combined Maritime Forces",
+      "source_url": "https://combinedmaritimeforces.com/"
+    },
+    {
+      "node_id": "c1",
+      "theater": "東欧・黒海周辺",
+      "actor": "NATO東方フランク / 関係国軍",
+      "assets": "防空システム・装甲旅団・ISR機・砲兵弾薬補給網",
+      "status": "前方プレゼンス・補給線維持",
+      "exact_realtime_position": "不明（戦況・秘匿措置により非公開）",
+      "source_title": "NATO - Relations with Ukraine",
+      "source_url": "https://www.nato.int/"
+    }
+  ]
+}
