@@ -61,10 +61,10 @@
     .marker-group { cursor: pointer; }
     .label-text { font-size: 10px; fill: #f1f5f9; paint-order: stroke; stroke: #070b12; stroke-width: 3px; pointer-events: none; }
 
-    .tab-row { display: flex; gap: 6px; margin-bottom: 8px; }
+    .tab-row { display: flex; gap: 5px; margin-bottom: 8px; }
     .tab-btn {
-      flex: 1; padding: 6px 8px; font-size: 11px; border-radius: 5px;
-      background: var(--bg-card); border: 1px solid var(--border); color: var(--text-sub); cursor: pointer;
+      flex: 1; padding: 6px 5px; font-size: 11px; border-radius: 5px;
+      background: var(--bg-card); border: 1px solid var(--border); color: var(--text-sub); cursor: pointer; white-space: nowrap;
     }
     .tab-btn.active { background: #16243a; border-color: var(--accent); color: var(--text-main); font-weight: 700; }
 
@@ -121,7 +121,8 @@
     <div class="tab-row">
       <button class="tab-btn active" id="tab-local">地域ニュース</button>
       <button class="tab-btn" id="tab-war">戦争・紛争</button>
-      <button class="tab-btn" id="tab-weapons">兵器・装備（一次資料）</button>
+      <button class="tab-btn" id="tab-weapons">兵器・装備</button>
+      <button class="tab-btn" id="tab-deploy">展開情報</button>
     </div>
     <div id="panel-body" style="display:flex; flex-direction:column; gap:7px;"></div>
   </aside>
@@ -161,6 +162,7 @@
   let currentTab = "local";
   let newsData = null;
   let weaponsData = null;
+  let deployData = null;
   let autoRefresh = true;
   let remaining = 900;
 
@@ -197,6 +199,10 @@
     try {
       const r = await fetch(`./data/weapons.json?t=${ts}`, { cache: "no-store" });
       if (r.ok) weaponsData = await r.json();
+    } catch (_) {}
+    try {
+      const r = await fetch(`./data/deployments.json?t=${ts}`, { cache: "no-store" });
+      if (r.ok) deployData = await r.json();
     } catch (_) {}
     renderRightPanel();
   }
@@ -275,8 +281,31 @@
     body.innerHTML = policy + cards;
   }
 
+  function renderDeployments() {
+    const body = document.getElementById("panel-body");
+    const list = deployData?.deployments || [];
+    if (!list.length) {
+      body.innerHTML = `<div class="card">data/deployments.json を読み込めませんでした。</div>`;
+      return;
+    }
+    const filtered = list.filter(d => !d.node_id || d.node_id === selectedId);
+    const rows = (filtered.length ? filtered : list).map(d => `
+      <div class="card">
+        <div class="meta"><span class="source">${d.theater}</span><span>${d.actor}</span></div>
+        <div class="title" style="font-weight:700;">${d.assets}</div>
+        <div class="orig" style="margin-top:4px;">態勢: ${d.status}</div>
+        <div class="orig"><span class="unknown">現在位置: ${d.exact_realtime_position}</span></div>
+        <div class="orig" style="margin-top:6px;">
+          根拠: <a href="${d.source_url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">${d.source_title}</a>
+        </div>
+      </div>
+    `).join("");
+    body.innerHTML = `<div class="card" style="border-color:var(--warn);font-size:11px;color:#fcd34d;">${deployData.policy || ""}</div>` + rows;
+  }
+
   function renderRightPanel() {
     if (currentTab === "weapons") return renderWeapons();
+    if (currentTab === "deploy") return renderDeployments();
     const feeds = newsData?.feeds || {};
     if (currentTab === "war") {
       return renderNewsCards(feeds.global_conflict?.items || []);
@@ -308,31 +337,12 @@
     document.getElementById("tab-local").classList.toggle("active", currentTab === "local");
     document.getElementById("tab-war").classList.toggle("active", currentTab === "war");
     document.getElementById("tab-weapons").classList.toggle("active", currentTab === "weapons");
+    document.getElementById("tab-deploy").classList.toggle("active", currentTab === "deploy");
   }
 
   document.getElementById("tab-local").onclick = () => { currentTab = "local"; syncTabs(); renderRightPanel(); };
   document.getElementById("tab-war").onclick = () => { currentTab = "war"; syncTabs(); renderRightPanel(); };
   document.getElementById("tab-weapons").onclick = () => { currentTab = "weapons"; syncTabs(); renderRightPanel(); };
+  document.getElementById("tab-deploy").onclick = () => { currentTab = "deploy"; syncTabs(); renderRightPanel(); };
   document.getElementById("btn-reload").onclick = () => { remaining = 900; fetchJsonData(); };
   document.getElementById("btn-auto").onclick = (e) => {
-    autoRefresh = !autoRefresh;
-    e.target.textContent = `自動更新: ${autoRefresh ? "ON" : "OFF"}`;
-    e.target.classList.toggle("active", autoRefresh);
-  };
-
-  setInterval(() => {
-    if (!autoRefresh) return;
-    remaining -= 1;
-    if (remaining <= 0) { remaining = 900; fetchJsonData(); }
-    const m = String(Math.floor(remaining / 60)).padStart(2, "0");
-    const s = String(remaining % 60).padStart(2, "0");
-    document.getElementById("countdown").textContent = `${m}:${s}`;
-  }, 1000);
-
-  function renderAll() { renderLeft(); renderMarkers(); renderRightPanel(); }
-  renderAll();
-  loadMap();
-  fetchJsonData();
-</script>
-</body>
-</html>
