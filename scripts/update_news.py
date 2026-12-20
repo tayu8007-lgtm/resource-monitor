@@ -134,7 +134,7 @@ def main():
             time.sleep(5)  # GDELT DOC 2.0 APIの1リクエスト/5秒制限に配慮
 
         # 英語記事を一括和訳
-        def _fallback_translate_google(texts: list[str]) -> list[str]:
+   def _fallback_translate_google(texts: list[str]) -> list[str]:
     """APIキー無し/失敗時のフォールバック和訳（1件ずつ安全に試行）"""
     out = []
     for t in texts:
@@ -158,6 +158,32 @@ def main():
 
 
 def translate_to_ja(texts: list[str]) -> list[str]:
+    """GEMINI_API_KEY優先で一括和訳し、失敗時はフォールバック和訳"""
+    if not texts:
+        return texts
+    if GEMINI_API_KEY:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+        prompt = (
+            "以下のニュース見出し配列を、意味を正確に保ったまま簡潔な日本語に翻訳し、"
+            "同じ要素数のJSON文字列配列のみを返してください。固有名詞・兵器名・機関名は正確に表記してください。\n\n"
+            + json.dumps(texts, ensure_ascii=False)
+        )
+        try:
+            res = requests.post(
+                url,
+                json={"contents": [{"parts": [{"text": prompt}]}]},
+                timeout=30,
+            )
+            res.raise_for_status()
+            raw = res.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+            if raw.startswith("```"):
+                raw = raw.split("\n", 1)[1].rsplit("```", 1)[0].strip()
+            translated = json.loads(raw)
+            if isinstance(translated, list) and len(translated) == len(texts):
+                return translated
+        except Exception as e:
+            print(f"[warn] Gemini translation fallback: {e}")
+    return _fallback_translate_google(texts)    
     """GEMINI_API_KEY優先で一括和訳し、失敗時はフォールバック和訳"""
     if not texts:
         return texts
