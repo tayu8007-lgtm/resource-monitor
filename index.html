@@ -29,7 +29,7 @@
     }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; white-space: nowrap; }
     .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 8px #ef4444; }
-    .header-meta { display: flex; gap: 8px; font-size: 11px; color: var(--text-sub); align-items: center; }
+    .header-meta { display: flex; gap: 6px; font-size: 11px; color: var(--text-sub); align-items: center; flex-wrap: wrap; }
     .badge { padding: 3px 8px; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border); white-space: nowrap; }
     .ctrl-inline {
       background: var(--bg-card); border: 1px solid var(--border); color: var(--text-main);
@@ -37,7 +37,17 @@
     }
     .ctrl-inline.active { border-color: #22c55e; color: #86efac; }
 
-    main { flex: 1; display: grid; grid-template-columns: 250px 1fr 410px; min-height: 0; }
+    .metrics-strip {
+      display: flex; gap: 8px; padding: 6px 14px; background: #0a101b;
+      border-bottom: 1px solid var(--border); overflow-x: auto; flex-shrink: 0; font-size: 11px;
+    }
+    .metric-chip {
+      display: flex; align-items: center; gap: 6px; padding: 3px 8px;
+      border-radius: 5px; background: var(--bg-card); border: 1px solid var(--border); white-space: nowrap;
+    }
+    .metric-chip a { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+    main { flex: 1; display: grid; grid-template-columns: 245px 1fr 440px; min-height: 0; }
     .left-panel, .right-panel {
       background: var(--bg-panel); overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px;
     }
@@ -50,7 +60,7 @@
       padding: 7px 9px; border-radius: 6px; background: var(--bg-card); border: 1px solid var(--border);
       color: var(--text-main); cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 12px;
     }
-    .layer-btn.inactive { opacity: 0.4; }
+    .layer-btn.inactive { opacity: 0.42; }
     .node-item.active { border-color: var(--accent); background: #16243a; }
     .dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
 
@@ -61,9 +71,14 @@
     .marker-group { cursor: pointer; }
     .label-text { font-size: 10px; fill: #f1f5f9; paint-order: stroke; stroke: #070b12; stroke-width: 3px; pointer-events: none; }
 
-    .tab-row { display: flex; gap: 5px; margin-bottom: 8px; }
+    .search-row { display: flex; gap: 5px; margin-bottom: 6px; }
+    .search-input {
+      flex: 1; background: var(--bg-card); border: 1px solid var(--border); color: var(--text-main);
+      border-radius: 5px; padding: 5px 8px; font-size: 11px;
+    }
+    .tab-row { display: flex; gap: 4px; margin-bottom: 6px; flex-wrap: wrap; }
     .tab-btn {
-      flex: 1; padding: 6px 5px; font-size: 11px; border-radius: 5px;
+      flex: 1; min-width: 66px; padding: 6px 5px; font-size: 11px; border-radius: 5px;
       background: var(--bg-card); border: 1px solid var(--border); color: var(--text-sub); cursor: pointer; white-space: nowrap;
     }
     .tab-btn.active { background: #16243a; border-color: var(--accent); color: var(--text-main); font-weight: 700; }
@@ -77,6 +92,8 @@
     .source { color: var(--accent); font-weight: 600; }
     .title { font-size: 12px; line-height: 1.45; }
     .orig { font-size: 10px; color: var(--text-muted); margin-top: 3px; }
+    .tags { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 5px; }
+    .tag { font-size: 9px; padding: 1px 6px; border-radius: 4px; background: #1e293b; color: #bae6fd; border: 1px solid #334155; }
     .spec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-top: 6px; font-size: 11px; }
     .spec-box { background: #0f1623; border: 1px solid #1e293b; border-radius: 4px; padding: 4px 6px; }
     .unknown { color: #fcd34d; }
@@ -96,6 +113,10 @@
   </div>
 </header>
 
+<div class="metrics-strip" id="metrics-strip">
+  <span class="metric-chip">指標・海上アラート読込中...</span>
+</div>
+
 <main>
   <aside class="left-panel">
     <div>
@@ -112,17 +133,24 @@
     <svg id="map-svg" viewBox="0 0 1000 520">
       <g id="map-root">
         <g id="countries-layer"></g>
+        <g id="infra-layer"></g>
         <g id="markers-layer"></g>
       </g>
     </svg>
   </section>
 
   <aside class="right-panel">
+    <div class="search-row">
+      <input class="search-input" id="search-input" type="text" placeholder="全タブ横断検索（例: ホルムズ, LNG, PKO, 制裁）" />
+      <button class="ctrl-inline" id="btn-search-clear">クリア</button>
+    </div>
     <div class="tab-row">
       <button class="tab-btn active" id="tab-local">地域ニュース</button>
       <button class="tab-btn" id="tab-war">戦争・紛争</button>
       <button class="tab-btn" id="tab-weapons">兵器・装備</button>
       <button class="tab-btn" id="tab-deploy">展開情報</button>
+      <button class="tab-btn" id="tab-infra">インフラ</button>
+      <button class="tab-btn" id="tab-alerts">警報・規制</button>
     </div>
     <div id="panel-body" style="display:flex; flex-direction:column; gap:7px;"></div>
   </aside>
@@ -158,19 +186,32 @@
   ];
 
   const activeLayers = new Set(Object.keys(CATEGORIES));
+  let showInfraLayer = false;
   let selectedId = "k1";
   let currentTab = "local";
+  let searchQuery = "";
+  let deployShowAll = true;
+  let deployGroupFilter = "all";
+  let infraShowAll = true;
+  let infraTypeFilter = "all";
+  let tagFilter = "all";
+
   let newsData = null;
   let weaponsData = null;
   let deployData = null;
-  let deployShowAll = true;
-　let deployGroupFilter = "all";
+  let infraData = null;
+  let alertsMetricsData = null;
   let autoRefresh = true;
   let remaining = 900;
 
   const projection = (window.d3 && d3.geoNaturalEarth1)
     ? d3.geoNaturalEarth1().scale(185).translate([500, 265]) : null;
   const pathGen = projection ? d3.geoPath(projection) : null;
+
+  function matchesSearch(text) {
+    if (!searchQuery.trim()) return true;
+    return String(text || "").toLowerCase().includes(searchQuery.trim().toLowerCase());
+  }
 
   async function loadMap() {
     if (!pathGen || !window.topojson) return;
@@ -193,24 +234,63 @@
 
   async function fetchJsonData() {
     const ts = Date.now();
-    try {
-      const r = await fetch(`./data/news.json?t=${ts}`, { cache: "no-store" });
-      if (r.ok) {
-        newsData = await r.json();
-        const dt = new Date(newsData.updated_at);
-        document.getElementById("news-updated").textContent =
-          `JSON更新: ${Number.isNaN(dt.getTime()) ? "--" : dt.toLocaleTimeString("ja-JP")}`;
-      }
-    } catch (_) {}
-    try {
-      const r = await fetch(`./data/weapons.json?t=${ts}`, { cache: "no-store" });
-      if (r.ok) weaponsData = await r.json();
-    } catch (_) {}
-    try {
-      const r = await fetch(`./data/deployments.json?t=${ts}`, { cache: "no-store" });
-      if (r.ok) deployData = await r.json();
-    } catch (_) {}
+    const load = async (path) => {
+      try {
+        const r = await fetch(`${path}?t=${ts}`, { cache: "no-store" });
+        return r.ok ? await r.json() : null;
+      } catch (_) { return null; }
+    };
+    newsData = await load("./data/news.json") || newsData;
+    weaponsData = await load("./data/weapons.json") || weaponsData;
+    deployData = await load("./data/deployments.json") || deployData;
+    infraData = await load("./data/infrastructure.json") || infraData;
+    alertsMetricsData = await load("./data/alerts_metrics.json") || alertsMetricsData;
+
+    if (newsData?.updated_at) {
+      const dt = new Date(newsData.updated_at);
+      document.getElementById("news-updated").textContent =
+        `JSON更新: ${Number.isNaN(dt.getTime()) ? "--" : dt.toLocaleTimeString("ja-JP")}`;
+    }
+    renderMetricsStrip();
+    renderInfraLayer();
     renderRightPanel();
+  }
+
+  function renderMetricsStrip() {
+    const strip = document.getElementById("metrics-strip");
+    const metrics = alertsMetricsData?.metrics || [];
+    const alerts = alertsMetricsData?.alerts || [];
+    const mHtml = metrics.map(m =>
+      `<span class="metric-chip"><b>${m.label}</b>: ${m.value} <a href="${m.url}" target="_blank" rel="noopener noreferrer">${m.source}</a></span>`
+    ).join("");
+    const aHtml = alerts.slice(0, 3).map(a =>
+      `<span class="metric-chip" style="border-color:var(--warn);">⚠ ${a.level}: ${a.region}</span>`
+    ).join("");
+    strip.innerHTML = (mHtml + aHtml) || `<span class="metric-chip">指標データなし</span>`;
+  }
+
+  function renderInfraLayer() {
+    const layer = document.getElementById("infra-layer");
+    layer.innerHTML = "";
+    if (!showInfraLayer || !projection) return;
+    (infraData?.items || []).forEach(item => {
+      if (typeof item.lat !== "number" || typeof item.lon !== "number") return;
+      const pt = projection([item.lon, item.lat]);
+      if (!pt) return;
+      const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+      g.setAttribute("transform", `translate(${pt[0]}, ${pt[1]})`);
+      const rect = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+      rect.setAttribute("x", -4.5); rect.setAttribute("y", -4.5);
+      rect.setAttribute("width", 9); rect.setAttribute("height", 9);
+      rect.setAttribute("fill", "#fb923c"); rect.setAttribute("stroke", "#070b12");
+      g.appendChild(rect);
+      const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      t.setAttribute("class", "label-text");
+      t.setAttribute("y", 14); t.setAttribute("text-anchor", "middle");
+      t.textContent = item.type_label;
+      g.appendChild(t);
+      layer.appendChild(g);
+    });
   }
 
   function renderMarkers() {
@@ -241,13 +321,27 @@
 
   function renderNewsCards(items) {
     const body = document.getElementById("panel-body");
-    if (!items || !items.length) {
-      body.innerHTML = `<div class="card">該当ニュースがまだありません（data/news.jsonを確認してください）。</div>`;
+    const tagBar = `
+      <div class="card" style="padding:6px; display:flex; gap:4px; flex-wrap:wrap;">
+        ${[["all","すべて"],["規制・制裁","規制・制裁"],["インフラ","インフラ"],["海運","海運"]].map(([k,lbl]) =>
+          `<button class="ctrl-inline ${tagFilter===k?"active":""}" onclick="setTagFilter('${k}')">${lbl}</button>`
+        ).join("")}
+      </div>
+    `;
+    const filtered = (items || []).filter(a => {
+      const tags = a.tags || [];
+      const tagOk = tagFilter === "all" || tags.includes(tagFilter);
+      const qOk = matchesSearch(`${a.title_ja} ${a.title_original} ${a.source_name} ${tags.join(" ")}`);
+      return tagOk && qOk;
+    });
+    if (!filtered.length) {
+      body.innerHTML = tagBar + `<div class="card">該当ニュースがありません。</div>`;
       return;
     }
-    body.innerHTML = items.map(a => {
+    body.innerHTML = tagBar + filtered.map(a => {
       const ja = a.title_ja || a.title_original;
       const showOrig = a.title_ja && a.title_original && a.title_ja !== a.title_original;
+      const tagsHtml = (a.tags || []).map(t => `<span class="tag">${t}</span>`).join("");
       return `
         <a class="card" href="${a.source_url}" target="_blank" rel="noopener noreferrer">
           <div class="meta">
@@ -256,6 +350,7 @@
           </div>
           <div class="title">${ja}</div>
           ${showOrig ? `<div class="orig">原文: ${a.title_original}</div>` : ""}
+          ${tagsHtml ? `<div class="tags">${tagsHtml}</div>` : ""}
         </a>
       `;
     }).join("");
@@ -263,12 +358,15 @@
 
   function renderWeapons() {
     const body = document.getElementById("panel-body");
-    if (!weaponsData || !Array.isArray(weaponsData.items)) {
-      body.innerHTML = `<div class="card">data/weapons.json を読み込めませんでした。</div>`;
+    const list = (weaponsData?.items || []).filter(w =>
+      matchesSearch(`${w.name} ${w.country} ${w.category} ${JSON.stringify(w.specs || {})}`)
+    );
+    if (!list.length) {
+      body.innerHTML = `<div class="card">該当する兵器・装備データがありません。</div>`;
       return;
     }
-    const policy = `<div class="card" style="border-color:var(--warn);font-size:11px;color:#fcd34d;">${weaponsData.policy}</div>`;
-    const cards = weaponsData.items.map(w => {
+    const policy = `<div class="card" style="border-color:var(--warn);font-size:11px;color:#fcd34d;">${weaponsData.policy || ""}</div>`;
+    const cards = list.map(w => {
       const specs = Object.entries(w.specs || {}).map(([k, v]) => {
         const cls = String(v).includes("不明") ? "unknown" : "";
         return `<div class="spec-box"><div style="color:var(--text-muted);font-size:9px;">${k}</div><div class="${cls}">${v}</div></div>`;
@@ -287,48 +385,33 @@
     body.innerHTML = policy + cards;
   }
 
- function renderDeployments() {
-  const body = document.getElementById("panel-body");
-  const list = deployData?.deployments || [];
-  if (!list.length) {
-    body.innerHTML = `<div class="card">data/deployments.json を読み込めませんでした。</div>`;
-    return;
-  }
-
-  const controls = `
-    <div class="card" style="padding:7px; display:flex; flex-direction:column; gap:6px;">
-      <div style="display:flex; gap:4px; flex-wrap:wrap;">
-        <button class="ctrl-inline ${deployShowAll ? "active" : ""}" onclick="setDeployScope(true)">全拠点表示 (${list.length})</button>
-        <button class="ctrl-inline ${!deployShowAll ? "active" : ""}" onclick="setDeployScope(false)">選択拠点のみ</button>
-      </div>
-      <div style="display:flex; gap:4px; flex-wrap:wrap;">
-        ${[
-          ["all", "すべて"],
-          ["us", "米軍"],
-          ["un", "国連軍"],
-          ["base", "各国基地/NATO"],
-          ["conflict", "紛争/多国籍"]
-        ].map(([k, lbl]) => `
-          <button class="ctrl-inline ${deployGroupFilter === k ? "active" : ""}" onclick="setDeployGroup('${k}')">${lbl}</button>
-        `).join("")}
-      </div>
-    </div>
-  `;
-
-  let items = deployShowAll
-    ? list
-    : list.filter(d => !d.node_id || d.node_id === selectedId);
-  if (deployGroupFilter !== "all") {
-    items = items.filter(d => d.group === deployGroupFilter);
-  }
-
-  const rows = items.length
-    ? items.map(d => `
-      <div class="card">
-        <div class="meta">
-          <span class="source">${d.group_label || d.theater}</span>
-          <span>${d.actor}</span>
+  function renderDeployments() {
+    const body = document.getElementById("panel-body");
+    const list = deployData?.deployments || [];
+    if (!list.length) {
+      body.innerHTML = `<div class="card">data/deployments.json を読み込めませんでした。</div>`;
+      return;
+    }
+    const controls = `
+      <div class="card" style="padding:7px; display:flex; flex-direction:column; gap:6px;">
+        <div style="display:flex; gap:4px; flex-wrap:wrap;">
+          <button class="ctrl-inline ${deployShowAll ? "active" : ""}" onclick="setDeployScope(true)">全拠点表示 (${list.length})</button>
+          <button class="ctrl-inline ${!deployShowAll ? "active" : ""}" onclick="setDeployScope(false)">選択拠点のみ</button>
         </div>
+        <div style="display:flex; gap:4px; flex-wrap:wrap;">
+          ${[["all","すべて"],["us","米軍"],["un","国連軍"],["base","各国基地/NATO"],["conflict","紛争/多国籍"]].map(([k,lbl]) =>
+            `<button class="ctrl-inline ${deployGroupFilter===k?"active":""}" onclick="setDeployGroup('${k}')">${lbl}</button>`
+          ).join("")}
+        </div>
+      </div>
+    `;
+    let items = deployShowAll ? list : list.filter(d => !d.node_id || d.node_id === selectedId);
+    if (deployGroupFilter !== "all") items = items.filter(d => d.group === deployGroupFilter);
+    items = items.filter(d => matchesSearch(`${d.theater} ${d.actor} ${d.assets} ${d.status} ${d.group_label}`));
+
+    const rows = items.length ? items.map(d => `
+      <div class="card">
+        <div class="meta"><span class="source">${d.group_label || d.theater}</span><span>${d.actor}</span></div>
         <div class="title" style="font-weight:700;">${d.theater}</div>
         <div class="orig" style="margin-top:4px; color:var(--text-main);">戦力・施設: ${d.assets}</div>
         <div class="orig" style="margin-top:3px;">態勢: ${d.status}</div>
@@ -337,36 +420,93 @@
           一次資料: <a href="${d.source_url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">${d.source_title}</a>
         </div>
       </div>
-    `).join("")
-    : `<div class="card">条件に一致する展開情報がありません。「全拠点表示」または「すべて」を選択してください。</div>`;
+    `).join("") : `<div class="card">条件に一致する展開情報がありません。</div>`;
 
-  body.innerHTML =
-    `<div class="card" style="border-color:var(--warn);font-size:11px;color:#fcd34d;">${deployData.policy || ""}</div>` +
-    controls +
-    rows;
-}
+    body.innerHTML = `<div class="card" style="border-color:var(--warn);font-size:11px;color:#fcd34d;">${deployData.policy || ""}</div>` + controls + rows;
+  }
 
-window.setDeployScope = (showAll) => { deployShowAll = showAll; renderDeployments(); };
-window.setDeployGroup = (grp) => { deployGroupFilter = grp; renderDeployments(); };
+  function renderInfrastructure() {
+    const body = document.getElementById("panel-body");
+    const list = infraData?.items || [];
+    if (!list.length) {
+      body.innerHTML = `<div class="card">data/infrastructure.json を読み込めませんでした。</div>`;
+      return;
+    }
+    const controls = `
+      <div class="card" style="padding:7px; display:flex; flex-direction:column; gap:6px;">
+        <div style="display:flex; gap:4px; flex-wrap:wrap;">
+          <button class="ctrl-inline ${infraShowAll ? "active" : ""}" onclick="setInfraScope(true)">全施設表示 (${list.length})</button>
+          <button class="ctrl-inline ${!infraShowAll ? "active" : ""}" onclick="setInfraScope(false)">選択拠点周辺</button>
+        </div>
+        <div style="display:flex; gap:4px; flex-wrap:wrap;">
+          ${[["all","すべて"],["lng","LNG基地"],["refinery","製油所"],["power","発電網"],["grid","送電網"]].map(([k,lbl]) =>
+            `<button class="ctrl-inline ${infraTypeFilter===k?"active":""}" onclick="setInfraType('${k}')">${lbl}</button>`
+          ).join("")}
+        </div>
+      </div>
+    `;
+    let items = infraShowAll ? list : list.filter(x => x.node_id === selectedId);
+    if (infraTypeFilter !== "all") items = items.filter(x => x.type === infraTypeFilter);
+    items = items.filter(x => matchesSearch(`${x.name} ${x.country} ${x.type_label} ${x.capacity} ${x.status}`));
+
+    const rows = items.length ? items.map(x => `
+      <div class="card">
+        <div class="meta"><span class="source">${x.type_label} / ${x.country}</span><span>${x.status}</span></div>
+        <div class="title" style="font-weight:700;">${x.name}</div>
+        <div class="orig" style="margin-top:4px; color:var(--text-main);">規模・備考: ${x.capacity}</div>
+        <div class="orig" style="margin-top:6px;">
+          一次/準一次資料: <a href="${x.source_url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">${x.source_title}</a>
+        </div>
+      </div>
+    `).join("") : `<div class="card">条件に一致するインフラ情報がありません。</div>`;
+
+    body.innerHTML = `<div class="card" style="border-color:var(--warn);font-size:11px;color:#fcd34d;">${infraData.policy || ""}</div>` + controls + rows;
+  }
+
+  function renderAlerts() {
+    const body = document.getElementById("panel-body");
+    const alerts = (alertsMetricsData?.alerts || []).filter(a =>
+      matchesSearch(`${a.region} ${a.level} ${a.summary} ${a.source_title}`)
+    );
+    if (!alerts.length) {
+      body.innerHTML = `<div class="card">該当する海上安全アラート・規制情報がありません。</div>`;
+      return;
+    }
+    body.innerHTML = alerts.map(a => `
+      <div class="card">
+        <div class="meta"><span class="source" style="color:var(--warn);">${a.level}</span><span>${a.region}</span></div>
+        <div class="title">${a.summary}</div>
+        <div class="orig" style="margin-top:6px;">
+          出典: <a href="${a.source_url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">${a.source_title}</a>
+        </div>
+      </div>
+    `).join("");
+  }
 
   function renderRightPanel() {
     if (currentTab === "weapons") return renderWeapons();
     if (currentTab === "deploy") return renderDeployments();
+    if (currentTab === "infra") return renderInfrastructure();
+    if (currentTab === "alerts") return renderAlerts();
     const feeds = newsData?.feeds || {};
-    if (currentTab === "war") {
-      return renderNewsCards(feeds.global_conflict?.items || []);
-    }
+    if (currentTab === "war") return renderNewsCards(feeds.global_conflict?.items || []);
     const localItems = feeds[selectedId]?.items || feeds.global_resources?.items || [];
     renderNewsCards(localItems);
   }
 
   function renderLeft() {
     const ll = document.getElementById("layer-list");
-    ll.innerHTML = Object.entries(CATEGORIES).map(([k, v]) => `
+    const catHtml = Object.entries(CATEGORIES).map(([k, v]) => `
       <button class="layer-btn ${activeLayers.has(k) ? "" : "inactive"}" onclick="toggleLayer('${k}')">
         <span style="display:flex;align-items:center;gap:7px;"><span class="dot" style="background:${v.color}"></span>${v.label}</span>
       </button>
     `).join("");
+    const infraBtn = `
+      <button class="layer-btn ${showInfraLayer ? "" : "inactive"}" onclick="toggleInfraLayer()">
+        <span style="display:flex;align-items:center;gap:7px;"><span class="dot" style="background:#fb923c"></span>重要インフラ（LNG/送電）</span>
+      </button>
+    `;
+    ll.innerHTML = catHtml + infraBtn;
 
     const nl = document.getElementById("node-list");
     nl.innerHTML = MONITOR_DATA.filter(d => activeLayers.has(d.cat)).map(d => `
@@ -377,19 +517,41 @@ window.setDeployGroup = (grp) => { deployGroupFilter = grp; renderDeployments();
   }
 
   window.toggleLayer = (k) => { activeLayers.has(k) ? activeLayers.delete(k) : activeLayers.add(k); renderAll(); };
+  window.toggleInfraLayer = () => { showInfraLayer = !showInfraLayer; renderLeft(); renderInfraLayer(); };
   window.selectNode = (id) => { selectedId = id; currentTab = "local"; syncTabs(); renderAll(); };
+  window.setDeployScope = (v) => { deployShowAll = v; renderDeployments(); };
+  window.setDeployGroup = (g) => { deployGroupFilter = g; renderDeployments(); };
+  window.setInfraScope = (v) => { infraShowAll = v; renderInfrastructure(); };
+  window.setInfraType = (t) => { infraTypeFilter = t; renderInfrastructure(); };
+  window.setTagFilter = (t) => { tagFilter = t; renderRightPanel(); };
 
   function syncTabs() {
-    document.getElementById("tab-local").classList.toggle("active", currentTab === "local");
-    document.getElementById("tab-war").classList.toggle("active", currentTab === "war");
-    document.getElementById("tab-weapons").classList.toggle("active", currentTab === "weapons");
-    document.getElementById("tab-deploy").classList.toggle("active", currentTab === "deploy");
+    const map = {
+      local: "tab-local", war: "tab-war", weapons: "tab-weapons",
+      deploy: "tab-deploy", infra: "tab-infra", alerts: "tab-alerts"
+    };
+    Object.entries(map).forEach(([k, id]) => {
+      document.getElementById(id).classList.toggle("active", currentTab === k);
+    });
   }
 
   document.getElementById("tab-local").onclick = () => { currentTab = "local"; syncTabs(); renderRightPanel(); };
   document.getElementById("tab-war").onclick = () => { currentTab = "war"; syncTabs(); renderRightPanel(); };
   document.getElementById("tab-weapons").onclick = () => { currentTab = "weapons"; syncTabs(); renderRightPanel(); };
   document.getElementById("tab-deploy").onclick = () => { currentTab = "deploy"; syncTabs(); renderRightPanel(); };
+  document.getElementById("tab-infra").onclick = () => { currentTab = "infra"; syncTabs(); renderRightPanel(); };
+  document.getElementById("tab-alerts").onclick = () => { currentTab = "alerts"; syncTabs(); renderRightPanel(); };
+
+  document.getElementById("search-input").addEventListener("input", (e) => {
+    searchQuery = e.target.value;
+    renderRightPanel();
+  });
+  document.getElementById("btn-search-clear").onclick = () => {
+    searchQuery = "";
+    document.getElementById("search-input").value = "";
+    renderRightPanel();
+  };
+
   document.getElementById("btn-reload").onclick = () => { remaining = 900; fetchJsonData(); };
   document.getElementById("btn-auto").onclick = (e) => {
     autoRefresh = !autoRefresh;
@@ -406,7 +568,7 @@ window.setDeployGroup = (grp) => { deployGroupFilter = grp; renderDeployments();
     document.getElementById("countdown").textContent = `${m}:${s}`;
   }, 1000);
 
-  function renderAll() { renderLeft(); renderMarkers(); renderRightPanel(); }
+  function renderAll() { renderLeft(); renderMarkers(); renderInfraLayer(); renderRightPanel(); }
   renderAll();
   loadMap();
   fetchJsonData();
