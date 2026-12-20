@@ -67,6 +67,14 @@
     .map-container { position: relative; background: radial-gradient(circle at center, #0f1b2e 0%, #060a10 100%); overflow: hidden; }
     #map-svg { width: 100%; height: 100%; display: block; cursor: grab; }
     #map-svg.dragging { cursor: grabbing; }
+    .map-tooltip {
+      position: absolute; top: 12px; left: 12px; max-width: 340px;
+      background: rgba(10, 16, 27, 0.94); border: 1px solid var(--accent); border-radius: 6px;
+      padding: 7px 10px; font-size: 11px; line-height: 1.45; color: var(--text-main);
+      pointer-events: none; z-index: 8; display: none; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    }
+    .map-tooltip .tt-head { font-weight: 700; color: var(--accent); margin-bottom: 2px; }
+    .map-tooltip .tt-sub { color: var(--text-sub); font-size: 10px; }
     .map-controls {
       position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 5px; z-index: 5;
     }
@@ -78,7 +86,11 @@
     .country { fill: #1a273b; stroke: #334966; stroke-width: 0.55; }
     .country:hover { fill: #263a57; }
     .marker-group { cursor: pointer; }
-    .label-text { font-size: 10px; fill: #f1f5f9; paint-order: stroke; stroke: #070b12; stroke-width: 3px; pointer-events: none; }
+    .label-text {
+      font-size: 10px; fill: #f1f5f9; paint-order: stroke;
+      stroke: #070b12; stroke-width: 3px; pointer-events: none;
+    }
+    .label-text.alert-label { fill: #fef08a; }
 
     .search-row { display: flex; gap: 5px; margin-bottom: 6px; }
     .search-input {
@@ -116,6 +128,7 @@
   </div>
   <div class="header-meta">
     <span class="badge" id="news-updated">JSON更新: --</span>
+    <span class="badge" id="zoom-badge">1.0x</span>
     <button class="ctrl-inline active" id="btn-auto">自動更新: ON</button>
     <span class="badge" id="countdown">15:00</span>
     <button class="ctrl-inline" id="btn-reload">↻ 再読込</button>
@@ -139,6 +152,7 @@
   </aside>
 
   <section class="map-container">
+    <div class="map-tooltip" id="map-tooltip"></div>
     <svg id="map-svg" viewBox="0 0 1000 520">
       <g id="map-root">
         <g id="countries-layer"></g>
@@ -242,14 +256,34 @@
   let isDragging = false;
   let dragStartX = 0;
   let dragStartY = 0;
+  let lastLabelBucket = -1;
 
   const projection = (window.d3 && d3.geoNaturalEarth1)
     ? d3.geoNaturalEarth1().scale(185).translate([500, 265]) : null;
   const pathGen = projection ? d3.geoPath(projection) : null;
 
+  function getLabelBucket() {
+    if (zoomScale >= 2.6) return 2; // 高倍率：全レイヤー表示
+    if (zoomScale >= 1.6) return 1; // 中倍率：拠点＋展開＋インフラ
+    return 0;                       // 全体表示：拠点のみ
+  }
+
   function applyMapTransform() {
     const root = document.getElementById("map-root");
-    if (root) root.setAttribute("transform", `translate(${panX}, ${panY}) scale(${zoomScale})`);
+    if (root) {
+      root.setAttribute("transform", `translate(${panX}, ${panY}) scale(${zoomScale})`);
+    }
+    const badge = document.getElementById("zoom-badge");
+    if (badge) badge.textContent = `${zoomScale.toFixed(1)}x`;
+
+    const bucket = getLabelBucket();
+    if (bucket !== lastLabelBucket) {
+      lastLabelBucket = bucket;
+      renderInfraLayer();
+      renderDeployLayer();
+      renderAlertsLayer();
+      renderMarkers();
+    }
   }
 
   function setupMapZoomPan() {
@@ -292,6 +326,35 @@
     document.getElementById("btn-zoom-reset").onclick = () => {
       zoomScale = 1; panX = 0; panY = 0;
       applyMapTransform();
+    };
+  }
+
+  function showMapTooltip(title, meta, detail) {
+    const el = document.getElementById("map-tooltip");
+    if (!el) return;
+    el.innerHTML = `
+      <div class="tt-head">${title}</div>
+      ${meta ? `<div class="tt-sub">${meta}</div>` : ""}
+      ${detail ? `<div style="margin-top:3px;">${detail}</div>` : ""}
+    `;
+    el.style.display = "block";
+  }
+
+  function hideMapTooltip() {
+    const el = document.getElementById("map-tooltip");
+    if (el) el.style.display = "none";
+  }
+
+  function attachHoverEvents(g, title, meta, detail) {
+    g.addEventListener("mouseenter", () => showMapTooltip(title, meta, detail));
+    g.addEventListener("mouseleave", hideMapTooltip);
+  }
+
+  function scaledTextAttrs(baseY) {
+    const inv = 1 / Math.sqrt(Math.max(1, zoomScale));
+    return {
+      y: (baseY * inv).toFixed(2),
+      style: `font-size:${(10 * inv).toFixed(2)}px; stroke-width:${(3 * inv).toFixed(2)}px;`
     };
   }
 
@@ -359,6 +422,8 @@
     const layer = document.getElementById("infra-layer");
     layer.innerHTML = "";
     if (!showInfraLayer || !projection) return;
+    const showLabel = getLabelBucket() >= 1;
+
     (infraData?.items || []).forEach(item => {
       if (typeof item.lat !== "number" || typeof item.lon !== "number") return;
       const pt = projection([item.lon, item.lat]);
@@ -380,11 +445,24 @@
       rect.setAttribute("fill", "#fb923c"); rect.setAttribute("stroke", "#070b12");
       rect.setAttribute("stroke-width", "1.2");
       g.appendChild(rect);
-      const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
-      t.setAttribute("class", "label-text");
-      t.setAttribute("y", 14); t.setAttribute("text-anchor", "middle");
-      t.textContent = item.type_label;
-      g.appendChild(t);
+
+      if (showLabel) {
+        const attr = scaledTextAttrs(15);
+        const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        t.setAttribute("class", "label-text");
+        t.setAttribute("y", attr.y);
+        t.setAttribute("style", attr.style);
+        t.setAttribute("text-anchor", "middle");
+        t.textContent = item.type_label;
+        g.appendChild(t);
+      }
+
+      attachHoverEvents(
+        g,
+        item.name,
+        `${item.type_label} / ${item.country} (${item.status || ""})`,
+        item.capacity || ""
+      );
       layer.appendChild(g);
     });
   }
@@ -393,6 +471,8 @@
     const layer = document.getElementById("deploy-layer");
     layer.innerHTML = "";
     if (!showDeployLayer || !projection) return;
+    const showLabel = getLabelBucket() >= 1;
+
     (deployData?.deployments || []).forEach(d => {
       if (typeof d.lat !== "number" || typeof d.lon !== "number") return;
       const pt = projection([d.lon, d.lat]);
@@ -414,11 +494,24 @@
       diamond.setAttribute("stroke", "#070b12");
       diamond.setAttribute("stroke-width", "1.3");
       g.appendChild(diamond);
-      const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
-      t.setAttribute("class", "label-text");
-      t.setAttribute("y", -10); t.setAttribute("text-anchor", "middle");
-      t.textContent = (d.actor || "").split(" ")[0];
-      g.appendChild(t);
+
+      if (showLabel) {
+        const attr = scaledTextAttrs(-11);
+        const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        t.setAttribute("class", "label-text");
+        t.setAttribute("y", attr.y);
+        t.setAttribute("style", attr.style);
+        t.setAttribute("text-anchor", "middle");
+        t.textContent = (d.actor || "").split(" ")[0];
+        g.appendChild(t);
+      }
+
+      attachHoverEvents(
+        g,
+        `${d.group_label || "展開情報"} — ${d.actor || ""}`,
+        d.theater || "",
+        `態勢: ${d.status || ""} / ${d.exact_realtime_position || "不明"}`
+      );
       layer.appendChild(g);
     });
   }
@@ -427,6 +520,8 @@
     const layer = document.getElementById("alerts-layer");
     layer.innerHTML = "";
     if (!showAlertsLayer || !projection) return;
+    const showLabel = getLabelBucket() >= 2;
+
     (alertsMetricsData?.alerts || []).forEach(a => {
       if (typeof a.lat !== "number" || typeof a.lon !== "number") return;
       const pt = projection([a.lon, a.lat]);
@@ -447,11 +542,24 @@
       tri.setAttribute("stroke", "#070b12");
       tri.setAttribute("stroke-width", "1.2");
       g.appendChild(tri);
-      const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
-      t.setAttribute("class", "label-text");
-      t.setAttribute("y", -9); t.setAttribute("text-anchor", "middle");
-      t.textContent = a.level;
-      g.appendChild(t);
+
+      if (showLabel) {
+        const attr = scaledTextAttrs(15);
+        const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        t.setAttribute("class", "label-text alert-label");
+        t.setAttribute("y", attr.y);
+        t.setAttribute("style", attr.style);
+        t.setAttribute("text-anchor", "middle");
+        t.textContent = a.level;
+        g.appendChild(t);
+      }
+
+      attachHoverEvents(
+        g,
+        `[${a.level}] ${a.region}`,
+        `出典: ${a.source_title || ""}`,
+        a.summary || ""
+      );
       layer.appendChild(g);
     });
   }
@@ -459,6 +567,8 @@
   function renderMarkers() {
     const layer = document.getElementById("markers-layer");
     layer.innerHTML = "";
+    const showLabel = getLabelBucket() >= 0;
+
     MONITOR_DATA.filter(d => activeLayers.has(d.cat)).forEach(item => {
       const pt = projection ? projection([item.lon, item.lat]) : [500, 260];
       if (!pt) return;
@@ -472,12 +582,19 @@
       c.setAttribute("stroke", item.id === selectedId ? "#fff" : "#070b12");
       c.setAttribute("stroke-width", 1.5);
       g.appendChild(c);
-      const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
-      t.setAttribute("class", "label-text");
-      t.setAttribute("y", -10);
-      t.setAttribute("text-anchor", "middle");
-      t.textContent = item.name;
-      g.appendChild(t);
+
+      if (showLabel) {
+        const attr = scaledTextAttrs(-11);
+        const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        t.setAttribute("class", "label-text");
+        t.setAttribute("y", attr.y);
+        t.setAttribute("style", attr.style);
+        t.setAttribute("text-anchor", "middle");
+        t.textContent = item.name;
+        g.appendChild(t);
+      }
+
+      attachHoverEvents(g, item.name, `拠点 / ${CATEGORIES[item.cat].label}`, "クリックで地域ニュースを表示");
       layer.appendChild(g);
     });
   }
@@ -534,13 +651,14 @@
         const cls = String(v).includes("不明") ? "unknown" : "";
         return `<div class="spec-box"><div style="color:var(--text-muted);font-size:9px;">${k}</div><div class="${cls}">${v}</div></div>`;
       }).join("");
+      const src = w.primary_source || {};
       return `
         <div class="card">
           <div class="meta"><span class="source">${w.country} / ${w.category}</span></div>
           <div class="title" style="font-weight:700;">${w.name}</div>
           <div class="spec-grid">${specs}</div>
           <div class="orig" style="margin-top:6px;">
-            一次資料: <a href="${w.primary_source.url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">${w.primary_source.title}</a>
+            一次資料: <a href="${src.url || "#"}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">${src.title || "出典"}</a>
           </div>
         </div>
       `;
