@@ -1,0 +1,69 @@
+{
+  "updated_at": "2026-12-20T00:00:00Z",
+  "policy": "性能数値は一次資料（公式ファクトシート・メーカー公式資料・SIPRI等）で確認できたもののみ記載。非公開・確認不能な項目は「不明」と明記。",
+  "items": [
+    {
+      "id": "f35a",
+      "country": "アメリカ（多国籍運用）",
+      "name": "F-35A ライトニングII",
+      "category": "戦闘機",
+      "specs": {
+        "max_speed": "マッハ1.6（約1,976 km/h）",
+        "combat_radius": "1,093 km以上（機内燃料）",
+        "max_takeoff_weight": "31,751 kg",
+        "rcs_stealth_value": "不明（機密・非公開）"
+      },
+      "primary_source": {
+        "title": "U.S. Air Force - F-35A Lightning II Fact Sheet",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/478441/f-35a-lightning-ii/"
+      }
+    },
+    {
+      "id": "himars",
+      "country": "アメリカ（複数国供与）",
+      "name": "M142 HIMARS",
+      "category": "多連装ロケット砲",
+      "specs": {
+        "launcher_capacity": "GMLRS 6発 または ATACMS 1発",
+        "gmlrs_range": "約70 km以上（公式発表ベース）",
+        "max_exact_range_prsm": "不明（運用型により非公開部分あり）",
+        "crew": "3名"
+      },
+      "primary_source": {
+        "title": "Lockheed Martin - HIMARS Official Product Page",
+        "url": "https://www.lockheedmartin.com/en-us/products/himars.html"
+      }
+    },
+    {
+      "id": "type10",
+      "country": "日本",
+      "name": "10式戦車",
+      "category": "主力戦車",
+      "specs": {
+        "combat_weight": "約44トン",
+        "main_gun": "44口径120mm滑腔砲",
+        "max_speed": "約70 km/h（前進・後退）",
+        "armor_penetration_exact": "不明（機密・非公開）",
+        "armor_thickness_exact": "不明（機密・非公開）"
+      },
+      "primary_source": {
+        "title": "陸上自衛隊 - 10式戦車 公式装備紹介",
+        "url": "https://www.mod.go.jp/gsdf/equipment/ve/10tk.html"
+      }
+    },
+    {
+      "id": "arms_transfers_db",
+      "country": "国際（移転データ）",
+      "name": "主要通常兵器 移転トレンド（TIV）",
+      "category": "データベース参照",
+      "specs": {
+        "coverage": "航空機・装甲車両・艦艇・ミサイル等の主要通常兵器（1950年〜）",
+        "unit_price_exact": "不明（SIPRIのTIVは実売価格ではなく軍事資源移転量の独自指標）"
+      },
+      "primary_source": {
+        "title": "SIPRI Arms Transfers Database",
+        "url": "https://armstransfers.sipri.org/"
+      }
+    }
+  ]
+}
