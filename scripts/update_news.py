@@ -9,7 +9,6 @@ import requests
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 OUTPUT_PATH = "data/news.json"
 
-# 既存 index.html のノードIDと紐付けた検索クエリ（資源＋戦争・紛争）
 QUERIES = {
     "global_conflict": {
         "label": "世界の戦争・紛争",
@@ -36,9 +35,25 @@ QUERIES = {
     "e4": {"label": "カザフスタン", "ja": "カザフスタン ウラン OR 原油", "en": "Kazakhstan uranium OR oil"},
 }
 
+POLICY_KEYWORDS = (
+    "sanction", "export control", "tariff", "ban", "restriction", "embargo",
+    "制裁", "輸出規制", "関税", "禁輸", "制限"
+)
+
+
+def classify_tags(text: str) -> list[str]:
+    low = (text or "").lower()
+    tags = []
+    if any(k in low for k in POLICY_KEYWORDS):
+        tags.append("規制・制裁")
+    if any(k in low for k in ("lng", "refinery", "grid", "power", "pipeline", "製油所", "送電", "発電", "lng")):
+        tags.append("インフラ")
+    if any(k in low for k in ("maritime", "shipping", "vessel", "tanker", "海運", "商船", "タンカー")):
+        tags.append("海運")
+    return tags
+
 
 def _fallback_translate_google(texts: list[str]) -> list[str]:
-    """APIキー無し/失敗時のフォールバック和訳（1件ずつ安全に試行）"""
     out = []
     for t in texts:
         if not t:
@@ -61,14 +76,16 @@ def _fallback_translate_google(texts: list[str]) -> list[str]:
 
 
 def translate_to_ja(texts: list[str]) -> list[str]:
-    """GEMINI_API_KEY優先で一括和訳し、失敗時はフォールバック和訳"""
     if not texts:
         return texts
     if GEMINI_API_KEY:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+        url = (
+            f"https://generativelanguage.googleapis.com/v1beta/models/"
+            f"gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+        )
         prompt = (
-            "以下のニュース見出し配列を、意味を正確に保ったまま簡潔な日本語に翻訳し、"
-            "同じ要素数のJSON文字列配列のみを返してください。固有名詞・兵器名・機関名は正確に表記してください。\n\n"
+            "以下のニュース見出し配列を、軍事・外交・資源インフラの用語を正確に保った簡潔な日本語に翻訳し、"
+            "同じ要素数のJSON文字列配列のみを返してください。\n\n"
             + json.dumps(texts, ensure_ascii=False)
         )
         try:
@@ -91,14 +108,17 @@ def translate_to_ja(texts: list[str]) -> list[str]:
 
 def fetch_google_rss(query: str, lang: str = "ja", limit: int = 5) -> list[dict]:
     hl, gl, ceid = ("ja", "JP", "JP:ja") if lang == "ja" else ("en-US", "US", "US:en")
-    url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl={hl}&gl={gl}&ceid={ceid}"
+    q = f"{query} when:3d" if lang == "en" else query
+    url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&hl={hl}&gl={gl}&ceid={ceid}"
     feed = feedparser.parse(url)
     items = []
     for entry in feed.entries[:limit]:
         raw_title = getattr(entry, "title", "").strip()
         parts = raw_title.rsplit(" - ", 1)
         title = parts[0] if len(parts) == 2 else raw_title
-        source = getattr(getattr(entry, "source", None), "title", None) or (parts[1] if len(parts) == 2 else "Google News")
+        source = getattr(getattr(entry, "source", None), "title", None) or (
+            parts[1] if len(parts) == 2 else "Google News"
+        )
         items.append({
             "title_original": title,
             "title_ja": title if lang == "ja" else "",
@@ -106,12 +126,12 @@ def fetch_google_rss(query: str, lang: str = "ja", limit: int = 5) -> list[dict]
             "source_url": getattr(entry, "link", ""),
             "published_at": getattr(entry, "published", ""),
             "lang": lang,
+            "tags": classify_tags(title),
         })
     return items
 
 
-def fetch_gdelt_conflict(query_en: str, limit: int = 5) -> list[dict]:
-    """GDELT DOC 2.0 API（レート制限対策で5秒間隔を推奨）"""
+def fetch_gdelt_conflict(query_en: str, limit: int = 4) -> list[dict]:
     url = (
         "https://api.gdeltproject.org/api/v2/doc/doc"
         f"?query={urllib.parse.quote(query_en)}&mode=ArtList&maxrecords={limit}&format=json&timespan=1d"
@@ -121,17 +141,21 @@ def fetch_gdelt_conflict(query_en: str, limit: int = 5) -> list[dict]:
         if res.status_code != 200:
             return []
         articles = res.json().get("articles", [])
-        return [
-            {
-                "title_original": a.get("title", "").strip(),
+        out = []
+        for a in articles:
+            if not a.get("url"):
+                continue
+            title = a.get("title", "").strip()
+            out.append({
+                "title_original": title,
                 "title_ja": "",
                 "source_name": a.get("domain", "GDELT"),
                 "source_url": a.get("url", ""),
                 "published_at": a.get("seendate", ""),
                 "lang": a.get("language", "en"),
-            }
-            for a in articles if a.get("url")
-        ]
+                "tags": classify_tags(title),
+            })
+        return out
     except Exception as e:
         print(f"[warn] GDELT error: {e}")
         return []
@@ -154,16 +178,15 @@ def main():
         en_items = fetch_google_rss(cfg["en"], lang="en", limit=3)
         if node_id == "global_conflict":
             en_items.extend(fetch_gdelt_conflict(cfg["en"], limit=4))
-            time.sleep(5)  # GDELT DOC 2.0 APIの1リクエスト/5秒制限に配慮
+            time.sleep(5)
 
-        # 英語記事を一括和訳
         en_titles = [a["title_original"] for a in en_items]
         ja_titles = translate_to_ja(en_titles)
         for a, tj in zip(en_items, ja_titles):
             a["title_ja"] = tj
+            a["tags"] = list(set(a.get("tags", []) + classify_tags(tj)))
 
         articles.extend(en_items)
-        # URL重複排除
         seen = set()
         deduped = []
         for a in articles:
