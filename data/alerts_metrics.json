@@ -1,12 +1,56 @@
 {
   "updated_at": "2026-12-20T00:00:00Z",
   "verified_date": "2026-12",
-  "policy": "海上安全アラート・輸出管理/制裁・定量指標は一次/準一次資料の枠組みのみ記載。リアルタイム相場や個別船舶位置は「不明」または連携待ちと明記。",
+  "policy": "定量指標・LNG貯蔵率・自然災害・輸出規制は一次/準一次資料の枠組みのみ記載。API/CSV未連携の数値やリアルタイム被害は「不明（連携待ち）」と明記。",
   "metrics": [
-    { "label": "WTI原油", "value": "不明（要API/CSV連携）", "unit": "USD/bbl", "source": "EIA", "url": "https://www.eia.gov/" },
-    { "label": "LNG (TTF)", "value": "不明（要API/CSV連携）", "unit": "EUR/MWh", "source": "ENTSO-E/市場", "url": "https://www.entsoe.eu/" },
-    { "label": "金 (Gold)", "value": "不明（要API/CSV連携）", "unit": "USD/oz", "source": "FRED", "url": "https://fred.stlouisfed.org/" },
-    { "label": "銅 (Copper)", "value": "不明（要API/CSV連携）", "unit": "USD/t", "source": "FRED", "url": "https://fred.stlouisfed.org/" }
+    { "label": "WTI原油", "value": "不明（連携待ち）", "unit": "USD/bbl", "as_of": "未取得", "source": "EIA", "url": "https://www.eia.gov/" },
+    { "label": "米産油量 YoY", "value": "不明（連携待ち）", "unit": "% YoY", "as_of": "週次/月次", "source": "EIA", "url": "https://www.eia.gov/petroleum/supply/weekly/" },
+    { "label": "LNG (TTF)", "value": "不明（連携待ち）", "unit": "EUR/MWh", "as_of": "未取得", "source": "ENTSO-E", "url": "https://www.entsoe.eu/" },
+    { "label": "EUガス貯蔵率", "value": "不明（連携待ち）", "unit": "% full", "as_of": "日次", "source": "GIE AGSI+", "url": "https://agsi.gie.eu/" },
+    { "label": "鉄鉱石 (62%Fe)", "value": "不明（連携待ち）", "unit": "USD/t", "as_of": "未取得", "source": "UN Comtrade/市場", "url": "https://comtradeplus.un.org/" },
+    { "label": "金 (Gold)", "value": "不明（連携待ち）", "unit": "USD/oz", "as_of": "未取得", "source": "FRED", "url": "https://fred.stlouisfed.org/" },
+    { "label": "銅 (Copper)", "value": "不明（連携待ち）", "unit": "USD/t", "as_of": "未取得", "source": "FRED", "url": "https://fred.stlouisfed.org/" }
+  ],
+  "disasters": [
+    {
+      "id": "dis-eq-feed",
+      "node_id": "c5",
+      "kind": "地震",
+      "severity": "WATCH",
+      "lat": 23.9,
+      "lon": 121.6,
+      "region": "西太平洋・台湾〜琉球弧監視帯",
+      "summary": "環太平洋造山帯の地震・津波監視枠組み（直近M6.0+の個別確定値はAPI連携待ち）。",
+      "impact": "港湾・海底ケーブル・半導体/発電インフラ",
+      "source_title": "USGS Earthquake Hazards",
+      "source_url": "https://earthquake.usgs.gov/"
+    },
+    {
+      "id": "dis-tc-feed",
+      "node_id": "k3",
+      "kind": "台風/サイクロン",
+      "severity": "SEASONAL",
+      "lat": 14.5,
+      "lon": 125.0,
+      "region": "南シナ海・フィリピン海航路",
+      "summary": "熱帯低気圧・強風域による荷役停止・迂回リスク監視枠組み。",
+      "impact": "コンテナ航路・LNG受入基地",
+      "source_title": "GDACS",
+      "source_url": "https://www.gdacs.org/"
+    },
+    {
+      "id": "dis-dr-panama",
+      "node_id": "k4",
+      "kind": "干ばつ/水文",
+      "severity": "MONITOR",
+      "lat": 9.1,
+      "lon": -79.7,
+      "region": "パナマ運河流域",
+      "summary": "流域水位・喫水制限・通航枠の公式発表を継続監視。",
+      "impact": "LNG・穀物・コンテナ通航",
+      "source_title": "ReliefWeb",
+      "source_url": "https://reliefweb.int/"
+    }
   ],
   "alerts": [
     {
