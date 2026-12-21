@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:37:15.510534+00:00",
+  "updated_at": "2026-12-21T20:29:44.372314+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -8,15 +8,6 @@
     "global_conflict": {
       "label": "世界の戦争・紛争",
       "items": [
-        {
-          "title_original": "米・イラン停戦合意に至らずも、一喜一憂せず時間分散で投資を続けるのが得策な理由 野村證券ストラテジストが解説",
-          "title_ja": "米・イラン停戦合意に至らずも、一喜一憂せず時間分散で投資を続けるのが得策な理由 野村證券ストラテジストが解説",
-          "source_name": "野村證券",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PSFJENWpKWXNXV3k0Ql9SanNIWXhPNWRxV3VhWDg4RVEtSWVzQ19MR2JtRzlmRWsxbmVCSWhScVRMU1BEZmtMTjlBVDYzdGI5aTRLa19FekRURVozcl93?oc=5",
-          "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
         {
           "title_original": "米イラン戦争はいかにして地域安全保障を再編しているか",
           "title_ja": "米イラン戦争はいかにして地域安全保障を再編しているか",
@@ -41,6 +32,15 @@
           "source_name": "Meiji NOW",
           "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43aWhvSG9YTmttUU1jTElUeVRzWE5wNXNIQzNSMEJKNHpxdHhzSzBnVFpVelUwOWZ6YWotVDdnTWVrSGJHSGszNzJMSDFNQQ?oc=5",
           "published_at": "Mon, 21 Dec 2026 02:09:17 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "豊川で海軍工廠跡地見学会 「戦争の生々しい姿残っている」と参加者",
+          "title_ja": "豊川で海軍工廠跡地見学会 「戦争の生々しい姿残っている」と参加者",
+          "source_name": "東愛知新聞社",
+          "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLWTU0ZVJrRll2cEtZb0pQRDlhblh2dWFpNVJGaE81ZGhTOGx6UFJMVGk5UThORXNBNktPUDFnUC15dmZLcjdPYzdiVlI4OGNQdkxRNzNUdWZfTTVQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 15:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -86,11 +86,20 @@
           "tags": []
         },
         {
-          "title_original": "原油は上昇して始まる＝ＮＹ原油オープン",
-          "title_ja": "原油は上昇して始まる＝ＮＹ原油オープン",
+          "title_original": "原油は０．８５％高＝ＮＹ原油終値",
+          "title_ja": "原油は０．８５％高＝ＮＹ原油終値",
           "source_name": "みんかぶ FX/為替",
-          "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vWlBZM2pyM2ViYmdBRVVZX1BIaXRlOFFYWldiRURLOXhhS1BUVnNMRU5HV3JScjNmY2FtRXdxRFQtWk1oeVluXw?oc=5",
-          "published_at": "Mon, 21 Dec 2026 14:11:49 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UdU8tMWpHWE5qOFp6ZXM3dWpHREpldVFkUnRiR1ppaHh5bUJ5NmJnbU1NT1RxMXJfQnFCMy1HMHAtUzRnc3RhTg?oc=5",
+          "published_at": "Mon, 21 Dec 2026 19:32:50 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "第1回南鳥島レアアース泥開発の推進に向けた検討会",
+          "title_ja": "第1回南鳥島レアアース泥開発の推進に向けた検討会",
+          "source_name": "内閣府ホームページ",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pa2lqTmJjWjBDc2FTRE95ckp1WE5sUlh0Y0N4NU92MGF2LWtQTmtPVXA1dW92b0o2Y1BCSVNZUnBLM0xhMksxVmw2TlRUaHR4WDlyUzhha2hkT2Vtcmt2cnl4OUhtY2xHSnR0SDMwTU9Va3Fo?oc=5",
+          "published_at": "Wed, 16 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -104,15 +113,6 @@
           "tags": [
             "インフラ"
           ]
-        },
-        {
-          "title_original": "第1回南鳥島レアアース泥開発の推進に向けた検討会",
-          "title_ja": "第1回南鳥島レアアース泥開発の推進に向けた検討会",
-          "source_name": "内閣府ホームページ",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pa2lqTmJjWjBDc2FTRE95ckp1WE5sUlh0Y0N4NU92MGF2LWtQTmtPVXA1dW92b0o2Y1BCSVNZUnBLM0xhMksxVmw2TlRUaHR4WDlyUzhha2hkT2Vtcmt2cnl4OUhtY2xHSnR0SDMwTU9Va3Fo?oc=5",
-          "published_at": "Wed, 16 Dec 2026 08:00:00 GMT",
-          "lang": "ja",
-          "tags": []
         },
         {
           "title_original": "Energy Fuels secures Aussie REE feedstock",
@@ -228,6 +228,15 @@
           ]
         },
         {
+          "title_original": "原油急騰の影響広がる【地域経済2026】㊤中東情勢",
+          "title_ja": "原油急騰の影響広がる【地域経済2026】㊤中東情勢",
+          "source_name": "中国新聞デジタル",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxYmtNTHBSV0hFbXAwSk9VVUZpRDNsWTdEMTJqbnJsZ3BqUllCdFRJVnNVWGpnSGc3X0Jfcll3aDlCMGR0SmdLOWROU3RaSmtscnU0Unp3YnRlZw?oc=5",
+          "published_at": "Mon, 21 Dec 2026 13:08:15 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "原油上昇、イランが中東でタンカー攻撃拡大－ブレント90ドル超",
           "title_ja": "原油上昇、イランが中東でタンカー攻撃拡大－ブレント90ドル超",
           "source_name": "TBS NEWS DIG",
@@ -239,31 +248,20 @@
           ]
         },
         {
-          "title_original": "原油急騰の影響広がる【地域経済2026】㊤中東情勢",
-          "title_ja": "原油急騰の影響広がる【地域経済2026】㊤中東情勢",
-          "source_name": "中国新聞デジタル",
-          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxYmtNTHBSV0hFbXAwSk9VVUZpRDNsWTdEMTJqbnJsZ3BqUllCdFRJVnNVWGpnSGc3X0Jfcll3aDlCMGR0SmdLOWROU3RaSmtscnU0Unp3YnRlZw?oc=5",
-          "published_at": "Mon, 21 Dec 2026 13:08:15 GMT",
+          "title_original": "〔JPXエネルギー〕ドバイ原油、しっかり＝円安と中東情勢警戒（21日）(時事通信)",
+          "title_ja": "〔JPXエネルギー〕ドバイ原油、しっかり＝円安と中東情勢警戒（21日）(時事通信)",
+          "source_name": "Yahoo!ファイナンス",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOEFaaGRDV3p1RGdGTk9SVm1yaTMwVTNJY1JmdmtybXZDckRzZkhVT3M5eWRCdkkzamQ2a0l1RTBDNnVqVXRmbXJySVdQZjBIVGxtOGZ5RDh4ekdHOVZMVEpfaUVmUlFaNzFXYXRYbXNnekcwOHlvZWNURlRCUmdiN2RrdC0xN1U?oc=5",
+          "published_at": "Mon, 21 Dec 2026 07:20:29 GMT",
           "lang": "ja",
           "tags": []
         },
         {
-          "title_original": "イランが中東海運への攻撃を拡大 ブレント原油が90ドル台に乗せ、年初来49%上昇",
-          "title_ja": "イランが中東海運への攻撃を拡大 ブレント原油が90ドル台に乗せ、年初来49%上昇",
-          "source_name": "BigGo ファイナンス",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XQVZnTFBKcE5KU0RvRURRRG02QXVYdFdfNk80c3dqNEhCRHFpTzVZb0dpV0dhZDhxa2dPelpGVmV2d1VMR2I2SERNckRnbXU3UjgyREpYek10MVlXNHZkTDM1RDVlc3FONjRhV3NJOGVzZDFq?oc=5",
-          "published_at": "Mon, 21 Dec 2026 01:05:00 GMT",
-          "lang": "ja",
-          "tags": [
-            "海運"
-          ]
-        },
-        {
-          "title_original": "Oil prices advance as Middle East attacks outweigh supply expectations",
-          "title_ja": "中東攻撃が供給予想を上回るため原油価格が上昇",
+          "title_original": "Oil prices choppy as market assesses Middle East attacks and supply expectations",
+          "title_ja": "市場が中東攻撃と供給期待を評価する中、原油価格は不安定",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-          "published_at": "Mon, 21 Dec 2026 14:31:28 GMT",
+          "published_at": "Mon, 21 Dec 2026 18:46:17 GMT",
           "lang": "en",
           "tags": []
         },
@@ -337,7 +335,7 @@
         },
         {
           "title_original": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-          "title_ja": "マハミド系アラブ人がなぜニジェールからナイジェリアに逃れているのか",
+          "title_ja": "なぜマハミド・アラブ人はニジェールからナイジェリアに逃れているのか",
           "source_name": "Al Jazeera",
           "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUmcxeHh5WXN4d182d0JwUWNmeEMzU0xIZzhfUThGeUVYR25EUEdZQl85Wmt3UzZQZXlDRmM1ampXR2szNHBlTnNrRTR4QndpUDVsb01MVjdhUlZwc25IZ3JkUm5DRG5uOGdzMWpZV1BIUTB4endlb09yTHVJSDBKSGpzcGhOcDZOalY5a3dGVEp6NWPSAZgBQVVfeXFMTnRFX3hzVVhhVW9YS25yZnp4NEdIWENwWVlyNVhoa0VDdTZ3SUY5UGVXWjFrYll1aVJZWm13WGpJQUl2WXF2cEMzOGhoS29rLWszUDRXTjgwZ1hlY3VPdzA4NUpWbEMzdEZUcUc4TkNJbnQ1cndqaVJtUVpHd19POFZIUVBRS3Zkalg2dThmVlVweHN2a3h2S0o?oc=5",
           "published_at": "Mon, 21 Dec 2026 00:13:16 GMT",
@@ -436,15 +434,6 @@
           "tags": []
         },
         {
-          "title_original": "Book Review：台湾海峡の平和と安定のために日本にできることを問う書 評者・近藤伸二",
-          "title_ja": "Book Review：台湾海峡の平和と安定のために日本にできることを問う書 評者・近藤伸二",
-          "source_name": "週刊エコノミスト Online",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JeWNXUlBlWHVEdHF2SzVxT1lIQnBFcmM5VkVWc1h1dkQxVEVDOHRpcTluN19zUy1nOS1tZ3Y5dG1zOGc2MUtjRm0zeW9nWDFRT21DMTFkSmVXUkQ0Wk1wOE5nOWFOX2Y3V3lMNUV1MkZwS2Y2cHRiWm9nc2tjTEE?oc=5",
-          "published_at": "Tue, 06 Oct 2026 07:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "中国が台湾海峡で実弾射撃伴う軍事演習、台湾は強く非難",
           "title_ja": "中国が台湾海峡で実弾射撃伴う軍事演習、台湾は強く非難",
           "source_name": "ROC-Taiwan.org",
@@ -463,6 +452,15 @@
           "tags": []
         },
         {
+          "title_original": "Book Review：台湾海峡の平和と安定のために日本にできることを問う書 評者・近藤伸二",
+          "title_ja": "Book Review：台湾海峡の平和と安定のために日本にできることを問う書 評者・近藤伸二",
+          "source_name": "週刊エコノミスト Online",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JeWNXUlBlWHVEdHF2SzVxT1lIQnBFcmM5VkVWc1h1dkQxVEVDOHRpcTluN19zUy1nOS1tZ3Y5dG1zOGc2MUtjRm0zeW9nWDFRT21DMTFkSmVXUkQ0Wk1wOE5nOWFOX2Y3V3lMNUV1MkZwS2Y2cHRiWm9nc2tjTEE?oc=5",
+          "published_at": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "Taiwan Strait stability vital to India’s interests: Taiwan envoy",
           "title_ja": "台湾海峡の安定はインドの国益にとって極めて重要：台湾特使",
           "source_name": "Taipei Times",
@@ -472,20 +470,20 @@
           "tags": []
         },
         {
-          "title_original": "Okinawa at the centre of China-Taiwan tensions: Why Japan is expanding its military presence",
-          "title_ja": "中国と台湾の緊張の中心にある沖縄：なぜ日本は軍事的プレゼンスを拡大しているのか",
-          "source_name": "Livemint",
-          "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQkJPN0pQV0NsZkVOa2k0a3Y5ei04M3dTcHJyRHQ5LUY2WjE2b3g0SkxXVUU3U2tnU2hlaWxIaF9zb2RzQkpvYS1lVWN3Wnd0V1lyUTlqTGNjYndQdWVsSXVVdElMS1hhZl8tNERpemQ1M2NJZlFKMlJLVlJzOXg4S0pKNDNCNnAyYl96Vlg4NTZ0SVZuNm9xTl8xZnU2SWlORnBhQUw2X0N3ZTljWEo4U3lfU2VSVHMxRDZ6ZWo3Vi1UTm44cll5NVRWSFp3ZXVteVIxMUxpUjNMZE1yOW42MtIB5gFBVV95cUxQZ1NOck9ubm9xQjR2c1dodlVnUHBwejU3TXhhc1F2UW0yZ3RVOXVqN0RiQnVDQ29JdkF1dGtmbVQ5LUJfYzRNRzc1RmhuWURMOEN6VnJEU3BXYmdhVUpJMDFGanJibmpZVjNVTGlraEtFYUlRNVYzamUxQ3Z0MkFPUTROLWFEbmpMd2drSUJGVzZYY25BdXZpdWlmNmp6ZEpvUW1tdWJZZ1pQR3pWVlFEZ2J2NnRzX3pDOHZVUENqQTc3OF9lUlR1QlRMSndYSkFBT2JFVUh5ZXlucURUYnE2X0pnamtJQQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 13:48:52 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Taiwan records a 48% drop in Chinese military aircraft sorties near the island, but detects more complex air operations",
           "title_ja": "台湾、島付近への出撃中国軍機が48％減少を記録、しかしより複雑な航空作戦を探知",
           "source_name": "Zona Militar",
           "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOEhUVVVGa1I1M2NPYWNWRnRqLVZValBUc2UzM2RjV3ZRUWU1eHJPSTBGZG5PNzZHczJMd0cwdGJXWFNSclo3UThCUkpwOVZUMlkxdngtdXdoRUVtSXV3QkNBOF81akdmRkNDN1R0WHBGa25MVHl6R2NuZ3NlSjEyYmJzWFlwcHczX0l3QnpWQkVqSHpmMTJGZ2YzMmpySUJ2TlpuTUpqampud0VZclVkQzQ1SkhGbnJwZks2S1Fkb1d1MmZ0XzlrWVNyYnRfeU1hWURtUVk2REdiNm5qYnFteWY4Q1hBa0VHRFozTG9FR21vcFE?oc=5",
           "published_at": "Mon, 21 Dec 2026 17:05:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Okinawa at the centre of China-Taiwan tensions: Why Japan is expanding its military presence",
+          "title_ja": "中国と台湾の緊張の中心にある沖縄：なぜ日本は軍事的プレゼンスを拡大しているのか",
+          "source_name": "Livemint",
+          "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQkJPN0pQV0NsZkVOa2k0a3Y5ei04M3dTcHJyRHQ5LUY2WjE2b3g0SkxXVUU3U2tnU2hlaWxIaF9zb2RzQkpvYS1lVWN3Wnd0V1lyUTlqTGNjYndQdWVsSXVVdElMS1hhZl8tNERpemQ1M2NJZlFKMlJLVlJzOXg4S0pKNDNCNnAyYl96Vlg4NTZ0SVZuNm9xTl8xZnU2SWlORnBhQUw2X0N3ZTljWEo4U3lfU2VSVHMxRDZ6ZWo3Vi1UTm44cll5NVRWSFp3ZXVteVIxMUxpUjNMZE1yOW42MtIB5gFBVV95cUxQZ1NOck9ubm9xQjR2c1dodlVnUHBwejU3TXhhc1F2UW0yZ3RVOXVqN0RiQnVDQ29JdkF1dGtmbVQ5LUJfYzRNRzc1RmhuWURMOEN6VnJEU3BXYmdhVUpJMDFGanJibmpZVjNVTGlraEtFYUlRNVYzamUxQ3Z0MkFPUTROLWFEbmpMd2drSUJGVzZYY25BdXZpdWlmNmp6ZEpvUW1tdWJZZ1pQR3pWVlFEZ2J2NnRzX3pDOHZVUENqQTc3OF9lUlR1QlRMSndYSkFBT2JFVUh5ZXlucURUYnE2X0pnamtJQQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 13:48:52 GMT",
           "lang": "en",
           "tags": []
         }
@@ -599,8 +597,17 @@
           "tags": []
         },
         {
+          "title_original": "Saudi Arabia pushes ahead with Red Sea tourism drive despite Houthi attacks",
+          "title_ja": "サウジアラビア、フーシ派の攻撃にもかかわらず紅海観光推進を推進",
+          "source_name": "Al-Monitor",
+          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY2RPWVV6ZFNhUFBKSGxXeTZNSE1XVDBMcXhsa2hGaVpKR1l1SkVTWkZvV0QyZ1IzSnVib1hKZDZ0d3VwMlZKeHBnQ1JOSzlndENiV04xb3IyY1JtOFdkeC1ZazNCakdfYy1qMnpTbC1WZzZsZEViZVcxQjFBa0N4RzN4YlhnRFlrSEIxR2o5OXBtY1RjcVMySlJVejZsWEZ4eG8wYzVldGxJTTVLeGFWMzlMbUlMUQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 19:53:37 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
-          "title_ja": "フーシ派の武器網は米海軍基地のある紅海国ジブチを貫いている：報告書",
+          "title_ja": "フーシ派の武器ネットワークは米国海軍基地のある紅海国ジブチを貫いている：レポート",
           "source_name": "Middle East Eye",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTXcwMjZpUUdOdGFxQVVlLWNBTElBcjlqdkM0VnRrS0FHMGRTUEFDX0hNVjdDb2tPcXZOWjY0Q1hxMnVXSWJueWZ4S2N5eERvZlAtc3dYOG5VMU5KNFp5b0NSYlRfRzNfQkwyNmFweHNFOXMyaXFDSmpYeFpNQlpqUlI1ekVpclhwRlJfOVhnQWxZc05aRUZnLU01U1FiY0Fib1FLenl4bTFhMlI3TWpHSzFnazJCRjRy?oc=5",
           "published_at": "Mon, 21 Dec 2026 18:59:00 GMT",
@@ -615,17 +622,6 @@
           "published_at": "Mon, 21 Dec 2026 12:06:26 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "Red Sea deal: China eases Houthi missile flow for tanker passage",
-          "title_ja": "紅海合意：中国、タンカー航行へのフーシ派ミサイルの流入を緩和",
-          "source_name": "Escudo Digital",
-          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOFRzRXNYQ241eUhsTXlGOUE5SkZhODhZOEttWV9Mbm1oejlKUy1NbTZyT09KUXhhTFc3M1NGazMzb0QzTE5na2lsTW9CR19lYUJLTV9lNlRRSnV1YVJqY0JYZkVXTktIb2RWYmhlaTFybTlVVVpOSDFyUC00OW9IaUhDU1hudHlmWXdrWlBPakgyS2RxS1JTQ1VfMy1kV0x0VTcwWmJyU2cybnlJSlNieHZ0RFd5ZVAxOFdtbEZ3?oc=5",
-          "published_at": "Mon, 21 Dec 2026 05:10:01 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
         }
       ]
     },
@@ -669,33 +665,6 @@
           "tags": [
             "海運"
           ]
-        },
-        {
-          "title_original": "Stemming the rising tide of chokepoint coercion",
-          "title_ja": "チョークポイント強制の高まりを食い止める",
-          "source_name": "East Asia Forum",
-          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYm15Xy00QnFYa3R3Mkt6TlU0cEVyWllJYlgyNTZMZkxGU3lzZHpYbW9DVWdqc2ZoUkYweDk3cHVFNHRLUWpTOFQ2d2drWGpHUGJnUGgxTm5YX2Q4ZnBjbzlIaTZJN2JzODRlVFB1ejBGM25qRlE0aUdJODZYY19neXZHdlVVVHdvVmdhSm13?oc=5",
-          "published_at": "Mon, 21 Dec 2026 11:00:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Gulf of Oman Ship-to-Ship Oil Transfers Reach Limit as Saudi Exports Surge",
-          "title_ja": "サウジの輸出急増でオマーン湾の瀬取りが限界に達",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWlha0JwdzRNaUY0U0lBVmtCMlN0Q2R1X1VSekVTdzBGWl9TbVZOVkg1NldtWVF3eU1XeDhoaExTM281dXlDR25pNl96M0pLRkUwRGVOQkNpWVd6VlhOU21faW84dVJxOVBINUc4dU9pOG9QWm1vYVc1REplZFBicVJOUlZtYmdWOGdBZWF4U1Rhb2hJUFpBY0oxS2JKMUxXLW1ubFBtU0w?oc=5",
-          "published_at": "Sat, 19 Dec 2026 01:21:40 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Why is Southeast Asia important to trade routes between East Asia and the Middle East?",
-          "title_ja": "東アジアと中東の間の貿易ルートにとって東南アジアが重要なのはなぜですか?",
-          "source_name": "Britannica",
-          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbkI3ZW1zV09SYk8tU3owTEVpS2NHcDh0ZkJSUXM5VmFfUGEtUHRsQnJ5ZkM2QS05NmRsWDJ1T09XYTBHaFZzRXhIQnZTaW91VWsxWXhKZFk4ZWx2MTN1RjBhZTFIYTZQcDAzclF3RnJsOHZhTElhOHpad3FpRlVFLXBEVXVtdzVjZHF4WV9sd2Z2VmQ3RW9Rb0N6ZEZBaUxVOUNNd3l1OHRYQ2p2b1FnM29DS3R0Z1hBYnc?oc=5",
-          "published_at": "Fri, 18 Dec 2026 22:29:00 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -744,37 +713,6 @@
             "規制・制裁",
             "海運"
           ]
-        },
-        {
-          "title_original": "Panama Canal Drought Limits Transits and Lifts Asia Freight Costs",
-          "title_ja": "パナマ運河の干ばつで輸送が制限され、アジアの貨物コストが上昇",
-          "source_name": "www.stonex.com",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVFd3F3YUJWbmk2WS1qcWpTVmFJQ29heGZlNXRtVHNRR0VGMUdlWjRCNGxheUZpMkpEQ0JmcXFWVF9PX3dOTXFBMnU0QTFHZjNEV2pmV3JqbUx0VFpUWEZ4VHRCVkRqTXVlOC04T1pFMmF0dEVOMnJOTWZzeVpVNEJTQVRVOVRwMkhoYk14ZHh6TWhSRXRacEtFQkdleV9vSlJGblZqNA?oc=5",
-          "published_at": "Mon, 21 Dec 2026 16:11:02 GMT",
-          "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
-        },
-        {
-          "title_original": "Panama Canal to cap ship transits due to El Nino drought",
-          "title_ja": "パナマ運河、エルニーニョ干ばつで船舶の通行を制限",
-          "source_name": "DW.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85WjRqRFlVblNta0YzX1VBNU9zTmpud2tHSjZnZnR4VnpFM3VZUWYxTThKR0c0aGtZN01QemI2eTVKSFpoSXEyYWlpZVI2amNuaWxaX2NXNGwyM2VDbUk2Mi13MNIBY0FVX3lxTFBxWHoySjFLVTBEMzFYWTRsaF9xVlhQMG1Mc3VqTE9HX05WTTNzZWg3WU4zLXA1THB1YVk1R2F2LURnWXEzYWdubVRtM1pBOEdIN3ZqM0ItelJqZFQ1cXltRlNxMA?oc=5",
-          "published_at": "Sun, 20 Dec 2026 21:54:00 GMT",
-          "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
-        },
-        {
-          "title_original": "Panama Canal contributes US$3.73 billion to national treasury",
-          "title_ja": "パナマ運河、37億3,000万米ドルを国庫に寄付",
-          "source_name": "Container News",
-          "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRUkwbEZoa3dpMURVTmsya1Q4UXoyc3RkbzJBNVhGdUtkTnRCQlRWVjJjbmt6Z1ptbDl1OGtnclhaYlcyRU1ELTF1WHNtS29qU0lKVjBjWUlFb0NOYWpxdHEzLVNvc0s3OUFqM2NxTmZubElMVThlYnhzNDVPa0E0T054NGdqNWNTak03UHgxdEpLQQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 15:00:42 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -821,7 +759,7 @@
         },
         {
           "title_original": "Leaders: Black Sea grain exports must be restored",
-          "title_ja": "首脳：黒海の穀物輸出を回復する必要がある",
+          "title_ja": "首脳：黒海穀物の輸出を回復する必要がある",
           "source_name": "World Grain",
           "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXh5LXMwWXdBbTNaR2tRYUs3NmRrbXhqR2FGVFNwdmVKUW1MNl9OVjIwMEh2NGtvY0ZTNWpJNE5LZ0xVcGZxQjYxMGU1Nmk1VjZtVVlPX3ZiWkkxNUNmU1BycHhtSUtaVzNNamhwNk96QzNLSXFzUTZsSlVCV3g1TVNIb2o1MlFQa1o2Y2pYc3YtNlF6VWc?oc=5",
           "published_at": "Mon, 21 Dec 2026 15:37:47 GMT",
@@ -839,7 +777,7 @@
         },
         {
           "title_original": "Moscow says Ukraine using Black Sea grain route for military cargo",
-          "title_ja": "モスクワ、ウクライナが軍需貨物に黒海の穀物ルートを利用していると発表",
+          "title_ja": "モスクワ、ウクライナが軍用貨物に黒海の穀物ルートを利用していると発表",
           "source_name": "Marine Link",
           "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2VFLWk3VG5JemVJZFlibEpMQWtTRG41elVfdzFSb2pWek1uSmJVUmJuT3hCTDhIZlVNS2g1NmF6VUxtaVMyWHljU0huaTZod2djY1VLb01vRXhXNTk1MUVRb3VPTENxQ3QwenRBOWF4NjUtTWk1X2pIbmNtbU1Qc1VFUWhoajVwTzk2OVdtQTFrSVhvWVRIQzZHZk9TT0Nnd09HcFc0M1o?oc=5",
           "published_at": "Sat, 19 Dec 2026 02:09:54 GMT",
@@ -852,11 +790,11 @@
       "label": "チリ北部・アタカマ",
       "items": [
         {
-          "title_original": "銅が1万2000ドル超、チリ鉱山停止命令",
-          "title_ja": "銅が1万2000ドル超、チリ鉱山停止命令",
+          "title_original": "チリ操業停止命令で銅12000ドル超",
+          "title_ja": "チリ操業停止命令で銅12000ドル超",
           "source_name": "TradingView",
-          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96cGZKbkY1ZjJuUXIwdEQwTkFVWDZ0ZnB6QzM4SDIwczNCMUZLTnV0b3VnZV9XSlgwZDlHRTF4WWJ5YWNDcGNqUVJrWVE0c0hpQ3VWdkNEeDAyeGRTZ2IyZkowN2VMZ05MMnJjRmVqNW1KeFVuNDFJ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 07:54:44 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iZ0RzVlRBZjAxcS1UaWpnb19Fb1hqNUltMk9QLWNwVVNQbTNuY0tiSlBXNGp5azNtdDZTYUxVWTBvejJwV005Q1l0NkhzSVF1U2J5dTJpbE9JeUR3amJXcFhhSGJqRS1KeGtQeEZVOWZDdjBvTmxB?oc=5",
+          "published_at": "Mon, 21 Dec 2026 02:54:21 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -933,20 +871,20 @@
           ]
         },
         {
+          "title_original": "中国レアアース磁石の対日輸出が低迷、11月は140トン 米国向けは前月比2割増（産経新聞）",
+          "title_ja": "中国レアアース磁石の対日輸出が低迷、11月は140トン 米国向けは前月比2割増（産経新聞）",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtYlFQelk5Y0tweHBnR0JLX1N2TzZJNHpZZVluQzJ5aVljZmROZ2xnS0xESFhra2JTelIxZ1hicUZUUXc5RFkyR3dJNHY1WDRpc211bFZTeVh0NzFDbnNnZ2xaa0NfbkRnNjRSTDdKRGlJckl6Qy1XU2s5bl9hZmM?oc=5",
+          "published_at": "Sun, 20 Dec 2026 09:08:59 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "中国のレアアース磁石、11月は対米輸出2割増 日本向けは3割減",
           "title_ja": "中国のレアアース磁石、11月は対米輸出2割増 日本向けは3割減",
           "source_name": "日本経済新聞",
           "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FUDRReTZ3QUhBUXJMc3RpRExtb1h4VnVNbEk5a25iYUMwelJJSURsWi1RTzVyWGNiZDR4TEpDRWJ5OEF0eGFDZmJCQ3E2UHlTMWJsejBWRWhrcTZSNDNDa3dBWGVzQUlsZjBqRw?oc=5",
           "published_at": "Sun, 20 Dec 2026 11:27:39 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "中国レアアース磁石の対日輸出が低迷、11月は140トン 米国向けは前月比2割増",
-          "title_ja": "中国レアアース磁石の対日輸出が低迷、11月は140トン 米国向けは前月比2割増",
-          "source_name": "産経ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWXdvdTl5MncwLWRjR3o1cmVFVEcybjR0MWpmSEExM2NUX0ItajF3ZnphN2R2YkM1Q2laa3BzbVVpblBkNElpWnhHX3VmS19NOUNybnAwSENjTkR3clUzZGtwLUxFV1BVb2s0SkFfUFZoR2p1TmNKMHNkR0VuTGZQSi1LZGFCZEhyQ3IwOQ?oc=5",
-          "published_at": "Sun, 20 Dec 2026 09:03:04 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -1032,11 +970,20 @@
           "tags": []
         },
         {
-          "title_original": "Kazakhstan, U.S. to explore new nuclear cooperation -- ANS / Nuclear Newswire",
-          "title_ja": "カザフスタンと米国、新たな原子力協力を模索へ -- ANS / Nuclear Newswire",
+          "title_original": "G20 provides setting for new nuclear agreements -- ANS / Nuclear Newswire",
+          "title_ja": "G20、新たな原子力協定の準備を整える -- ANS / Nuclear Newswire",
           "source_name": "American Nuclear Society -- ANS",
-          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDVIbXBRNHpPUVlBQ1lJeUN4bk5UVkluQzB2VUNBQm1BTHJyQmtrZnE0aDNhNDctU2RfNEJPcTRwWVBVZzFNZjRLUlZ5M05zNEFkd0JPcmF1S1ozQ1lKQk9DcGhQVHJCaVowOWlUMWxybk1qOThkQURHdV80U1RrUEZVYzA4LU9oMzdxal9zbWg?oc=5",
-          "published_at": "Sat, 19 Dec 2026 01:37:45 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX3hZektsbnZkcFJxcU9lTk1iTHlGc0JNY2xrUm9tcmhRNlNxS2VpcFA4Rm1NZ1pxNUhydHpmbk5IMTE3SzlJWDJUR3RONEhVMENoSlVhQWI5Q2d5ODRjZkZyemJFcnMteHdfMHhQaGg1Y25LZ3NrSjRxSVEzLTB2REJZUC1Fa2VQemk0QXF2TQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 12:48:47 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Kazakhstan Targets One Million Barrels of Oil a Day at Shell-Backed Kashagan Despite Continuing Multibillion-Dollar Environmental Dispute",
+          "title_ja": "カザフスタン、数十億ドル規模の環境紛争が続いているにもかかわらず、貝殻で支えられたカシャガンで日量100万バレルの石油を目標にしている",
+          "source_name": "Royal Dutch Shell Plc .com",
+          "source_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNd1BNQl9wSExOMmlXTlFUN185aVFrbEstcURyNzZFeWszYkEzNkthTUpmTVJFSGlGME12Zkw1WXZ2ajc0Z2k5VEJVdWVrQUxPRlZLYVNmQV85SF9QMEZlQzQwU0V4OUlEeGQ5UUs2OUlQdWV5d0VyRkY1YXdvS2xma2p5UlBoRzMzeUh1Z21yRk1IOE4xeWlOMXFla0tfeWpxWHRYZlViN05uR3BTOEFhejV0dmo1TWN1amREZ1g4cTZGOXhaRV9ncjhZOTdJNERKS2FiZjN1UTRiNlJMaGl0RTh4VG52ZXJWZ2w3T0ZrbExPWGk0WUFtdENCSWJObk9lMHg2YzZYZUt5WWNs?oc=5",
+          "published_at": "Mon, 21 Dec 2026 20:23:56 GMT",
           "lang": "en",
           "tags": []
         },
@@ -1046,15 +993,6 @@
           "source_name": "Crux Investor",
           "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3JkZmRhX1R0SkVVQzhwdHBEUDB4c3VLbS1LbDZvcnFOUWxPaXhCS0FNaEVFMnZiV1QxN1pvWUJKZjk3Nl8yWEd0cW1vdWtMLTVHOThicHQwRGxOUVpKc2FzQURHSEY3Tk40UXVndUZZcFhZWWg2clNMakdoQ08wYmhfN3dKVkFrMjJaenFoaXJ0ak9YYVFBWDRuLW5BdjhOQ1E?oc=5",
           "published_at": "Mon, 21 Dec 2026 08:30:04 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Kazakh condensate drives Oct. output rebound, crude exports drop",
-          "title_ja": "カザフスタンのコンデンセートが10月の生産回復を牽引、原油輸出は減少",
-          "source_name": "Quantum Commodity Intelligence",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnpwbHZ3MXlSR0JHTk53d1BTRElDVGJHaDAyaUFPNGdMVjJpaTA5bjR5WWRqZ3BPRW8yVml3TnRRUmRjVmJUZ2w1LW5tTUZFYkV0N1phRWtZc3VUU0d2WkVUV3F0MV93UlhybUdGMlNaTG84c3o4Z1hGcGVwSUZFS05HOUhqbXFlQUlmc0lQSWswZlpiWmFvM0h4RmhwOXNyYzZ5Rkp1eWQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 17:27:57 GMT",
           "lang": "en",
           "tags": []
         }
