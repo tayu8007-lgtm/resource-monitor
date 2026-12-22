@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:42:53.641519+00:00",
+  "updated_at": "2026-12-22T05:40:54.047856+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -86,20 +86,20 @@
           "tags": []
         },
         {
-          "title_original": "原油先物小幅上昇、供給過剰懸念と中東緊張で値動き不安定",
-          "title_ja": "原油先物小幅上昇、供給過剰懸念と中東緊張で値動き不安定",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmFzMmtOMVBQNkwyYTBVaXNRaDRvUlR5UVo1cGJ0bXh5M1pTUF9iLWFDdlBBaEZPb2trOHV2aU9wSHBSNFlHV1owdVcwREd2dGJQNVVBaHYyOUJnZ0s3Qko3eHBvM0N2aUsxdENhMWhGbEo5dUpmS251WEtoZUJ3amVtQQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 21:02:04 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "ＮＹ原油 時間外取引 やや軟調",
           "title_ja": "ＮＹ原油 時間外取引 やや軟調",
           "source_name": "みんかぶ FX/為替",
           "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GSk1MUzk5SXpSek9pRnRCZXRwcDVPV0QwWVlfSlM4eVRDbmgyMDNtOFc1X0psR0paUmVwUGN3cW1Sc2R1LXJCbg?oc=5",
           "published_at": "Tue, 22 Dec 2026 01:46:49 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "原油先物小幅上昇、供給過剰懸念と中東緊張で値動き不安定",
+          "title_ja": "原油先物小幅上昇、供給過剰懸念と中東緊張で値動き不安定",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmFzMmtOMVBQNkwyYTBVaXNRaDRvUlR5UVo1cGJ0bXh5M1pTUF9iLWFDdlBBaEZPb2trOHV2aU9wSHBSNFlHV1owdVcwREd2dGJQNVVBaHYyOUJnZ0s3Qko3eHBvM0N2aUsxdENhMWhGbEo5dUpmS251WEtoZUJ3amVtQQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 21:02:04 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -158,6 +158,15 @@
           "tags": []
         },
         {
+          "title_original": "【詳細】ロシア ウクライナに軍事侵攻（12月19日の動き）",
+          "title_ja": "【詳細】ロシア ウクライナに軍事侵攻（12月19日の動き）",
+          "source_name": "NHKニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ycGEwR3pHMDV1M09EWGhfdlBEeUM2LTlDUkFvT1Ywb0tUSGRScmlVcjBBVDRWS21uWmI3N05kRUVVYXRrdVZFOTZHR2t0akFWS0t4YUFCRkN6SE5jcHNz?oc=5",
+          "published_at": "Tue, 22 Dec 2026 05:23:04 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "ロシア、ウクライナのエネルギーインフラを攻撃 2州で大規模停電、大統領は電力輸入拡大を指示",
           "title_ja": "ロシア、ウクライナのエネルギーインフラを攻撃 2州で大規模停電、大統領は電力輸入拡大を指示",
           "source_name": "NOVAIST",
@@ -172,15 +181,6 @@
           "source_name": "PR TIMES",
           "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VQnE3aGtNeFViUUE1b0hjeS11cnZXRWdZRy1nWEFkYTBfMnkzX0ZFWlgwZFpNVXNwVGQwV0lyM25SSWEzajEySkxjVjc0MEJuQmNrVWxYNV9rWG44OVkyR04yTVVxM0ZuYVFn?oc=5",
           "published_at": "Thu, 17 Dec 2026 01:19:19 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "【詳細】ロシア ウクライナに軍事侵攻（12月13日の動き）",
-          "title_ja": "【詳細】ロシア ウクライナに軍事侵攻（12月13日の動き）",
-          "source_name": "NHKニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DU0hmbWNvcmNpVlpqdERnUjVEc2FYRHdBMVBlbnZiOGFYb2JsdjhVMTJzZTNyQnB2QkEtVXAxcUNoNFpyLVd0STV3LVRPV1VXRUJsOTBYUzRnRFhkQ3Bj?oc=5",
-          "published_at": "Sun, 13 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -217,20 +217,20 @@
       "label": "中東・レバント周辺",
       "items": [
         {
-          "title_original": "国際商品、中東危機の影響続く 26年は原油価格4割高・ガス2倍超",
-          "title_ja": "国際商品、中東危機の影響続く 26年は原油価格4割高・ガス2倍超",
-          "source_name": "日本経済新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CbE12ZnYxeWRMMmE2WHphT3NGQWVOSzc3U0JjUnFRREV4YzFzeUNuVEoxTEZ6LXNRc0h6UktiQkdzQS1EREs4anZpOXpqSVdkbUh0NFNMYW9rSmJRcVFHN2c5WHlzRVBGODRZQg?oc=5",
-          "published_at": "Tue, 22 Dec 2026 02:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "原油先物小幅上昇、供給過剰懸念と中東緊張で値動き不安定",
           "title_ja": "原油先物小幅上昇、供給過剰懸念と中東緊張で値動き不安定",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmFzMmtOMVBQNkwyYTBVaXNRaDRvUlR5UVo1cGJ0bXh5M1pTUF9iLWFDdlBBaEZPb2trOHV2aU9wSHBSNFlHV1owdVcwREd2dGJQNVVBaHYyOUJnZ0s3Qko3eHBvM0N2aUsxdENhMWhGbEo5dUpmS251WEtoZUJ3amVtQQ?oc=5",
           "published_at": "Mon, 21 Dec 2026 21:02:04 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "国際商品、中東危機の影響続く 26年は原油価格4割高・ガス2倍超",
+          "title_ja": "国際商品、中東危機の影響続く 26年は原油価格4割高・ガス2倍超",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CbE12ZnYxeWRMMmE2WHphT3NGQWVOSzc3U0JjUnFRREV4YzFzeUNuVEoxTEZ6LXNRc0h6UktiQkdzQS1EREs4anZpOXpqSVdkbUh0NFNMYW9rSmJRcVFHN2c5WHlzRVBGODRZQg?oc=5",
+          "published_at": "Tue, 22 Dec 2026 02:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -286,6 +286,42 @@
     "c3": {
       "label": "サヘル地域（マリ・ニジェール等）",
       "items": [
+        {
+          "title_original": "マリで反乱勢力が共同攻撃、国防相殺害 北部都市「完全」に掌握か",
+          "title_ja": "マリで反乱勢力が共同攻撃、国防相殺害 北部都市「完全」に掌握か",
+          "source_name": "AFPBB News",
+          "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04MV9PNkNKWmNoOG9TUGJjbGZ0SmdLY1VJUk5hQ25QZTd1RlpNRDY4aC1JTFBqY0tUS1FTc1FZcGZZbURqNXdRcGNzNXhnLXVpUnfSAVRBVV95cUxNdG1wRzNSWDZRcXpPMFhKMEhmeWxSRVFSVmhncnRjSkhmaDZfYnpYVmZDek0zX09zREVHYXR2S2NDLUJXSnZ6UnRibjNBVlNGTEoyS0s?oc=5",
+          "published_at": "Mon, 27 Apr 2026 07:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "ウクライナ危機下で存在感を示すフランスの原子力産業 ――欧米とのエネルギー協力とニジェール産ウラン調達の行方",
+          "title_ja": "ウクライナ危機下で存在感を示すフランスの原子力産業 ――欧米とのエネルギー協力とニジェール産ウラン調達の行方",
+          "source_name": "笹川平和財団",
+          "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12TGlOb0JTZl9KUXp3NHNqZ0MxMUtjUTEzN0p4SE9IckdFck91MVV5bzNWUUMwSWZNTDUtblRqUWh2ZEVSN0J6V25PcVdCak1QMnFIbHNhUTNRdktRekFuVA?oc=5",
+          "published_at": "Thu, 05 Dec 2024 08:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "ニジェールのクーデター巡るECOWASの対応 | 地域・分析レポート - 海外ビジネス情報",
+          "title_ja": "ニジェールのクーデター巡るECOWASの対応 | 地域・分析レポート - 海外ビジネス情報",
+          "source_name": "ジェトロ（日本貿易振興機構）",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ob2xxWGptaFpJeUVnWHJIckpVVmo2U2dUblZxRmpzVXA0TGo1dHJNMTk0dUZqdVI1aGNLR0x5eU1MYWhVQlVuTlRFYlozd2NNWkgzYXN1ZmpNSXdmYnlMOWVvOEtNX09xMHBnNmNsaE5SNGdD?oc=5",
+          "published_at": "Tue, 19 Sep 2023 07:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "遠隔支援で紛争下の子どもの学びを守る！西アフリカ・マリの「みんなの学校」 ｜ ニュース・広報 - JICA",
+          "title_ja": "遠隔支援で紛争下の子どもの学びを守る！西アフリカ・マリの「みんなの学校」 ｜ ニュース・広報 - JICA",
+          "source_name": "JICA - 国際協力機構",
+          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13ZF9LY1E2X2g0NXdJSVBSWmdhYW1EejVsVlg5X0dOUFlsdG9zajdiMGs5djM5ODgzdmRBNzBsT2F4dWs2cjViSV9lZXFLNFB1eC1iV2Z6NU5FS1pkUGRudW01cmRlVXFEQTl0YmdCbExJZw?oc=5",
+          "published_at": "Fri, 15 Nov 2024 08:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
         {
           "title_original": "Why Iran is seeking to expand its geopolitical reach in Africa",
           "title_ja": "なぜイランはアフリカでの地政学的影響力を拡大しようとしているのか",
@@ -432,17 +468,6 @@
           "tags": []
         },
         {
-          "title_original": "Exclusive | Pro-independence parties should face ban after Taiwan reunification: ex-official",
-          "title_ja": "独占 |台湾統一後、独立支持政党は禁止されるべきだ：元当局者",
-          "source_name": "South China Morning Post",
-          "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGlqS20wRjZsY3ZLRkdPa3FzaTVEVHdPTWdaRXlWVUhNTkZ5aW9jWldCVHd4bGpNRm1jSUlOS05ReDR6M2tXdFc4R1FpS2JlRFg5dGk2N1FZbWJ6aGdsMlFBYW9wNlExblk3RGxvdHRrdDlGSUVZeFBQa2dCRmtmUmhDTl9ZWHNrSXBlNjg1QVBFUzVfSGVZZGhSd2dhMkt0cUhsbXJ6WEVtMGxYVmRHTWxsMlg4WjVRVDVzVTFabTlJRldYbXpXSlEtZGFaX19OQlHSAdIBQVVfeXFMTVVHRE85RTNMbXNqUWZPWldfWVIwajFYUzRzU3hQaWlyTm5hcWpPaEZ2RFpwZ2tybkQtQ3RqMHpfeXNwemVIZFVXTWRXcHlVOElhNlBPM1pVZnI1QTljWmd4cTNObzNBM25UMTg3TlpUcGNweVpCVHc2NjBLZGEwYVc1aGtYc3ZlaENnNFlGTnVHSFVudE1tR2VZWUNJeTBDTlFIWWFWdWtXaW1BNDVJTllSdUs2cUw1TGdfUjEyOVFRUjVCYmloQnNVNXJ6QXZnZGJR?oc=5",
-          "published_at": "Tue, 22 Dec 2026 02:30:59 GMT",
-          "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
-        },
-        {
           "title_original": "U.S. diplomat: Taiwan battling Chinese disinformation, cyberattacks and building drones",
           "title_ja": "米国外交官：台湾は中国の偽情報、サイバー攻撃、ドローン建造と闘っている",
           "source_name": "Washington Times",
@@ -450,6 +475,17 @@
           "published_at": "Tue, 22 Dec 2026 00:47:56 GMT",
           "lang": "en",
           "tags": []
+        },
+        {
+          "title_original": "Exclusive | Pro-independence parties should face ban after Taiwan reunification: ex-official",
+          "title_ja": "独占 |台湾統一後、独立支持政党は禁止されるべきだ：元当局者",
+          "source_name": "South China Morning Post",
+          "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGlqS20wRjZsY3ZLRkdPa3FzaTVEVHdPTWdaRXlWVUhNTkZ5aW9jWldCVHd4bGpNRm1jSUlOS05ReDR6M2tXdFc4R1FpS2JlRFg5dGk2N1FZbWJ6aGdsMlFBYW9wNlExblk3RGxvdHRrdDlGSUVZeFBQa2dCRmtmUmhDTl9ZWHNrSXBlNjg1QVBFUzVfSGVZZGhSd2dhMkt0cUhsbXJ6WEVtMGxYVmRHTWxsMlg4WjVRVDVzVTFabTlJRldYbXpXSlEtZGFaX19OQlHSAdIBQVVfeXFMTVVHRE85RTNMbXNqUWZPWldfWVIwajFYUzRzU3hQaWlyTm5hcWpPaEZ2RFpwZ2tybkQtQ3RqMHpfeXNwemVIZFVXTWRXcHlVOElhNlBPM1pVZnI1QTljWmd4cTNObzNBM25UMTg3TlpUcGNweVpCVHc2NjBLZGEwYVc1aGtYc3ZlaENnNFlGTnVHSFVudE1tR2VZWUNJeTBDTlFIWWFWdWtXaW1BNDVJTllSdUs2cUw1TGdfUjEyOVFRUjVCYmloQnNVNXJ6QXZnZGJR?oc=5",
+          "published_at": "Tue, 22 Dec 2026 01:00:09 GMT",
+          "lang": "en",
+          "tags": [
+            "規制・制裁"
+          ]
         }
       ]
     },
@@ -633,6 +669,15 @@
           ]
         },
         {
+          "title_original": "Why is Southeast Asia important to trade routes between East Asia and the Middle East?",
+          "title_ja": "東アジアと中東の間の貿易ルートにとって東南アジアが重要なのはなぜですか?",
+          "source_name": "Britannica",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbkI3ZW1zV09SYk8tU3owTEVpS2NHcDh0ZkJSUXM5VmFfUGEtUHRsQnJ5ZkM2QS05NmRsWDJ1T09XYTBHaFZzRXhIQnZTaW91VWsxWXhKZFk4ZWx2MTN1RjBhZTFIYTZQcDAzclF3RnJsOHZhTElhOHpad3FpRlVFLXBEVXVtdzVjZHF4WV9sd2Z2VmQ3RW9Rb0N6ZEZBaUxVOUNNd3l1OHRYQ2p2b1FnM29DS3R0Z1hBYnc?oc=5",
+          "published_at": "Tue, 22 Dec 2026 03:59:09 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Saudi Arabia Overtakes Russia as China's Top Oil Supplier in November",
           "title_ja": "サウジアラビア、11月にロシアを抜いて中国の最大の石油供給国に",
           "source_name": "Crude Oil Prices Today | OilPrice.com",
@@ -647,15 +692,6 @@
           "source_name": "East Asia Forum",
           "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYm15Xy00QnFYa3R3Mkt6TlU0cEVyWllJYlgyNTZMZkxGU3lzZHpYbW9DVWdqc2ZoUkYweDk3cHVFNHRLUWpTOFQ2d2drWGpHUGJnUGgxTm5YX2Q4ZnBjbzlIaTZJN2JzODRlVFB1ejBGM25qRlE0aUdJODZYY19neXZHdlVVVHdvVmdhSm13?oc=5",
           "published_at": "Mon, 21 Dec 2026 11:00:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "US Navy Destroyer USS Higgins Returns To Japan After 316-Day Deployment Covering 75,000 Nautical Miles",
-          "title_ja": "米海軍駆逐艦ヒギンズ、316日間の7万5000海里の配備を終えて帰国",
-          "source_name": "Marine Insight",
-          "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WMkFVTm5rblJiU1JnTF9sckdkRXZuMFJhdzFQTHEtSU9WT2RvX0dmdEc5eWtPMVZNLUVLRWdVM042SlRwLWlCaTlha09EVjVPRGVaSXRCekdEMUJjamFYem9YdS1jWjMxN01Z?oc=5",
-          "published_at": "Mon, 21 Dec 2026 11:45:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -696,14 +732,15 @@
           ]
         },
         {
-          "title_original": "パナマ運河、エルニーニョ原因の通航制限緩和 降雨で水位上昇",
-          "title_ja": "パナマ運河、エルニーニョ原因の通航制限緩和 降雨で水位上昇",
-          "source_name": "時事ドットコム",
-          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIZU5DREdQcVp4YXBfS0VkUnVJT2hkTDdCSmI3T2NsYjY2M3hRdkpoUWlmN0x2WnRRRGRFaHJtX2pHUEkxUUlmNzZoWHRyYW5pZVJUQS15dHFVQzdQM21OdWFldw?oc=5",
-          "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
+          "title_original": "パナマ運河の通航制限と海運への影響",
+          "title_ja": "パナマ運河の通航制限と海運への影響",
+          "source_name": "日本郵船株式会社",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2ZmI0MnJlOUc3YlhEcXV1cFNyaDRJYVBkTmxNWmdNZzN6em1XaTBEbDg2dkdULU05TkVkcFpEZXUzRTRmdW55MTc5aGk2dGpVbkFQTHlEek5MS2s?oc=5",
+          "published_at": "Thu, 05 Mar 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": [
-            "規制・制裁"
+            "規制・制裁",
+            "海運"
           ]
         },
         {
@@ -813,6 +850,15 @@
       "label": "チリ北部・アタカマ",
       "items": [
         {
+          "title_original": "銅はチリ鉱山停止とドル安で小幅高",
+          "title_ja": "銅はチリ鉱山停止とドル安で小幅高",
+          "source_name": "TradingView",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CbmVScE5jNEtJd282ckxSY3FPNnpsUEZnYVVlaFBZbXdVRTkxWjlTT3NaZWpOSTRycmRRQVZsV1Y3T0NsczJjSVgwNWYzc0RISEJHMUkxRmFQVmpVN2t2WDNpUEVEZ1ktNDdDVFlEdGk3WEN4U0N3?oc=5",
+          "published_at": "Mon, 21 Dec 2026 17:13:25 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "アングロCEOがチリ緊急訪問、銅鉱山汚水流出で首都水危機",
           "title_ja": "アングロCEOがチリ緊急訪問、銅鉱山汚水流出で首都水危機",
           "source_name": "BigGo ファイナンス",
@@ -836,15 +882,6 @@
           "source_name": "日本経済新聞",
           "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWWXNiVXpaYnAzWThuTHZWTENtWkkxV3B2dWt2OVRRckNsMGpDQnlqT252dkZmclFsNEpEX0J5RjdiMkJjSUlTZktoY3RIUHgzb3FDZjN3SDl5cjdSbjk1R2FDTEhhXzhvaTRDUQ?oc=5",
           "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "銅はCOVID-19対策に役立つか？チリの3つの教訓",
-          "title_ja": "銅はCOVID-19対策に役立つか？チリの3つの教訓",
-          "source_name": "World Economic Forum",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbFBpelNCT1dwUW1sbnRSVENnT1NPS1pWSGNLZWFCR1lJd2VmUnpjY0tjNk8wRnJud2pTZDh6cFZhWEVxQlFCbGZiZWdoWi1QaEJ6Y2ExNmRORW1WWmpZNFJTQzdCd2ttX1FfOXVtSnBPakYyVFlNdG1zTXhuaXVkeUI4b3NTZFVpUy1IVFpib1hMeUtmcG8tT2hLVk9XRUFKRmhobk5TWDQ4Q1owODg2RmxTNA?oc=5",
-          "published_at": "Tue, 27 Oct 2026 08:23:53 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -896,20 +933,20 @@
           ]
         },
         {
-          "title_original": "中国レアアース磁石の対日輸出が低迷、11月は140トン 米国向けは前月比2割増",
-          "title_ja": "中国レアアース磁石の対日輸出が低迷、11月は140トン 米国向けは前月比2割増",
-          "source_name": "産経ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWXdvdTl5MncwLWRjR3o1cmVFVEcybjR0MWpmSEExM2NUX0ItajF3ZnphN2R2YkM1Q2laa3BzbVVpblBkNElpWnhHX3VmS19NOUNybnAwSENjTkR3clUzZGtwLUxFV1BVb2s0SkFfUFZoR2p1TmNKMHNkR0VuTGZQSi1LZGFCZEhyQ3IwOQ?oc=5",
-          "published_at": "Sun, 20 Dec 2026 09:03:04 GMT",
+          "title_original": "中国レアアース磁石の対日輸出が低迷、11月は140トン 米国向けは前月比2割増（産経新聞）",
+          "title_ja": "中国レアアース磁石の対日輸出が低迷、11月は140トン 米国向けは前月比2割増（産経新聞）",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtYlFQelk5Y0tweHBnR0JLX1N2TzZJNHpZZVluQzJ5aVljZmROZ2xnS0xESFhra2JTelIxZ1hicUZUUXc5RFkyR3dJNHY1WDRpc211bFZTeVh0NzFDbnNnZ2xaa0NfbkRnNjRSTDdKRGlJckl6Qy1XU2s5bl9hZmM?oc=5",
+          "published_at": "Sun, 20 Dec 2026 09:08:59 GMT",
           "lang": "ja",
           "tags": []
         },
         {
-          "title_original": "関西財界の代表団 中国・何副首相と会談 レアアース輸出迅速化やパンダを要望",
-          "title_ja": "関西財界の代表団 中国・何副首相と会談 レアアース輸出迅速化やパンダを要望",
-          "source_name": "KAB 熊本朝日放送",
-          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xQmt0eEk5VWdWMllsaElxdFRsRXVVRk94ZThobGQtLWNtSndPbXNGSUFCcVdlcG9qWnJKTmFXN2FpeHRhUHhFcjcwLVRMQVZWMXlyQzRR?oc=5",
-          "published_at": "Mon, 21 Dec 2026 21:56:58 GMT",
+          "title_original": "関西財界の代表団 中国・何副首相と会談 レアアース輸出許可の迅速化など求める｜Quebee キュエビー",
+          "title_ja": "関西財界の代表団 中国・何副首相と会談 レアアース輸出許可の迅速化など求める｜Quebee キュエビー",
+          "source_name": "QAB 琉球朝日放送",
+          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uRmpRTFFOYUE5dHdVY3FpNXd5MUpHdnBCRnc4ZG9KMW5RUWxBeV8zVThCRG1ici15eU1jTGJGM3V3Z2VmYnhjQi14d0phYlhNdUVuTHF6aWQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 20:56:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -923,6 +960,15 @@
           "tags": []
         },
         {
+          "title_original": "China’s Rare-Earth Magnet Exports to US Highest Since Early 2025",
+          "title_ja": "中国のレアアース磁石の米国への輸出は2025年初頭以来最高となる",
+          "source_name": "Yahoo Finance",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOblN2MFlzTDZxUTVuY1R1NVp3Y2hvWTltcmt3WS1tcWlmN1BHMlNrUW0zR0g0Z0djQ3Vra3ZRZE94aXd0N1RTbjlGYWFZcTZ2bm9KQUdJd2g1eFd4NFdfV2ZjdHF1cUxmbm5lWnM1VUI1MWxOUWw2N3ljZFhXLXFTRHRKa1lZLWpfZ2VxcUxQb05nZG1sS3JVZG1oNFo?oc=5",
+          "published_at": "Tue, 22 Dec 2026 02:36:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power",
           "title_ja": "中国、米国、そして重要な鉱物を巡る戦い: 戦略的管理、サプライチェーン、地政学的権力",
           "source_name": "www.inss.org.il",
@@ -932,15 +978,6 @@
           "tags": [
             "インフラ"
           ]
-        },
-        {
-          "title_original": "China’s Rare-Earth Magnet Exports to US Highest Since Early 2025",
-          "title_ja": "中国のレアアース磁石の米国への輸出は2025年初頭以来最高となる",
-          "source_name": "Yahoo Finance",
-          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOblN2MFlzTDZxUTVuY1R1NVp3Y2hvWTltcmt3WS1tcWlmN1BHMlNrUW0zR0g0Z0djQ3Vra3ZRZE94aXd0N1RTbjlGYWFZcTZ2bm9KQUdJd2g1eFd4NFdfV2ZjdHF1cUxmbm5lWnM1VUI1MWxOUWw2N3ljZFhXLXFTRHRKa1lZLWpfZ2VxcUxQb05nZG1sS3JVZG1oNFo?oc=5",
-          "published_at": "Tue, 22 Dec 2026 02:36:00 GMT",
-          "lang": "en",
-          "tags": []
         },
         {
           "title_original": "China’s rare earth exports to Japan plunge as US, EU shipments jump",
