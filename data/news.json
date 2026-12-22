@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:34:27.266352+00:00",
+  "updated_at": "2026-12-22T12:43:56.588021+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -97,24 +97,22 @@
           ]
         },
         {
-          "title_original": "原油高・人口減で効率化急ぐ インフラ維持へ信越で「賢い縮小」模索",
-          "title_ja": "原油高・人口減で効率化急ぐ インフラ維持へ信越で「賢い縮小」模索",
-          "source_name": "日本経済新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aaTRfa0o0RVMxdzdPWU1EZlVSRy00dGxNajhVTm1VN3FQQkVRZm5aR2VRRk5NQ3RVd0lzQkQwNTZyQXV5SW5OUm44alFlMmFaSU5ZT2R4cWVQZF8wTzVOWnh3X0l2RFB4cHZEYQ?oc=5",
-          "published_at": "Tue, 22 Dec 2026 10:13:38 GMT",
+          "title_original": "ＮＹ原油 時間外取引 ８１ドル台後半 前日終値付近でもみ合い",
+          "title_ja": "ＮＹ原油 時間外取引 ８１ドル台後半 前日終値付近でもみ合い",
+          "source_name": "みんかぶ FX/為替",
+          "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LbnJqQ0RuV1lSV3ZsV3hMSi10RGVzLWEyRGFJSW5WNzdwbVlFUExDZ1FSZjQ3YUFybUVPWmhBUVRaNkZOUVp2SA?oc=5",
+          "published_at": "Tue, 22 Dec 2026 07:06:08 GMT",
           "lang": "ja",
           "tags": []
         },
         {
-          "title_original": "3,200億ドルをLNG輸出ターミナルに投じ、世界の天然ガス供給過剰観測が再燃",
-          "title_ja": "3,200億ドルをLNG輸出ターミナルに投じ、世界の天然ガス供給過剰観測が再燃",
-          "source_name": "BigGo ファイナンス",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05TXlJX3VDdVgxUWw1b1dsZUdDY3F3dlphRFlnX1hYXzczOEZuZGNkOUtOMTl0UndrWkVmQ0lBNng4YWtZX2RLUncyYmlyUXZKcXlzbWRxRWUteGZHeS1nNF9KYWpiWmhSS2hDVUR2eVNWMlVE?oc=5",
-          "published_at": "Tue, 22 Dec 2026 08:05:00 GMT",
+          "title_original": "国際商品、中東危機の影響続く 26年は原油価格4割高・ガス2倍超",
+          "title_ja": "国際商品、中東危機の影響続く 26年は原油価格4割高・ガス2倍超",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CbE12ZnYxeWRMMmE2WHphT3NGQWVOSzc3U0JjUnFRREV4YzFzeUNuVEoxTEZ6LXNRc0h6UktiQkdzQS1EREs4anZpOXpqSVdkbUh0NFNMYW9rSmJRcVFHN2c5WHlzRVBGODRZQg?oc=5",
+          "published_at": "Tue, 22 Dec 2026 02:00:00 GMT",
           "lang": "ja",
-          "tags": [
-            "インフラ"
-          ]
+          "tags": []
         },
         {
           "title_original": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power",
@@ -128,11 +126,11 @@
           ]
         },
         {
-          "title_original": "Energy Fuels to buy 1,048 tonnes of Australian monazite for its magnet supply chain",
-          "title_ja": "Energy Fuels、磁石サプライチェーン用にオーストラリアのモナザイト 1,048 トンを購入",
-          "source_name": "energynews.pro",
-          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVWQwZThjSmJrTENQYlNMZDZJaFNHYlMyR0s3M3dGODV3SjZmVWdmTk81R1U4WEtmbHpWdWJIWlRxanhSTUtaWVVxVWVsZjFBR1hYczFkVTdyX0lKMDJGaENzUDJrWnc5eVR4d1U4YklGQUlUM3VQMTJ2eXhOODZDb0J1NzFsRWhNYzZHY1hOLXdhM0RSZzRUMnNNWGs4WXJXVTBBS0EyY1JydU9S?oc=5",
-          "published_at": "Tue, 22 Dec 2026 06:46:53 GMT",
+          "title_original": "US Tightens AI Chip Controls as China's Rare Earths Become Countermeasure; WSJ: De-Sinicizing Supply Chains Will Take at Least 18 Months",
+          "title_ja": "中国のレアアース対策で米国、AIチップ規制強化。 WSJ: サプライチェーンの脱中国化には少なくとも18か月かかる",
+          "source_name": "BigGo Finance",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5semE4Sy1vUkZSN3RkZDdsSzdhMndUUmM4ZWk3OU5MQ0NZcERvTFRfNERBWW13VDJ5eDlQYVM0cWlqM2p4OGJpQTlQMXV0NXphdTIyeUdvSFFzN0RuaXBuaHBDZGxJY3YzQ0MzQ20tMTVzX0syZkE?oc=5",
+          "published_at": "Tue, 22 Dec 2026 12:05:00 GMT",
           "lang": "en",
           "tags": []
         },
@@ -196,15 +194,6 @@
           "tags": []
         },
         {
-          "title_original": "Opinion | Europe is paying the price for America’s tech war with China",
-          "title_ja": "意見 |欧州は米国と中国のハイテク戦争の代償を支払っている",
-          "source_name": "South China Morning Post",
-          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTVVEX01NN00waFk2UjNDSWVRaVlqX21ScU40NzUxVjVSUFBlZEVWcEFwYnpac29MdnFTcmpENW1NdnBwR2lYZFkwalZ0TTlhRnllLVpDOWxRY3R1blR4bURXY3JobmI3QXBWSkZOUGdrX19VRFpxbTl6WUV2VGJiNEVoZF9qRTJqUC1QcGJpcHRUNHllOHpIWTZDbTFZVHhGMDhkeGU0WUo4d9IBqgFBVV95cUxPSzMyTzRmMG9sNXdkWE9vMzRwTVFraUlGRTBjNDdVRTUyb1gyYjA2SEtxVDVxOG1fcmJuNGNmUEFxbVRTOHRoUmMtTzlGckNyRUMtRE9Hb0xQTDMxUUMyTDQ0VmdxWGQ0aEZBUC1GRFl5QnBFdDlhUDhyNnpRY1hhUmpjcFlmQ0ZucWpTaDBORUp4SG1sSlhZRlBpUjRxVTFKYVg1V0hITjNidw?oc=5",
-          "published_at": "Tue, 22 Dec 2026 08:30:08 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "'A threat to the entire world' - Ukraine's nuclear energy chief on the war and Russian occupation of a power plant",
           "title_ja": "「全世界への脅威」－戦争とロシアによる発電所占領についてウクライナ原子力エネルギー担当責任者が語る",
           "source_name": "Sky News",
@@ -214,6 +203,15 @@
           "tags": [
             "インフラ"
           ]
+        },
+        {
+          "title_original": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+          "title_ja": "ロシア・ウクライナ戦争波及：なぜ黒海で船舶攻撃が急増しているのか",
+          "source_name": "Al Jazeera",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmPSAbwBQVVfeXFMUEZGRlpqbzNHVVhtdUY0ZkFxRWtBcWRLQ1JfQ1BwVGlrdmFlYmlwTnlNVkphQ3RJMzA2WWp0dFVqdXJDRW1Hck1FT3QzYkY1azRTeGRMNllneW9RTzFrX3kxM2ktLUwyaXdGUzRVTWJlSkpLOTkxVlVYU04wNEZ0YXNaeGRScHVHQVliTGtMVUVoOWdLX0ZmdmNrUWJfZlZnaDJiRVViWkw5aHFhX1JOMngyWGVXNzRPRTI1SmY?oc=5",
+          "published_at": "Sun, 20 Dec 2026 16:56:51 GMT",
+          "lang": "en",
+          "tags": []
         }
       ]
     },
@@ -248,11 +246,11 @@
           "tags": []
         },
         {
-          "title_original": "原油先物上昇、ブレント2週間ぶり高値 中東で船舶攻撃続く（ロイター）",
-          "title_ja": "原油先物上昇、ブレント2週間ぶり高値 中東で船舶攻撃続く（ロイター）",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2MU9yRWdpaU5HNkNkT2FyREU5QW5YNXl0MGNyMFMxMkNFZVNSLVJZT0hhdVVHY19hZHV4NXNfTkNJTjFpS09EdEtUbUJ5SC1fcmZ5TTFuaURNQnVuQnUyUk82bWw5b1ZJV3RQampHUC1nWnNZTVJHendHSkllZWs?oc=5",
-          "published_at": "Tue, 22 Dec 2026 10:32:48 GMT",
+          "title_original": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
+          "title_ja": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
+          "source_name": "資源エネルギー庁",
+          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZlBBSi1SdV94RkU5WUM5RlRjQWlwRGplbmY4VUVLbVpPNjM4c3JVLXd2RmpTdUNJZlRyZHRKYWFiTlhTZ3FSUUI4WDYwU05tdkVzMS1pTVgwSloxNDhkVmJfTF8yRklCbFA1OHdHa1lRT2taZTZmRVZScXpRX2hvSUhaUQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 00:05:17 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -537,7 +535,16 @@
           "title_ja": "チャート: ホルムズ海峡を通じた国別の石油貿易 – Visual Capitalist",
           "source_name": "EnergyNow.com",
           "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 16:48:18 GMT",
+          "published_at": "Mon, 21 Dec 2026 22:34:23 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+          "title_ja": "イラン戦争が始まって以来、ホルムズ海峡を通過するすべての船舶をマッピング",
+          "source_name": "Al Jazeera",
+          "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYOC13U05wZThibS05MV9qcm1nM0x1VWFYb1JRbVpJaDFrc0RCaUFsc2NhUWpEV0t2MGVqejhybEQyeE5vYmZYUlVjaUVhZ09VMGpDY2t3WHFxQVZWa1hpaUotSVRia0xCNHVwZG9n?oc=5",
+          "published_at": "Mon, 21 Dec 2026 05:44:20 GMT",
           "lang": "en",
           "tags": []
         },
@@ -551,15 +558,6 @@
           "tags": [
             "海運"
           ]
-        },
-        {
-          "title_original": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
-          "title_ja": "イラン戦争が始まって以来、ホルムズ海峡を通過するすべての船舶をマッピング",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYOC13U05wZThibS05MV9qcm1nM0x1VWFYb1JRbVpJaDFrc0RCaUFsc2NhUWpEV0t2MGVqejhybEQyeE5vYmZYUlVjaUVhZ09VMGpDY2t3WHFxQVZWa1hpaUotSVRia0xCNHVwZG9n?oc=5",
-          "published_at": "Mon, 21 Dec 2026 05:44:20 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -748,17 +746,6 @@
           ]
         },
         {
-          "title_original": "Panama Canal to cap ship transits due to El Nino drought",
-          "title_ja": "パナマ運河、エルニーニョ干ばつで船舶の通行を制限",
-          "source_name": "DW.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85WjRqRFlVblNta0YzX1VBNU9zTmpud2tHSjZnZnR4VnpFM3VZUWYxTThKR0c0aGtZN01QemI2eTVKSFpoSXEyYWlpZVI2amNuaWxaX2NXNGwyM2VDbUk2Mi13MNIBY0FVX3lxTFBxWHoySjFLVTBEMzFYWTRsaF9xVlhQMG1Mc3VqTE9HX05WTTNzZWg3WU4zLXA1THB1YVk1R2F2LURnWXEzYWdubVRtM1pBOEdIN3ZqM0ItelJqZFQ1cXltRlNxMA?oc=5",
-          "published_at": "Sun, 20 Dec 2026 21:54:00 GMT",
-          "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
-        },
-        {
           "title_original": "Panama Canal Drought Limits Transits and Lifts Asia Freight Costs",
           "title_ja": "パナマ運河の干ばつで輸送が制限され、アジアの貨物コストが上昇",
           "source_name": "www.stonex.com",
@@ -779,6 +766,15 @@
           "tags": [
             "海運"
           ]
+        },
+        {
+          "title_original": "Adani Weighs Panama port expansion plans: Samba Bonita’s proximity to Panama Canal draws APSEZ",
+          "title_ja": "アダニ氏、パナマ港拡張計画を検討：サンバボニータはパナマ運河に近いため、APSEZを引き寄せる",
+          "source_name": "The Economic Times",
+          "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQSmJEZWZIN2RWV0RoQ3dFQjBSSkg5OUNwMERkRThtaEl2dlFoSTlnLVdmdDRfNGtjYUZkMmZUSWVnclM4VkdwMWVLY2swaXl4UWlkSjBOSlpjSFBRUDZvVy1MS0N6QUdycl95TjBiamFieGhzZFJfWkJuV1JVS0hDNkF3bjBSVG90eHJMMFp4czJHUGpqdGlkak9mSnJFUEw4VG1mNGNEMjg0RzNtRTh6bmVLaHktbnJwcnhRemVWN3VRQ211S3AtVnc0LW5PaEt6UVFBbFVnRGFEV3BvdEtZSWRqX2tHaGJLYnBSdF9WbzZpSUI5T3pKMkQwX0hHYUpEbjRROGNvRUN0NmZ5WTNJZFpsXzViOGN2SWNZ0gGgAkFVX3lxTE5fanRmZWNmOUVWemF3UmZ2RTZKTmZXUHFzaEp4U1VsYXpJRURUMk1QN1BSUzJGbEtzM1poQ0R4QXRnSzdaUVFrTnk1clBFTEZQakl5MU9pRG9JZTN0VjN6RHNGN3dFVHBycG9Rc0xNcHRtVE9vdS1hQXdTLXJZVGNOZmlKQWhHc3FMcEkwZ0twOXJNQUx0QmVtTUp2RUd5VmN2ZXFVZkFPUDRYcV9hbWl6MnBoYk9TMlBkSml2ZjdHeUJUY3RiS0k3TUlyLTdLVW1HNWRrUi1nbjR4bC12czJOVi0zaEI5M1BkaVNSVURySDU5Tko2UG1lOWFwdkZrdVlSYWdURXMxMk8wTXhRRXFTS3NBTy1rLXRBcUhKa0NmUQ?oc=5",
+          "published_at": "Tue, 22 Dec 2026 00:30:00 GMT",
+          "lang": "en",
+          "tags": []
         }
       ]
     },
@@ -903,6 +899,15 @@
           ]
         },
         {
+          "title_original": "Anglo CEO Rushes to Chile as Copper Mine Spill Crisis Deepens",
+          "title_ja": "銅鉱山流出危機深刻化、アングロCEOがチリへ急行",
+          "source_name": "Bloomberg.com",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmxSWm1CUTJJUC1DTDVMbnl5YzY1S1o4eks1RHMyUFdhcFZFWUxVdXprNTQwM1NWVWUzZ25SblNvYjk2Y2lfa1JYcS00b21ubkYxUXNGTUljb1BPTUJYOUhWdGFMdUlqcEZJc3VkZmp5ZllkWlp0VDMyM0NpOTJLOGFGWDdFSnMxd2RUWnhzLUIyVWZjZ1c2QTlBekxuVWNlcTVqQkFoUFREd1paaFFXV3pR?oc=5",
+          "published_at": "Tue, 22 Dec 2026 00:56:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Chile’s president seeks sanctions against copper mining company over polluting key river",
           "title_ja": "チリ大統領、主要河川汚染問題で銅鉱山会社への制裁を求める",
           "source_name": "AP News",
@@ -912,15 +917,6 @@
           "tags": [
             "規制・制裁"
           ]
-        },
-        {
-          "title_original": "Anglo CEO Rushes to Chile as Copper Mine Spill Crisis Deepens",
-          "title_ja": "銅鉱山流出危機深刻化、アングロCEOがチリへ急行",
-          "source_name": "Bloomberg.com",
-          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmxSWm1CUTJJUC1DTDVMbnl5YzY1S1o4eks1RHMyUFdhcFZFWUxVdXprNTQwM1NWVWUzZ25SblNvYjk2Y2lfa1JYcS00b21ubkYxUXNGTUljb1BPTUJYOUhWdGFMdUlqcEZJc3VkZmp5ZllkWlp0VDMyM0NpOTJLOGFGWDdFSnMxd2RUWnhzLUIyVWZjZ1c2QTlBekxuVWNlcTVqQkFoUFREd1paaFFXV3pR?oc=5",
-          "published_at": "Tue, 22 Dec 2026 00:56:00 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
