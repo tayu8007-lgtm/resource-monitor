@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:43:56.588021+00:00",
+  "updated_at": "2026-12-22T13:52:08.131572+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -86,15 +86,13 @@
           "tags": []
         },
         {
-          "title_original": "アルゼンチンの大型LNG開発､日米中が資金支援協議－日本も供給先候補",
-          "title_ja": "アルゼンチンの大型LNG開発､日米中が資金支援協議－日本も供給先候補",
-          "source_name": "TBS NEWS DIG",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CRll5Z1d6TVdtRzZsNFN5cDJBODF2YzE2amxaMlBQWXQyMFNtYmh5WXU4bFYtMlk1a2hEc2hJdVBJOGJXVV8yUzMxUklqcjFPck00QUhrd0RIVDV3dFd2ZzFCRG1SSG9TbEs0YmQ0RmhYc1Nv?oc=5",
-          "published_at": "Tue, 22 Dec 2026 09:53:00 GMT",
+          "title_original": "政府、南鳥島のレアアース開発次期計画公表 31年の生産体制整備に向け（ロイター）",
+          "title_ja": "政府、南鳥島のレアアース開発次期計画公表 31年の生産体制整備に向け（ロイター）",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yc1djNUo2X3N3eldya1Ywd2ZIdlBzTVVrYUMtZlF5ZEVBaU1VSFBRRERtVDR1Qm4yaDZHcTMxVXk5dE95V3NFRG1GM2Y1Y0lYNFJFekxPazNxXzRyUDZ6bTR0RTByNlV1Z0tzZEJZdzViZ2FtUVlhVXdMSUdxSmc?oc=5",
+          "published_at": "Tue, 22 Dec 2026 09:42:09 GMT",
           "lang": "ja",
-          "tags": [
-            "インフラ"
-          ]
+          "tags": []
         },
         {
           "title_original": "ＮＹ原油 時間外取引 ８１ドル台後半 前日終値付近でもみ合い",
@@ -115,17 +113,6 @@
           "tags": []
         },
         {
-          "title_original": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power",
-          "title_ja": "中国、米国、そして重要な鉱物を巡る戦い: 戦略的管理、サプライチェーン、地政学的権力",
-          "source_name": "www.inss.org.il",
-          "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd1VBREF5ZkRjUFRqZldmZTBuWTB6M015WlpoQ3AyZzNhNFA3dGdpb1h0X0dzOXI1aTlzUEJCaDVzY2RvWDhLanNpekxVbmJSbnd6S25qRjA4cEE0bjBwSTRQRjc?oc=5",
-          "published_at": "Mon, 21 Dec 2026 21:27:07 GMT",
-          "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
-        },
-        {
           "title_original": "US Tightens AI Chip Controls as China's Rare Earths Become Countermeasure; WSJ: De-Sinicizing Supply Chains Will Take at Least 18 Months",
           "title_ja": "中国のレアアース対策で米国、AIチップ規制強化。 WSJ: サプライチェーンの脱中国化には少なくとも18か月かかる",
           "source_name": "BigGo Finance",
@@ -140,6 +127,15 @@
           "source_name": "Metal Tech News",
           "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDJHVXFmcy1BTXVFVlBOdVU3LTdQZkRzYUxyTXlHOG1fM3lOaUNNVGpTRWxZRGl5QkhCaUt4dlEtM0hlWC1QeVVvcUtiWnR1SVdzdV9lMHAtTnpma2ZaRlpEYnlLcUVZbVNtWGxJakR1TV9xa19EbkVBWWhJRVRiWkVhaGR5Z2RoVDlfMlVXMWQxb2NRREhJdjdENlNmREdmQk1uNzFFaDc0UVVSMXZN?oc=5",
           "published_at": "Mon, 21 Dec 2026 19:32:11 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Rare Earth Recycling",
+          "title_ja": "レアアースのリサイクル",
+          "source_name": "Department of Energy (.gov)",
+          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ib2EtSkswT0I3LVFQRzBWcldFVVNvOWIwcEhnM3dRUWlLeGZ0cmk4WGh0SURwNzJLLWd4R1gzRTd0LUdkbF9OR1p2MnRKRkFXUnd4QlFjLVdWVzhUZXF6Zm5raVdsaXQ0bGpmbGRCcEl6UQ?oc=5",
+          "published_at": "Sat, 19 Dec 2026 15:08:34 GMT",
           "lang": "en",
           "tags": []
         }
@@ -246,12 +242,21 @@
           "tags": []
         },
         {
-          "title_original": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
-          "title_ja": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
-          "source_name": "資源エネルギー庁",
-          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZlBBSi1SdV94RkU5WUM5RlRjQWlwRGplbmY4VUVLbVpPNjM4c3JVLXd2RmpTdUNJZlRyZHRKYWFiTlhTZ3FSUUI4WDYwU05tdkVzMS1pTVgwSloxNDhkVmJfTF8yRklCbFA1OHdHa1lRT2taZTZmRVZScXpRX2hvSUhaUQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 00:05:17 GMT",
+          "title_original": "中東で船舶攻撃相次ぎ原油急伸 ブレント先物、2週間ぶり高値91.6ドル",
+          "title_ja": "中東で船舶攻撃相次ぎ原油急伸 ブレント先物、2週間ぶり高値91.6ドル",
+          "source_name": "BigGo ファイナンス",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01SmxqakJQYU90Z1NYempTSE5ZSGZyVTNFVU42bXp2RzFtVzBmSVFyMXVwREgxT0t1UG9vbk81dS1DZFQ5SVg5X0hsT1E2QTV6em9LVTBWYmtVUzkwNFF4c0stbjNzendrQ3I5Zml5VFBFSnMx?oc=5",
+          "published_at": "Tue, 22 Dec 2026 12:55:00 GMT",
           "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
+          "title_ja": "中東攻撃が供給過剰への懸念を上回るため、原油価格は上昇に転じる",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+          "published_at": "Mon, 21 Dec 2026 20:26:06 GMT",
+          "lang": "en",
           "tags": []
         },
         {
@@ -264,15 +269,6 @@
           "tags": [
             "インフラ"
           ]
-        },
-        {
-          "title_original": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
-          "title_ja": "中東攻撃が供給過剰への懸念を上回るため、原油価格は上昇に転じる",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-          "published_at": "Mon, 21 Dec 2026 01:25:00 GMT",
-          "lang": "en",
-          "tags": []
         },
         {
           "title_original": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
@@ -331,7 +327,7 @@
           "title_ja": "ナイジェリア、ニジェールから追放されたアラブ人の流入を受けて国境検問所を閉鎖",
           "source_name": "BBC",
           "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiMS1FVUdSaUhjRXNYU0thVGtOQW8zUVZPaTUxQVJIdWNhNlN1UlJ5d1BvTmJGbkZxTlhnMzloRGstU2FfTzVzbHVXdHFpMHlpd0NfN3lsZFhWekU?oc=5",
-          "published_at": "Tue, 22 Dec 2026 09:13:47 GMT",
+          "published_at": "Tue, 22 Dec 2026 11:40:09 GMT",
           "lang": "en",
           "tags": []
         },
@@ -481,11 +477,11 @@
           "tags": []
         },
         {
-          "title_original": "U.S. diplomat: Taiwan battling Chinese disinformation, cyberattacks and building drones",
-          "title_ja": "米国外交官：台湾は中国の偽情報、サイバー攻撃、ドローン建造と闘っている",
-          "source_name": "Washington Times",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1lvTWNtOFJLNUVhcjh3S3Fyc20yOTNMMVNyenQ2LTRnQlBrYjBEQVg5X0kyVEVZS1NNYUo2VzdDcFRWMGlBZU1oZjN6bUlnY0JhSlctc3ZJcnpXNlRFclFtSVlLdG5udGh2MUlYRFkzdFRKTm9jb2dUU0hzWVdNRlI2dkQweHNEdnVuaEVuTlJpbXZicFF0RngxVmhlZ1hpY3NiNGI4WUJhWGU5bGJqOWdIbw?oc=5",
-          "published_at": "Tue, 22 Dec 2026 00:47:56 GMT",
+          "title_original": "Why the Taipei-Shanghai Twin-City Forum Endures Amid Tensions｜International｜2026-12-22｜web only",
+          "title_ja": "なぜ台北・上海双都市フォーラムは緊張の中で存続するのか｜国際｜2026-12-22｜ウェブのみ",
+          "source_name": "天下雜誌",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yUmxDVnFSaXNiZlNzUGp6NGM4T0UzWUdpYWxEbnZFQkhGQ3hmVVVweVpXc0RiR1htbnp3cE5PbXFOLU5qdWI4NHl6N2pnSnR3Q2oyUXdlaExpTkZJRWVaRnk4cUNKTXc?oc=5",
+          "published_at": "Tue, 22 Dec 2026 01:11:40 GMT",
           "lang": "en",
           "tags": []
         }
@@ -540,6 +536,17 @@
           "tags": []
         },
         {
+          "title_original": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
+          "title_ja": "イラン、さらに2隻の石油タンカーがホルムズの軍雷に衝突したと主張",
+          "source_name": "Crude Oil Prices Today | OilPrice.com",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnJIZkFwSDlQcmJCS21MUFpsdnBCYkl2eGp1b3FJbU5ETlpMTEtSYlowaW5DQmhYcTU1TUw5dHVKa19lckRHZ3dhSGN6SUhlTG5LaG1TdnVfR3BTWmN4Ynhpekx5dmdBX3ZGdVRrc2NxTWJLTDJGYXBsZVh2dW1IWS1IM2NNb21LbVR4SmlxWlBlaHE0b09xc013d1pUVUJQODVFb2VCMEJNa3d3c1FUcllOMETSAboBQVVfeXFMTktTc1V5enRLaWE3T0Q3amFJcUVXd0wtZ0dWeV9sLTJpSzc1ZlY3WnZWeW5ybjBmelh1MnlzbnE3VkFTME1PazBwaHFMdUVuV3ROQ2ZpUm5sV3V4MWZCN1ZsM3hZTGNDZi12LXU3SmVXUEV5ZDZnR3lpNzVYa0FBNVBHVDBXWlpWY3UyMTlwTzA4ME5rYXM3NkEyNS1TdTFwM2dZWVBwNk4ydUJ2Z05Mb196c1JnU1gyWE1B?oc=5",
+          "published_at": "Tue, 22 Dec 2026 09:45:00 GMT",
+          "lang": "en",
+          "tags": [
+            "海運"
+          ]
+        },
+        {
           "title_original": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
           "title_ja": "イラン戦争が始まって以来、ホルムズ海峡を通過するすべての船舶をマッピング",
           "source_name": "Al Jazeera",
@@ -547,17 +554,6 @@
           "published_at": "Mon, 21 Dec 2026 05:44:20 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "UKMTO confirms two vessels struck in Strait of Hormuz as oil surges further",
-          "title_ja": "UKMTO、原油高騰でホルムズ海峡で船舶2隻が衝突されたことを確認",
-          "source_name": "CEO Economy",
-          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXh4bEVaSFdjUnIzN1MtdllyMno5cFhpU0lYQXNGU0ZmYjFqM0p3bXN2NkFPSjZkN3htUENucWM3bnFDT2pMQUFwX09VaGhSSmVNWjJoaEVWZlFBMzhNY2s1OEtVeGlKVV9zUXc1djJBX1Y5VVVrekVmdHBQQUp6N1pyU3VUakZBZ0YxQzNReHptNzljellLRHFaTWZlejZzVWQ0?oc=5",
-          "published_at": "Mon, 21 Dec 2026 16:36:36 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
         }
       ]
     },
@@ -680,20 +676,20 @@
           "tags": []
         },
         {
+          "title_original": "China’s Crude Calculus in Iran War - Energy News, Top Headlines, Commentaries, Features & Events",
+          "title_ja": "イラン戦争における中国の粗雑な計算 - エネルギーニュース、トップヘッドライン、解説、特集、イベント",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JTmlybDQtTXpQWDRMMkRybTVNLVVtanhwQWlRRFhzUTd0cGU0VE9GUmp5eVZnaURCOGRsNTdDOVJCT1hxWGlhRzFBTXgzZVY3anVQUG03Nzc2dWFBd0JIdUMzbUpJNlJkc0ttMFFudlNKdw?oc=5",
+          "published_at": "Tue, 22 Dec 2026 09:45:42 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Indonesia reaffirms it has no plan to impose tolls in Malacca Strait",
           "title_ja": "インドネシア、マラッカ海峡に通行料を課す計画はないことを再確認",
           "source_name": "DD News",
           "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNHNQcHZPNFhHbkx3YWNEd21Fb1RRM3hWVDNIb3dXblV4Nk9qeElXWUU1czhrUlF3NVBwT2d5cGdQMjlGVjkyOHlpWHBFZHBRNU83czFWVW5OSXcyd083MVBndGlhQ2RvcDBGbHZPck9vVzVQVVYtZXYxaWl1d0lJbHBRWVFnZldnRWxJZTlHdVludm1NeVRoa2ZB?oc=5",
           "published_at": "Mon, 21 Dec 2026 19:09:27 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Saudi Arabia Overtakes Russia as China's Top Oil Supplier in November",
-          "title_ja": "サウジアラビア、11月にロシアを抜いて中国の最大の石油供給国に",
-          "source_name": "Crude Oil Prices Today | OilPrice.com",
-          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNjBvZVZhenp6RVVnZXo0T3Z0bDM1WVFpSzZuR09jRlNXcVN0RUNHYXFMZmdvR0U0WUlZOUo3OWhUZmFzZms4dmI3clBnRWJsXzJ2Z1g0YWxDcEg5UzEtbVgzdzhSamxFYjVtbU1GczA4em5tZ19JcVNjNWMxR2cyU0xZVVJUUzJITk1vTlhRekd3Q3JEd09zZ1pLUjRlRGVLcnFpSlRnTFhaZUpvLUtvWtIBtgFBVV95cUxNN3BfdEpGdlBfZ3BWdU1MNXg0bzFMak1JRTdQcUtLdmtpZFI3Mm9tTVlSMHdiaWlXYnR1bTJXQzFYX3oxbUtISDVZUjkyYVZUTkgzVDZHUUNJLTg1Vk4xR293VDhGdkNvbVlWSlBZdkpMZDR5UmdLRmZrUEpzVnRIYlFmRWxHejhXMXhQZl9XN3ByVUI4azN6MkhKSXQtRDk3N3RBdkEwVjVPVGhubE1GUHZoNkdCUQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 23:00:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -899,15 +895,6 @@
           ]
         },
         {
-          "title_original": "Anglo CEO Rushes to Chile as Copper Mine Spill Crisis Deepens",
-          "title_ja": "銅鉱山流出危機深刻化、アングロCEOがチリへ急行",
-          "source_name": "Bloomberg.com",
-          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmxSWm1CUTJJUC1DTDVMbnl5YzY1S1o4eks1RHMyUFdhcFZFWUxVdXprNTQwM1NWVWUzZ25SblNvYjk2Y2lfa1JYcS00b21ubkYxUXNGTUljb1BPTUJYOUhWdGFMdUlqcEZJc3VkZmp5ZllkWlp0VDMyM0NpOTJLOGFGWDdFSnMxd2RUWnhzLUIyVWZjZ1c2QTlBekxuVWNlcTVqQkFoUFREd1paaFFXV3pR?oc=5",
-          "published_at": "Tue, 22 Dec 2026 00:56:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Chile’s president seeks sanctions against copper mining company over polluting key river",
           "title_ja": "チリ大統領、主要河川汚染問題で銅鉱山会社への制裁を求める",
           "source_name": "AP News",
@@ -917,6 +904,15 @@
           "tags": [
             "規制・制裁"
           ]
+        },
+        {
+          "title_original": "Anglo CEO Rushes to Chile as Copper Mine Spill Crisis Deepens",
+          "title_ja": "銅鉱山流出危機深刻化、アングロCEOがチリへ急行",
+          "source_name": "Bloomberg.com",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmxSWm1CUTJJUC1DTDVMbnl5YzY1S1o4eks1RHMyUFdhcFZFWUxVdXprNTQwM1NWVWUzZ25SblNvYjk2Y2lfa1JYcS00b21ubkYxUXNGTUljb1BPTUJYOUhWdGFMdUlqcEZJc3VkZmp5ZllkWlp0VDMyM0NpOTJLOGFGWDdFSnMxd2RUWnhzLUIyVWZjZ1c2QTlBekxuVWNlcTVqQkFoUFREd1paaFFXV3pR?oc=5",
+          "published_at": "Tue, 22 Dec 2026 00:56:00 GMT",
+          "lang": "en",
+          "tags": []
         }
       ]
     },
@@ -962,17 +958,6 @@
           "tags": []
         },
         {
-          "title_original": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power",
-          "title_ja": "中国、米国、そして重要な鉱物を巡る戦い: 戦略的管理、サプライチェーン、地政学的権力",
-          "source_name": "www.inss.org.il",
-          "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd1VBREF5ZkRjUFRqZldmZTBuWTB6M015WlpoQ3AyZzNhNFA3dGdpb1h0X0dzOXI1aTlzUEJCaDVzY2RvWDhLanNpekxVbmJSbnd6S25qRjA4cEE0bjBwSTRQRjc?oc=5",
-          "published_at": "Mon, 21 Dec 2026 21:27:07 GMT",
-          "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
-        },
-        {
           "title_original": "China’s Rare-Earth Magnet Exports to US Highest Since Early 2025",
           "title_ja": "中国のレアアース磁石の米国への輸出は2025年初め以来最高となる",
           "source_name": "Yahoo Finance",
@@ -987,6 +972,15 @@
           "source_name": "Global Times",
           "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sdXE1TmJ3SkNudUk0alJXUy1EOEZOVEpEcmJjSUZpbjUtTjdkNmppMTBXaXdVRnZPWWs2LUt4MmRVTXdYM1poZWU5TFh5anJpSFFYemI5TERSc2lnMDJTdGlR?oc=5",
           "published_at": "Tue, 22 Dec 2026 06:59:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "China’s rare earth exports to Japan plunge as US, EU shipments jump",
+          "title_ja": "米国とEUの出荷が急増する中、中国の日本へのレアアース輸出が急落",
+          "source_name": "South China Morning Post",
+          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaDE5LUxrQzR5dzJHTERDR193d0lQZ3llVWF6VWhJZXVnNWdoZGxNQklxSlFWREE0QnpDb0llcTVaaTRuRjlqV09sU0dwV2FYeG4yZUlkOUN5SDZFc0MtM3VHcWNZdjAyZkJsaV9TZlJvZXF0c0NxbEVLMnU0cUUyX1YyVnl3bmFfS05JWGlUUlo2UEYwaXpYS3JoWnZ0ckN4ZFVVaVNuMEkzU2kyMm81Z0hZd1RMUdIBtgFBVV95cUxNZENrdkFvZUdldk1UZVlJOGd4Rlh3QV9iTHo5eVpYRGdRbjRkbUl3eTMxN2ZxQzZCSkpEYnZFZW9jZTc4X2NOZGZ0dTZaLWdzN1ptbDJvU1dfb3hEemI0cmpKVTdiYlN6ZmZNUVR1d2E0bTBBTVdpNVpDT2VlRlpuQTh2WGFoT3pXTlZhdGxBNDdKWFd3OV9WcHcwZWNIZUo2YlJuQkJacHBpb05rVkVlTlh0a0JYQQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 06:30:20 GMT",
           "lang": "en",
           "tags": []
         }
