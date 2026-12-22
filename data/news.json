@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:52:08.131572+00:00",
+  "updated_at": "2026-12-22T14:41:43.773553+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -54,20 +54,20 @@
           "tags": []
         },
         {
-          "title_original": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-          "title_ja": "安全保障理事会ライブ: スーダンにおけるドローン、避難民、拡大する戦争",
-          "source_name": "UN News",
-          "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43Vk1WNk1vR3kxV1ZfV2JNWVpKU3RGcmJ4bUwxamVjX1FXc0V0UDhST3hINFY5aG5nS0tzUm1zdXdFdl9HQVMteUxDM0dlYXRFR3dTaEo1cw?oc=5",
-          "published_at": "Mon, 21 Dec 2026 14:39:18 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "War makes infectious disease outbreaks more likely, but harder to spot",
           "title_ja": "戦争により感染症の発生が起こりやすくなるが、発見は難しくなる",
           "source_name": "Medical Xpress",
           "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa25UMmk2TW0xcHhHWmZIWEFaTjFwcHlFRURfWF9MTzUyTUcteFVMQ3A2Y2RaLXNNQjJXOS1jbkgtMURZLW50MmZzRzZORmtUOWJxU0xSLXo1aWdEWUJPdm00UVI2Q1hIQzhONFU5ZVRnTV9kLTVmemhKbDdFTldKTWJfaW5yUk14eGxn?oc=5",
           "published_at": "Mon, 21 Dec 2026 17:20:06 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "U.S. Reissues Level 3 Travel Warning Due to ‘Terrorism, Armed Conflict’",
+          "title_ja": "米国、「テロ、武力紛争」を理由にレベル3の渡航警報を再発令",
+          "source_name": "Men's Journal",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDBnVndwdWhMRk8wekswa3kxNGNya1FVRDZONWNpdndOLWRLMkxZTjZUbzJjaE8yZEw0Q3daeEZ6QTZzZVJVT2FhQjEwOFlQSzFzNDdzWXY0VFdQeUhYLUNuQVdob09LWk45NGd0dW4wR00zVHBmcVVaMms5ZFoxOFAtQVRSNllrWnIybVN1VUFYbk1QcEU4bUl6Q0Vqb3MxSW5RdQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 21:28:39 GMT",
           "lang": "en",
           "tags": []
         }
@@ -122,20 +122,20 @@
           "tags": []
         },
         {
+          "title_original": "Benchmark begins public consultation for increasing NdPr, Dy, Tb and Y publishing to weekly and updating incoterm for ex-China rare earth grades",
+          "title_ja": "Benchmark は、NdPr、Dy、Tb、Y の発行を毎週に増やし、元中国レアアースグレードのインコタームを更新するための公開協議を開始します",
+          "source_name": "Benchmark Source",
+          "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNR0VTekZPT1ZlRE5WVFlRNHc3WFE0ZVVfQjFsbnE1SFh2c0hYbTBxT1FGeHZMYlA0d0JJOHk1U2g3bnBzbmFGa2ozUkZpeXVoT3BSQkJjM0plbk51Q0x3Ynk2b093LVl5Z1NvbHlPRDVHb29yV0FiNFRsWHVhYlBDdTZKbTlDNnlGenNUak51Y2JBS3JQWVh6dTVRYnp0WEFsOVk1WTBVRjQyQy1nenkyY2U4Umx2eTBpdF9xbGlQR09GemVDOGZ6WlBqUE9tMzlUZWZsYWYzcDBWbXctVnBiMmh5Rl9OX0c0U19ETktsdnNHVFV6dFh1RXpjQzV6OUxSeHRTMFBOb0Y0VzdtRjJ0eDAwNjQtQQ?oc=5",
+          "published_at": "Tue, 22 Dec 2026 00:00:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Energy Fuels secures Aussie REE feedstock",
           "title_ja": "Energy Fuels はオーストラリアの REE 原料を確保",
           "source_name": "Metal Tech News",
           "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDJHVXFmcy1BTXVFVlBOdVU3LTdQZkRzYUxyTXlHOG1fM3lOaUNNVGpTRWxZRGl5QkhCaUt4dlEtM0hlWC1QeVVvcUtiWnR1SVdzdV9lMHAtTnpma2ZaRlpEYnlLcUVZbVNtWGxJakR1TV9xa19EbkVBWWhJRVRiWkVhaGR5Z2RoVDlfMlVXMWQxb2NRREhJdjdENlNmREdmQk1uNzFFaDc0UVVSMXZN?oc=5",
           "published_at": "Mon, 21 Dec 2026 19:32:11 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Rare Earth Recycling",
-          "title_ja": "レアアースのリサイクル",
-          "source_name": "Department of Energy (.gov)",
-          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ib2EtSkswT0I3LVFQRzBWcldFVVNvOWIwcEhnM3dRUWlLeGZ0cmk4WGh0SURwNzJLLWd4R1gzRTd0LUdkbF9OR1p2MnRKRkFXUnd4QlFjLVdWVzhUZXF6Zm5raVdsaXQ0bGpmbGRCcEl6UQ?oc=5",
-          "published_at": "Sat, 19 Dec 2026 15:08:34 GMT",
           "lang": "en",
           "tags": []
         }
@@ -163,20 +163,20 @@
           "tags": []
         },
         {
-          "title_original": "ロシア、ウクライナのエネルギーインフラを攻撃 2州で大規模停電、大統領は電力輸入拡大を指示",
-          "title_ja": "ロシア、ウクライナのエネルギーインフラを攻撃 2州で大規模停電、大統領は電力輸入拡大を指示",
-          "source_name": "NOVAIST",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yQ183eG5BS2FJVmJiUWFjbDlaUUFSdUgyVXR4bC13UnlMY05UVTRjREJaQmxoX2cyLWtadzFBSlNzaE1uZElCR1NRWW9BS3VVdGp2NDNoQWZIMlNUMHBxQjZwci1MVmVPV2c?oc=5",
-          "published_at": "Tue, 22 Dec 2026 03:12:08 GMT",
+          "title_original": "プーチン氏に伝えられる戦況、実態より「楽観的」 CIA長官が見解",
+          "title_ja": "プーチン氏に伝えられる戦況、実態より「楽観的」 CIA長官が見解",
+          "source_name": "CNN.co.jp",
+          "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByUzAzWlJVdEFGUkZwRWdWVmJreEVUTWdCM3BzbGsyd0ZabVdIV29SYVkzc1B3ZDBGVUxkWU91NEhYSGpRaEktRzNLR0ZGWVB5bS1v?oc=5",
+          "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
         {
-          "title_original": "「ウクライナエネルギー危機対応支援」決定（寄付受付中）",
-          "title_ja": "「ウクライナエネルギー危機対応支援」決定（寄付受付中）",
-          "source_name": "PR TIMES",
-          "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VQnE3aGtNeFViUUE1b0hjeS11cnZXRWdZRy1nWEFkYTBfMnkzX0ZFWlgwZFpNVXNwVGQwV0lyM25SSWEzajEySkxjVjc0MEJuQmNrVWxYNV9rWG44OVkyR04yTVVxM0ZuYVFn?oc=5",
-          "published_at": "Thu, 17 Dec 2026 01:19:19 GMT",
+          "title_original": "電力供給か、戦闘継続か──人手不足にあえぐウクライナ究極の選択（ニューズウィーク日本版）",
+          "title_ja": "電力供給か、戦闘継続か──人手不足にあえぐウクライナ究極の選択（ニューズウィーク日本版）",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zczdmdU9pY2x3UUlLVW1HNDFnejJ2TzNiNHpsLWRmWXR0dUJoclBVck5xa2RlT0NGUG5tWGZycDlTcm14bllEZmYyamJodzI1azF2clRuM2FNVzd0VkZaUTVvdmtrRzZialNfY2tpRUFBOC1aS1BtVlEyY0FaMUE?oc=5",
+          "published_at": "Sat, 12 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -201,11 +201,11 @@
           ]
         },
         {
-          "title_original": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-          "title_ja": "ロシア・ウクライナ戦争波及：なぜ黒海で船舶攻撃が急増しているのか",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmPSAbwBQVVfeXFMUEZGRlpqbzNHVVhtdUY0ZkFxRWtBcWRLQ1JfQ1BwVGlrdmFlYmlwTnlNVkphQ3RJMzA2WWp0dFVqdXJDRW1Hck1FT3QzYkY1azRTeGRMNllneW9RTzFrX3kxM2ktLUwyaXdGUzRVTWJlSkpLOTkxVlVYU04wNEZ0YXNaeGRScHVHQVliTGtMVUVoOWdLX0ZmdmNrUWJfZlZnaDJiRVViWkw5aHFhX1JOMngyWGVXNzRPRTI1SmY?oc=5",
-          "published_at": "Sun, 20 Dec 2026 16:56:51 GMT",
+          "title_original": "The dangerous distance between Anchorage and Miami for Trump’s Ukraine policy",
+          "title_ja": "トランプ大統領のウクライナ政策にとってアンカレッジとマイアミ間の危険な距離",
+          "source_name": "Atlantic Council",
+          "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcU9razBTS2JOVnV1TDhwWGF6S0xlUmtNZlR2MmF3RWgxSjFtLXMzYzVoTkIyejdxRzlsUnoyeUNBd1pCYjNzeEMwZy03eXUxSkUxUUlKWmlyQlk0S1ZLaUNBb1NQd0xwM2FoZ2U5cDVUYVcxYUN6OTl0UWVMalZsMUhfRGF5cDM5UngxV3Q5UHN2VFdMVjUzbWo2eEJLbkd6TVJOejRHeGNrS0pSbl9GSFVHeFBlc19GX2RvdEcyRmRZVEsycnlDclFnVW5BNE5zTF9sZGU0WGxXdw?oc=5",
+          "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -255,7 +255,7 @@
           "title_ja": "中東攻撃が供給過剰への懸念を上回るため、原油価格は上昇に転じる",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-          "published_at": "Mon, 21 Dec 2026 20:26:06 GMT",
+          "published_at": "Mon, 21 Dec 2026 01:25:00 GMT",
           "lang": "en",
           "tags": []
         },
@@ -271,15 +271,13 @@
           ]
         },
         {
-          "title_original": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-          "title_ja": "中東の石油パイプライン拡張により、2027年にはホルムズ海峡への依存度が低下する",
-          "source_name": "CNBC",
-          "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmxUN3JOSnhVekFjWWdYUXJyYnNSaE1vQlFHaW92TFgwSVVZbFhqRktiZEZ3dnJTNEg2M1o2azREcjFYVHpFZlhuckR2SG1USVA4SkN0RE9ZM3NGT0JYZUhPaGpJbTR5RTU0eHNZNDhSRGc5ZUtvbXZXSDFBZHNmUDdkU25zRHFVeERWNTYyYTV4Q3N5NVlIWU5ZUERpTDVIMS1JVE1R?oc=5",
-          "published_at": "Sun, 20 Dec 2026 12:33:47 GMT",
+          "title_original": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+          "title_ja": "イラン軍は戦争機械に資金を提供するために国の石油資源を強奪した",
+          "source_name": "The New York Times",
+          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3E4LTN5eWxTdzZHeVcyOHJwWHVPbkEzMjhOX24tVUpPMDR5M1M3RHdDRnREVElzYVFIZDdyQnhpa0ttX1ZvcTJ2TzBHN1RmdUtPQTR0RW0zcm15X094TjVIdlNlZmlmdk9TeUJ5S19FZEpERGx4NkRQZHlFSV80Y3RUMDlaaXE5czVBYVZn?oc=5",
+          "published_at": "Tue, 22 Dec 2026 08:46:00 GMT",
           "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
+          "tags": []
         }
       ]
     },
@@ -323,8 +321,8 @@
           "tags": []
         },
         {
-          "title_original": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-          "title_ja": "ナイジェリア、ニジェールから追放されたアラブ人の流入を受けて国境検問所を閉鎖",
+          "title_original": "Mahamid Arabs: Nigeria shuts Niger crossings after thousands expelled",
+          "title_ja": "マハミド・アラブ人：数千人が追放された後、ナイジェリアはニジェール国境を閉鎖",
           "source_name": "BBC",
           "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiMS1FVUdSaUhjRXNYU0thVGtOQW8zUVZPaTUxQVJIdWNhNlN1UlJ5d1BvTmJGbkZxTlhnMzloRGstU2FfTzVzbHVXdHFpMHlpd0NfN3lsZFhWekU?oc=5",
           "published_at": "Tue, 22 Dec 2026 11:40:09 GMT",
@@ -389,33 +387,6 @@
           "published_at": "Wed, 21 Oct 2026 01:41:45 GMT",
           "lang": "ja",
           "tags": []
-        },
-        {
-          "title_original": "DR Congo vows to reduce radiation levels after investigation into cobalt mines",
-          "title_ja": "コンゴ民主共和国、コバルト鉱山の調査を受けて放射線レベルを下げると誓約",
-          "source_name": "Semafor",
-          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY05hcVVoSk9rLS02RGJIZmpEa0t2RUhNbGs1WWdhcDlYeFlOanE4bmh4OXJhRDdlSGF1Y0VBMlZoVW1ESVRBTzdPN0p6dE5xQ0NmUTV3MmpPMDk5WE0ya3FVTklfMjB1SWNnZDhDeFNWdGtzMjkwUVNMZG41clNwUjhydUIxVFB5VGFfNEc3NEg4TFRwZnpTZ2lCYW81ZFNFOXcwZkJPS0RlT2JwVkc2bjF4ZnJ3QnVGcS0yNzZR?oc=5",
-          "published_at": "Mon, 21 Dec 2026 22:40:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-          "title_ja": "カビラ率いる反政府勢力がウビラ近くのコンゴ民主共和国の主要都市を占拠したと伝えられている",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlRkSUM1a0YyU2hUS2xJNUlsbHFodzlRM2k3SEZ6QkJYR1hGWWRJS29hdlN4cTJoS09STzJhQmQxY2Z4QlhtUUloN2dVZElFWkRJVkpzOE5WRUlQUnRWa2tIeWJoT0ZLQmlOVi1OSmRrbldnaFV4aER1OVdJUVgta3RYZW1PaUhES3ZHak1hUjlLaXVDblNNZkVHNS1uODFzUEIzcUEtajDSAa4BQVVfeXFMTXFET2hUNUNMcDNCSnpvWWJWQ1ZkWkYtUXVJbkw1Nm0xdmpLdWtQUTBhZE9pcGpiNWFMNTgzanZ1RFUtdDhTTjdXYUpzS2hveV9UWXp6RHNmamd2dVJXREhoMWlNNjBCMUVpOGRGcmpDOFJjVVpzOUpLTHBEWWswOFlvS0NtXzBsdllabXpzTDJaR0pQc01Hcld3RHFxWXZCanVscjVtY3Job1lTV0NR?oc=5",
-          "published_at": "Tue, 22 Dec 2026 02:20:14 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "2026, a year of crisis and resilience in the Democratic Republic of the Congo",
-          "title_ja": "2026 年、コンゴ民主共和国の危機と回復力の年",
-          "source_name": "www.nrc.no",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEZpdlBJZ29jT2xEMUxfa0FsOTN1ZXlDUmVVeTc2MjJPWUkybm1peHdhYU9FSzl0SHhTcTE1Z0Z5MWhRQzFpVDZyUWJHcTNvdEJDNEhmbHpXZ085ZFpQb2lFdjNUbGtZVVV0Q0tMemI2b0VFWVRxUmhWT0JJME5FWWdKY3VYUVY1VHBhWWNKR0t5ZHJYNEVQS05uY2pFQXRjTEd1Nzh1YjhINUVOLUFNRmdmcw?oc=5",
-          "published_at": "Mon, 21 Dec 2026 15:39:01 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -477,11 +448,11 @@
           "tags": []
         },
         {
-          "title_original": "Why the Taipei-Shanghai Twin-City Forum Endures Amid Tensions｜International｜2026-12-22｜web only",
-          "title_ja": "なぜ台北・上海双都市フォーラムは緊張の中で存続するのか｜国際｜2026-12-22｜ウェブのみ",
-          "source_name": "天下雜誌",
-          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yUmxDVnFSaXNiZlNzUGp6NGM4T0UzWUdpYWxEbnZFQkhGQ3hmVVVweVpXc0RiR1htbnp3cE5PbXFOLU5qdWI4NHl6N2pnSnR3Q2oyUXdlaExpTkZJRWVaRnk4cUNKTXc?oc=5",
-          "published_at": "Tue, 22 Dec 2026 01:11:40 GMT",
+          "title_original": "Why 2028 will be Taiwan’s most dangerous year",
+          "title_ja": "なぜ2028年が台湾にとって最も危険な年になるのか",
+          "source_name": "9DashLine",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkYwak5ycEQzWTZlQkFzVTM5ZUR3dkN0QzRNZGpGS3ZMLVNyLTlDc2FtR3dtNElaMkQwSHNlMXhZOG5QMURvUms5Y2xqLUIxZHgwaF9CVFdlVWlPdmtPRTFHN2R6YUFrWlJJcHc5UGtpbm1BQ3RBcGQzTE5LQ0hwd2VlREw?oc=5",
+          "published_at": "Tue, 22 Dec 2026 13:50:24 GMT",
           "lang": "en",
           "tags": []
         }
@@ -561,15 +532,6 @@
       "label": "バブ・エル・マンデブ海峡（紅海）",
       "items": [
         {
-          "title_original": "サウジの紅海側港湾攻撃で1人死亡・2人負傷、連合軍はフーシ派と指摘",
-          "title_ja": "サウジの紅海側港湾攻撃で1人死亡・2人負傷、連合軍はフーシ派と指摘",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc09sd1g2MXVZXy1LZW1OSDFFNUhQUVdCRDlsa2g4QnJHalFQMjhuZjNkTGc3ODBCUHRDU2lsb29JdDFpVTAtSzVpb1dtQmJidU9oY2txV19vUWNyWTlnZzEwLVNwVVMzN1RjektPQ3N0d2xTYUM3TmlYWFptWFFyQWxTZWh0WDQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 09:54:37 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "サウジの紅海側港湾攻撃で1人死亡・2人負傷、連合軍はフーシ派と指摘（ロイター）",
           "title_ja": "サウジの紅海側港湾攻撃で1人死亡・2人負傷、連合軍はフーシ派と指摘（ロイター）",
           "source_name": "Yahoo!ニュース",
@@ -584,6 +546,15 @@
           "source_name": "日本経済新聞",
           "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Z0VnNU43TVRITGlLaE1tbkVZb0FPaXl0cXpaTDRvRTIyZkx4amxlakRUS0dlOUszUFdQOHdiaEt6RzllUnRQN0kxdnNvRThuZEZmeHQtUld2S2QtWGdsbGRqZzZIaHR4dWFiOQ?oc=5",
           "published_at": "Mon, 21 Dec 2026 02:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "サウジの紅海側港湾攻撃で1人死亡・2人負傷、連合軍はフーシ派と指摘",
+          "title_ja": "サウジの紅海側港湾攻撃で1人死亡・2人負傷、連合軍はフーシ派と指摘",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc09sd1g2MXVZXy1LZW1OSDFFNUhQUVdCRDlsa2g4QnJHalFQMjhuZjNkTGc3ODBCUHRDU2lsb29JdDFpVTAtSzVpb1dtQmJidU9oY2txV19vUWNyWTlnZzEwLVNwVVMzN1RjektPQ3N0d2xTYUM3TmlYWFptWFFyQWxTZWh0WDQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 09:54:37 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -825,20 +796,22 @@
           "tags": []
         },
         {
+          "title_original": "China Steps In: Beijing Ready to Help Reopen Black Sea Shipping After Russia Hits 20+ Merchant Ships",
+          "title_ja": "中国介入：ロシアが20隻以上の商船に衝突後、中国政府は黒海海運の再開を支援する用意がある",
+          "source_name": "Kyiv Post",
+          "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tYW1yam1wU0hpS2JZbnAySDNkSUJxdVlBSFEwWVIxYnJIeVYtUjRhU3BQWkZ3ZkcxNFB2RFhJb0NZblp5cE5aak5MVQ?oc=5",
+          "published_at": "Tue, 22 Dec 2026 14:35:20 GMT",
+          "lang": "en",
+          "tags": [
+            "海運"
+          ]
+        },
+        {
           "title_original": "Global wheat trade adjusts to prolonged Black Sea disruptions",
           "title_ja": "世界の小麦貿易、長期にわたる黒海の混乱に適応",
           "source_name": "Miller Magazine",
           "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3h4Z2pnOHkyN3E0WU9Wa082UVRJeklaeFl3TUtndWZiekJYUjJ3Sm40QXNnclBMUHZ5clZ3ZnR1VkhJSzVLZWx2TFE3bE01dVphRm9Kek9XZnVCZ3JNVFpLTVJSVXNzZTdGQkxTZ0QyNVZtSTZ4ajFyVmRzdjB2MVJxaFVBQ2Nka1lDVUx5aHZFRVhwb09RR1NPTXJaM1E?oc=5",
           "published_at": "Tue, 22 Dec 2026 08:37:41 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Wheat Prices Rise in Black Sea Region, 21 Dec 2026",
-          "title_ja": "黒海地域の小麦価格が上昇、2026 年 12 月 21 日",
-          "source_name": "CMB News",
-          "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3Z6UWotZ0V2bmFCdXFJUmEwLTlpZE1Rc1pQanV6VXFsTm5fZzlySHRORzgxV1JNVUsyYzJhMUVGT0lCdDRhNGlmV0Rad3Bta2NtamRIMEZIc1dqRllfZDFIVkVhZEpSZkhTVFNXYS1LX2tpQ2RoUjFJT1p5Nks2TTFNZDZrVW1XaG14cjlZQ09kZw?oc=5",
-          "published_at": "Mon, 21 Dec 2026 17:12:33 GMT",
           "lang": "en",
           "tags": []
         }
@@ -895,17 +868,6 @@
           ]
         },
         {
-          "title_original": "Chile’s president seeks sanctions against copper mining company over polluting key river",
-          "title_ja": "チリ大統領、主要河川汚染問題で銅鉱山会社への制裁を求める",
-          "source_name": "AP News",
-          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeUoycmhzSXZ4dm5kVV92MGNQZU5wcC1FUFVhWWE2SXhsTHR4OVVYd25WWTk0aEhyUHI2SklVb2JyNzhZaGgtUlJjSllQS1Nla1diWGp2aGRMSWFZWlM1UlpVbVltNFpGNDNoQUNrVXVmMzhLM2tnTWZLbWpUcXNhc0owZ0paSTFIUlA3SzY2RTFBdEtuMElmc3ZPMEtObFdiV080SmFISUlpQQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 20:03:16 GMT",
-          "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
-        },
-        {
           "title_original": "Anglo CEO Rushes to Chile as Copper Mine Spill Crisis Deepens",
           "title_ja": "銅鉱山流出危機深刻化、アングロCEOがチリへ急行",
           "source_name": "Bloomberg.com",
@@ -913,6 +875,17 @@
           "published_at": "Tue, 22 Dec 2026 00:56:00 GMT",
           "lang": "en",
           "tags": []
+        },
+        {
+          "title_original": "Chile’s president seeks sanctions against copper mining company over polluting key river",
+          "title_ja": "チリ大統領、主要河川汚染問題で銅鉱山会社への制裁を求める",
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeUoycmhzSXZ4dm5kVV92MGNQZU5wcC1FUFVhWWE2SXhsTHR4OVVYd25WWTk0aEhyUHI2SklVb2JyNzhZaGgtUlJjSllQS1Nla1diWGp2aGRMSWFZWlM1UlpVbVltNFpGNDNoQUNrVXVmMzhLM2tnTWZLbWpUcXNhc0owZ0paSTFIUlA3SzY2RTFBdEtuMElmc3ZPMEtObFdiV080SmFISUlpQQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 18:19:00 GMT",
+          "lang": "en",
+          "tags": [
+            "規制・制裁"
+          ]
         }
       ]
     },
@@ -940,20 +913,20 @@
           "tags": []
         },
         {
+          "title_original": "関西財界の代表団 中国・何副首相と会談 レアアース輸出迅速化やパンダを要望",
+          "title_ja": "関西財界の代表団 中国・何副首相と会談 レアアース輸出迅速化やパンダを要望",
+          "source_name": "テレ朝NEWS",
+          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sUzFmMmZmUzZHUjlzcWpEMzB0TlNTX1pRMmh3aDl0RWNZUWt3TU10WlZnR0NZNE1nMExWYWxRMERCSWlkTEtuU3huWGpEaXppbHF3RDE1aWt0TzlJckpRdVF5WEROZGRxbFF4aFg1aXdGYlFGUHVlclhB?oc=5",
+          "published_at": "Mon, 21 Dec 2026 20:56:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "中国のレアアース磁石、11月は対米輸出2割増 日本向けは3割減",
           "title_ja": "中国のレアアース磁石、11月は対米輸出2割増 日本向けは3割減",
           "source_name": "日本経済新聞",
           "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FUDRReTZ3QUhBUXJMc3RpRExtb1h4VnVNbEk5a25iYUMwelJJSURsWi1RTzVyWGNiZDR4TEpDRWJ5OEF0eGFDZmJCQ3E2UHlTMWJsejBWRWhrcTZSNDNDa3dBWGVzQUlsZjBqRw?oc=5",
           "published_at": "Sun, 20 Dec 2026 11:27:39 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "中国のレアアース追加規制、海外生産品も対象に 猶予期限迫り台湾企業に米中の板挟みリスク",
-          "title_ja": "中国のレアアース追加規制、海外生産品も対象に 猶予期限迫り台湾企業に米中の板挟みリスク",
-          "source_name": "風傳媒日本語版",
-          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yZk9uQ1RTNGh2dmpvaVMzbXJmdkQ1b1d2ZEptSTlXUy0wT2RpU2RYTTh4bU5ObDAxWEtUN21YVjVTQ2pTSHoyT0ZDR3NJVldv?oc=5",
-          "published_at": "Tue, 22 Dec 2026 08:13:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -976,11 +949,11 @@
           "tags": []
         },
         {
-          "title_original": "China’s rare earth exports to Japan plunge as US, EU shipments jump",
-          "title_ja": "米国とEUの出荷が急増する中、中国の日本へのレアアース輸出が急落",
-          "source_name": "South China Morning Post",
-          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaDE5LUxrQzR5dzJHTERDR193d0lQZ3llVWF6VWhJZXVnNWdoZGxNQklxSlFWREE0QnpDb0llcTVaaTRuRjlqV09sU0dwV2FYeG4yZUlkOUN5SDZFc0MtM3VHcWNZdjAyZkJsaV9TZlJvZXF0c0NxbEVLMnU0cUUyX1YyVnl3bmFfS05JWGlUUlo2UEYwaXpYS3JoWnZ0ckN4ZFVVaVNuMEkzU2kyMm81Z0hZd1RMUdIBtgFBVV95cUxNZENrdkFvZUdldk1UZVlJOGd4Rlh3QV9iTHo5eVpYRGdRbjRkbUl3eTMxN2ZxQzZCSkpEYnZFZW9jZTc4X2NOZGZ0dTZaLWdzN1ptbDJvU1dfb3hEemI0cmpKVTdiYlN6ZmZNUVR1d2E0bTBBTVdpNVpDT2VlRlpuQTh2WGFoT3pXTlZhdGxBNDdKWFd3OV9WcHcwZWNIZUo2YlJuQkJacHBpb05rVkVlTlh0a0JYQQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 06:30:20 GMT",
+          "title_original": "US Tightens AI Chip Controls as China's Rare Earths Become Countermeasure; WSJ: De-Sinicizing Supply Chains Will Take at Least 18 Months",
+          "title_ja": "中国のレアアース対策で米国、AIチップ規制強化。 WSJ: サプライチェーンの脱中国化には少なくとも18か月かかる",
+          "source_name": "BigGo Finance",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5semE4Sy1vUkZSN3RkZDdsSzdhMndUUmM4ZWk3OU5MQ0NZcERvTFRfNERBWW13VDJ5eDlQYVM0cWlqM2p4OGJpQTlQMXV0NXphdTIyeUdvSFFzN0RuaXBuaHBDZGxJY3YzQ0MzQ20tMTVzX0syZkE?oc=5",
+          "published_at": "Tue, 22 Dec 2026 12:05:00 GMT",
           "lang": "en",
           "tags": []
         }
