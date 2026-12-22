@@ -1,17 +1,113 @@
 {
-  "updated_at": "2026-12-20T00:00:00Z",
+  "updated_at": "2026-12-22T00:55:35.938509+00:00",
   "verified_date": "2026-12",
   "policy": "定量指標・LNG貯蔵率・自然災害・輸出規制は一次/準一次資料の枠組みのみ記載。API/CSV未連携の数値やリアルタイム被害は「不明（連携待ち）」と明記。",
   "metrics": [
-    { "label": "WTI原油", "value": "不明（連携待ち）", "unit": "USD/bbl", "as_of": "未取得", "source": "EIA", "url": "https://www.eia.gov/" },
-    { "label": "米産油量 YoY", "value": "不明（連携待ち）", "unit": "% YoY", "as_of": "週次/月次", "source": "EIA", "url": "https://www.eia.gov/petroleum/supply/weekly/" },
-    { "label": "LNG (TTF)", "value": "不明（連携待ち）", "unit": "EUR/MWh", "as_of": "未取得", "source": "ENTSO-E", "url": "https://www.entsoe.eu/" },
-    { "label": "EUガス貯蔵率", "value": "不明（連携待ち）", "unit": "% full", "as_of": "日次", "source": "GIE AGSI+", "url": "https://agsi.gie.eu/" },
-    { "label": "鉄鉱石 (62%Fe)", "value": "不明（連携待ち）", "unit": "USD/t", "as_of": "未取得", "source": "UN Comtrade/市場", "url": "https://comtradeplus.un.org/" },
-    { "label": "金 (Gold)", "value": "不明（連携待ち）", "unit": "USD/oz", "as_of": "未取得", "source": "FRED", "url": "https://fred.stlouisfed.org/" },
-    { "label": "銅 (Copper)", "value": "不明（連携待ち）", "unit": "USD/t", "as_of": "未取得", "source": "FRED", "url": "https://fred.stlouisfed.org/" }
+    {
+      "label": "WTI原油",
+      "value": "77.73",
+      "unit": "USD/bbl",
+      "as_of": "2026-12-15",
+      "source": "FRED/EIA",
+      "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
+    },
+    {
+      "label": "米産油量 YoY",
+      "value": "不明（連携待ち）",
+      "unit": "% YoY",
+      "as_of": "週次/月次",
+      "source": "EIA",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/"
+    },
+    {
+      "label": "LNG (TTF)",
+      "value": "不明（連携待ち）",
+      "unit": "EUR/MWh",
+      "as_of": "未取得",
+      "source": "ENTSO-E",
+      "url": "https://www.entsoe.eu/"
+    },
+    {
+      "label": "EUガス貯蔵率",
+      "value": "不明（連携待ち）",
+      "unit": "% full",
+      "as_of": "日次",
+      "source": "GIE AGSI+",
+      "url": "https://agsi.gie.eu/"
+    },
+    {
+      "label": "鉄鉱石 (62%Fe)",
+      "value": "不明（連携待ち）",
+      "unit": "USD/t",
+      "as_of": "未取得",
+      "source": "UN Comtrade/市場",
+      "url": "https://comtradeplus.un.org/"
+    },
+    {
+      "label": "金 (Gold)",
+      "value": "不明（連携待ち）",
+      "unit": "USD/oz",
+      "as_of": "未取得",
+      "source": "FRED",
+      "url": "https://fred.stlouisfed.org/"
+    },
+    {
+      "label": "銅 (Copper)",
+      "value": "不明（連携待ち）",
+      "unit": "USD/t",
+      "as_of": "未取得",
+      "source": "FRED",
+      "url": "https://fred.stlouisfed.org/"
+    },
+    {
+      "label": "ブレント原油",
+      "value": "83.33",
+      "unit": "USD/bbl",
+      "as_of": "2026-12-15",
+      "source": "FRED/EIA",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+    }
   ],
   "disasters": [
+    {
+      "id": "usgs-us7000u727",
+      "node_id": "",
+      "kind": "地震 M7.1",
+      "severity": "HIGH",
+      "lat": 44.0264,
+      "lon": 147.6085,
+      "region": "East of Hokkaido, Japan",
+      "summary": "USGS検知（2026-12-18 12:54 UTC）。津波・港湾・インフラ影響を確認。",
+      "impact": "沿岸港湾・海底ケーブル・発電網",
+      "source_title": "USGS Earthquake API",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+    },
+    {
+      "id": "usgs-us6000ufvn",
+      "node_id": "",
+      "kind": "地震 M6",
+      "severity": "WATCH",
+      "lat": -55.9469,
+      "lon": -124.044,
+      "region": "southern East Pacific Rise",
+      "summary": "USGS検知（2026-12-05 05:49 UTC）。津波・港湾・インフラ影響を確認。",
+      "impact": "沿岸港湾・海底ケーブル・発電網",
+      "source_title": "USGS Earthquake API",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn"
+    },
+    {
+      "id": "usgs-us6000ufsm",
+      "node_id": "",
+      "kind": "地震 M6.4",
+      "severity": "WATCH",
+      "lat": -21.877,
+      "lon": -179.6487,
+      "region": "Fiji region",
+      "summary": "USGS検知（2026-12-04 22:15 UTC）。津波・港湾・インフラ影響を確認。",
+      "impact": "沿岸港湾・海底ケーブル・発電網",
+      "source_title": "USGS Earthquake API",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+    },
     {
       "id": "dis-eq-feed",
       "node_id": "c5",
