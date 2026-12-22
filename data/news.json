@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:36:08.052996+00:00",
+  "updated_at": "2026-12-22T18:37:42.609185+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -8,6 +8,15 @@
     "global_conflict": {
       "label": "世界の戦争・紛争",
       "items": [
+        {
+          "title_original": "クリスマス停戦は「円滑な実現が重要」とゼレンスキー氏 米ウクライナ首脳が電話会談",
+          "title_ja": "クリスマス停戦は「円滑な実現が重要」とゼレンスキー氏 米ウクライナ首脳が電話会談",
+          "source_name": "テレ朝NEWS",
+          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vemJKMUFsTjhHYVNNNUhIQzBteGdKWmY0MGVlNGdLMmE5MGFuTnBURFQ1SEpON1FnZHRNNG0yM01GWUN2eUlUTXZyWm1TXzcxYTVPakx2WHBmTHE0QXVHVmJVQUUtVEtZQjlPcV9iT1NyM3lIT0huLUV3?oc=5",
+          "published_at": "Tue, 22 Dec 2026 17:24:07 GMT",
+          "lang": "ja",
+          "tags": []
+        },
         {
           "title_original": "公開講演会「紛争はどう終わり、平和はどうつくられるのか～理論と現場の往還から考える」",
           "title_ja": "公開講演会「紛争はどう終わり、平和はどうつくられるのか～理論と現場の往還から考える」",
@@ -23,15 +32,6 @@
           "source_name": "西都市観光協会",
           "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wR0tMRlpBLTFjeTVBWDhYZzZRM3MyRkZXNjZlYlVmdlhKQlA5dVgyUXFNb2VrcWF0T1lTbTJVNEhhV0Jldi04T29UQVNxLU5YamItS0hYaVFjdGM1TEs2aFViNFRWaUk?oc=5",
           "published_at": "Mon, 21 Dec 2026 23:20:17 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "「戦争が早く終わってほしい」歌でつながるクリスマスーー鹿児島とウクライナの子どもたちが交流",
-          "title_ja": "「戦争が早く終わってほしい」歌でつながるクリスマスーー鹿児島とウクライナの子どもたちが交流",
-          "source_name": "日テレNEWS NNN",
-          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbzUwd2RSdl9QcHVwRmhCUlMzNm9QdGQ4VGRVM3FsM0tEc21TVVM2bUE5cXZKZWgxNkVnOG5nZ1FGS29kLV80aHdhTmlqYmxwX1ZkWHhGR0dDdmw3NDR6V2VRcmJ6X1cxbGhaNlZGdnZDUHRXV2tMeHB4U0ZYVnAxTFNiREQ0VGc?oc=5",
-          "published_at": "Tue, 22 Dec 2026 10:20:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -63,11 +63,11 @@
           "tags": []
         },
         {
-          "title_original": "U.S. Reissues Level 3 Travel Warning Due to ‘Terrorism, Armed Conflict’",
-          "title_ja": "米国、「テロ、武力紛争」を理由にレベル3の渡航警報を再発令",
-          "source_name": "Men's Journal",
-          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDBnVndwdWhMRk8wekswa3kxNGNya1FVRDZONWNpdndOLWRLMkxZTjZUbzJjaE8yZEw0Q3daeEZ6QTZzZVJVT2FhQjEwOFlQSzFzNDdzWXY0VFdQeUhYLUNuQVdob09LWk45NGd0dW4wR00zVHBmcVVaMms5ZFoxOFAtQVRSNllrWnIybVN1VUFYbk1QcEU4bUl6Q0Vqb3MxSW5RdQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 21:28:39 GMT",
+          "title_original": "ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
+          "title_ja": "ICRCとアフリカCDC、紛争下の医療における法と現実のギャップ拡大を強調",
+          "source_name": "ICRC",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzRIX2hReURZRVFIUnI4dWU0S3FRSGhwWXRYM0NNUEY1M3FYUkxSSUMzbDZ2T1M5Q3lhd2RIZ0JDUTdiN2RwOU40T0ZEa0loM3F5N0hDMFdDSnREaE1HamhTazFIRkdDYU1zVDNONUhSTW1KR2pWSVdIbzVVQk1UYURDXzVscnJlS3l6V0FrN29oSUgyRFVDNGd4cFRDZ015SFRPNzUzWTFPUXc2T0wzWDhEWmJJSTA?oc=5",
+          "published_at": "Mon, 21 Dec 2026 11:28:37 GMT",
           "lang": "en",
           "tags": []
         }
@@ -185,6 +185,15 @@
           "tags": []
         },
         {
+          "title_original": "Russia Has Killed 360 Ukrainian Energy Workers Since 2022, Prime Minister Says",
+          "title_ja": "ロシアは2022年以降、ウクライナのエネルギー労働者360人を殺害していると首相が発言",
+          "source_name": "UNITED24 Media",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVUFSTGxTbXlodTBael9FTkJqa2xpQXZzU2Z3c0s1S3dpX2JCaEZ0OGk5ZE5fUkJzaUFSYmtZVHI1akp4ejJ3MEZmcUdIb05nZGhRQmx4MkF4dkJLYl95ck94TmtUUklPa2FKS1JrYW4xQjkyZXBXdzFDbE9ZSWh4WktNRUlvMm45Y0pMclRZdWFwamtGQlc3V2hIaFI3NENCTGFIVm90ZEdyRGVRdjBYV0pLZndqY3ltaWlidGFYbVVwZw?oc=5",
+          "published_at": "Tue, 22 Dec 2026 17:41:21 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Israel’s War: A Cost for Ukraine, a Lifeline for Russia",
           "title_ja": "イスラエルの戦争：ウクライナの代償、ロシアの生命線",
           "source_name": "Politics Today",
@@ -201,17 +210,6 @@
           "published_at": "Sun, 20 Dec 2026 08:30:00 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "'A threat to the entire world' - Ukraine's nuclear energy chief on the war and Russian occupation of a power plant",
-          "title_ja": "「全世界への脅威」－戦争とロシアによる発電所占領についてウクライナ原子力エネルギー担当責任者が語る",
-          "source_name": "Sky News",
-          "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTC1yYnh2ZjFXcm1UR2RWVGhSSzdEVklTT29LQXB6RFZIRWNDWWJZSmtBNldhcXNVNzVqZ1BLdzJYX19fcGkwTVMtdHAtaDdMbXBJSm9vcW4wYWZNOXVWcENZSFZkU010dFhzY1dfc1c0NjFqSVNnb09UdElwNGFsb3JVa0pXRWNpdmdtendBbnBYbzA4SXdKQVYxWUlMRUUwcXNVWXVqTlNtNWxnUS1DYjhvNWhYZ1REM2wxaDV3THNwQ3RPdmlmM3pQTkRZaWdGNVpUaWtUZ3NLYlRmcHc?oc=5",
-          "published_at": "Tue, 22 Dec 2026 07:53:34 GMT",
-          "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
         }
       ]
     },
@@ -259,7 +257,16 @@
           "title_ja": "中東攻撃が供給過剰への懸念を上回るため、原油価格は上昇に転じる",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-          "published_at": "Mon, 21 Dec 2026 01:25:00 GMT",
+          "published_at": "Mon, 21 Dec 2026 20:26:06 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Oil prices jump 3% on escalating Middle East attacks",
+          "title_ja": "激化する中東攻撃で原油価格が3%上昇",
+          "source_name": "Yahoo Finance",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMnR5NUJEWVU0Z2pBWlpkY3F6dUhySTNSVW9aV0pGY1A1LVZvWnJBZ1NLd2JkZFB0cEZQb2l5LWNiMFpEZ2IxS19kQW41cEc0d0dQUzdvUkplN0JlWGk5dUdaT3NWaG1SWXZoYXVvc0VWVzA2NHE2ZjZBOTBUSlE?oc=5",
+          "published_at": "Tue, 22 Dec 2026 17:19:35 GMT",
           "lang": "en",
           "tags": []
         },
@@ -269,15 +276,6 @@
           "source_name": "EnergyNow.com",
           "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLUtNdFF5SVVvSHJ5clNhTTg2NGthUEM5UmNkYU95UENtUFdWTzRBUWJ3TDJ6ZE1Ibk55V3pGaU9nM2JoNVVaa2tmQ2RCb1haRnlRNUhqMkRHVkJPc2ZOcjJPV0pQbWROanNOWEtTYXJRbzJXTXh5c0FFdFFhZW1WaEJ2UEJxYzVCRm13YUFNMlZ2ZFQ4U1gxWVpJOE1IN3dRb1NmanJrMTA?oc=5",
           "published_at": "Tue, 22 Dec 2026 09:18:59 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "The Americas’ Oil Bonanza Will Outlast the Iran Conflict: Bousso",
-          "title_ja": "アメリカ大陸の石油の宝庫はイラン紛争を上回るだろう：ブッソ氏",
-          "source_name": "EnergyNow",
-          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFZwSjBUcFNSWTI3a1dLWlVBVzI5NDlmWU1BTnY2ZV9JbDhPT0hGQnowR3llbU04dWt3cjFidlVXZXR3SHh5Y0hrYVhsVHBYX0xxS2hoUHNnZ1dzZHRjTkoyOEdPNnd5UlE2WU9TNllVSm1qTkl2ZzBXWk5lZXB1ZGdRLTE3T01nTG5pTjU5S09oeFJQMWlF?oc=5",
-          "published_at": "Tue, 22 Dec 2026 12:45:07 GMT",
           "lang": "en",
           "tags": []
         }
@@ -336,7 +334,7 @@
           "title_ja": "ナイジェリア、ニジェールから追放されたアラブ人の流入を受けて国境検問所を閉鎖",
           "source_name": "BBC",
           "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiMS1FVUdSaUhjRXNYU0thVGtOQW8zUVZPaTUxQVJIdWNhNlN1UlJ5d1BvTmJGbkZxTlhnMzloRGstU2FfTzVzbHVXdHFpMHlpd0NfN3lsZFhWekU?oc=5",
-          "published_at": "Tue, 22 Dec 2026 11:40:09 GMT",
+          "published_at": "Tue, 22 Dec 2026 17:38:10 GMT",
           "lang": "en",
           "tags": []
         },
@@ -477,11 +475,11 @@
           "tags": []
         },
         {
-          "title_original": "China’s Aircraft Carrier Fleet Just Completed Its Longest Operation Ever: Liaoning’s More Two Months of Intense Combat Training Supported By Resupplies at Sea",
-          "title_ja": "中国の空母艦隊が史上最長の作戦を終えた：海上での補給に支えられた遼寧省のさらに2か月にわたる激しい戦闘訓練",
-          "source_name": "Military Watch Magazine",
-          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeC10aVExclJzbHpDQVNRbm9HenlUZVl6ZHIxVnhFMGM0R29pc3hLT2gtc2t2RFFRcjYwR3lNWUszWnBseTBpM2MwaWdnSzJXR3VIMUJJOE9hd1M2LWx4WEVhQW1Ra095a2ZuSUU5cmVfTTNjbC0taUgzcVliSFpiNF9NSHFiVDJqaDdfWTBSbW1VeTdCZzB5TzJDY1BtSlZWUzNreg?oc=5",
-          "published_at": "Tue, 22 Dec 2026 14:00:00 GMT",
+          "title_original": "Why 2028 will be Taiwan’s most dangerous year",
+          "title_ja": "なぜ2028年が台湾にとって最も危険な年になるのか",
+          "source_name": "9DashLine",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkYwak5ycEQzWTZlQkFzVTM5ZUR3dkN0QzRNZGpGS3ZMLVNyLTlDc2FtR3dtNElaMkQwSHNlMXhZOG5QMURvUms5Y2xqLUIxZHgwaF9CVFdlVWlPdmtPRTFHN2R6YUFrWlJJcHc5UGtpbm1BQ3RBcGQzTE5LQ0hwd2VlREw?oc=5",
+          "published_at": "Tue, 22 Dec 2026 13:50:24 GMT",
           "lang": "en",
           "tags": []
         }
@@ -830,22 +828,20 @@
           "tags": []
         },
         {
+          "title_original": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+          "title_ja": "黒海の貨物船に対するロシアの攻撃の波で貿易危機が激化",
+          "source_name": "FreightWaves",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaDVvOTl5WnU2TGttRmlfQmRFRndSb2F3QkZJS0MyNmUwVHBKQjlpdVQzdUlIZ211NEgtVjhscnp1Y09kWjRKSlNpbC1KYVgySUc4NHhLWklibW1zQ3hlYlQ4ZWwyeG5MSlJ1WjYza3VGS0lmRFpleUJjSnQta2JlVjljVDBsY19zSWlrdmY0bm8xdXJTdk1LOHZ5UUZtRUduTWMxNUhoYw?oc=5",
+          "published_at": "Tue, 22 Dec 2026 18:30:28 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "China Steps In: Beijing Ready to Help Reopen Black Sea Shipping After Russia Hits 20+ Merchant Ships",
           "title_ja": "中国介入：ロシアが20隻以上の商船に衝突後、中国政府は黒海海運の再開を支援する用意がある",
           "source_name": "Kyiv Post",
           "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tYW1yam1wU0hpS2JZbnAySDNkSUJxdVlBSFEwWVIxYnJIeVYtUjRhU3BQWkZ3ZkcxNFB2RFhJb0NZblp5cE5aak5MVQ?oc=5",
           "published_at": "Tue, 22 Dec 2026 14:35:20 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
-        },
-        {
-          "title_original": "India shares proposals with Russia, Ukraine to protect Black Sea shipping, grain exports, energy infrastru",
-          "title_ja": "インド、黒海海運、穀物輸出、エネルギーインフラ保護に向けた提案をロシア、ウクライナと共有",
-          "source_name": "The Economic Times",
-          "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQYm52SE1rS0xsQkwydkszaTVGZkRMN25UZVFmdHdTV0Rvb1RZT1FMbVphQjlqT29RaUUwb3pPckdLeUEwRGk4V2VoRnZoVWdaQWZKRzBwbWh3ZUp5QUNSQUtOWlpQY2ZqUjZjMHYxU2FKU2tpOGNsYXp1YTdpNFo0VGhqT2Rxd0E5U2hibm9rdXU5NWRzcDNNaHpfUlBKbHlrdGFZV3FTQk8zQnY2YU00OXJyeU1OQWNGdTZESjlYLWFEMnhDNm8zSkhXelBMUFVCaDBGUmd6NC12VUh5OHIzT21vQm1nUGl6QTE5VHltdjAzNUg4d2s2cS1LVG56c0xfOVhITWFjdXBiQjd2Zi1hS2ViYzc5ZXFn0gGeAkFVX3lxTE9HRGRHc3RQeEd2WEhzWDJROUEwWEo1Sm9sT3U5cEJLaG1IVXJjYWJkYWp6bWxCVlcwZ09KVW5vUGNpMnRlU1lkZ3ZROGctb1prQkRKRi1lbkhabXpXTFctcFE4aktsd3R2dFUxX2dSQi1lak1rdE9QQk5KdmIzekNfUVF6aFNIRHZNRUVYSUhjT1p3OVc2Vm81R1lYdW5MZUY1SG9MQ3h1aGhWZ0twT0FJN0xFVVotUVUtZU5TeTc3SlJNemRKeDVXZ3VIWVRNdmVSejkyazNteE5fNXplMzlEWHJMdEpieW4yS1ZPNlRDTHVRM1BDYzJDQ0JfdnRvNGVIVVdPY2hwWkdPNk9lUExwdUVGLWJOSGs1b2FQdlE?oc=5",
-          "published_at": "Tue, 22 Dec 2026 16:24:23 GMT",
           "lang": "en",
           "tags": [
             "海運"
@@ -913,15 +909,13 @@
           "tags": []
         },
         {
-          "title_original": "Chile’s president seeks sanctions against copper mining company over polluting key river",
-          "title_ja": "チリ大統領、主要河川汚染問題で銅鉱山会社への制裁を求める",
-          "source_name": "AP News",
-          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeUoycmhzSXZ4dm5kVV92MGNQZU5wcC1FUFVhWWE2SXhsTHR4OVVYd25WWTk0aEhyUHI2SklVb2JyNzhZaGgtUlJjSllQS1Nla1diWGp2aGRMSWFZWlM1UlpVbVltNFpGNDNoQUNrVXVmMzhLM2tnTWZLbWpUcXNhc0owZ0paSTFIUlA3SzY2RTFBdEtuMElmc3ZPMEtObFdiV080SmFISUlpQQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 20:03:16 GMT",
+          "title_original": "A Mining Spill in Chile Shows the Costs of Surging Copper Demand",
+          "title_ja": "チリの鉱山流出で銅需要急増のコストが判明",
+          "source_name": "Heatmap News",
+          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrRXpYamhsVkd2WUFBRXFsZWUxb0J3VnMwZTBMemw5eW0tMUNwX3REd3g2c3RsenBoaXFrRjVseU9FZVhmbm80QzF1R3Z4ZzF3dDVNRlJodk0?oc=5",
+          "published_at": "Tue, 22 Dec 2026 12:31:34 GMT",
           "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
+          "tags": []
         }
       ]
     },
@@ -951,20 +945,22 @@
           ]
         },
         {
+          "title_original": "米レアアース関連株が軒並み高 半導体輸出規制で中国が対抗措置の思惑",
+          "title_ja": "米レアアース関連株が軒並み高 半導体輸出規制で中国が対抗措置の思惑",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qT0V2X2NaeVByNjVrb2ZhYnlxVjcySldiUHU2LVpHdzNMcDlVZHZ1cTdmWUNhWDFnNU00RC1mTS1kWTI3WkYxYTJnV3dzMlFzOEdETU9qTnM3R01peV83eWpTUUsyRjE5SUlKaA?oc=5",
+          "published_at": "Tue, 22 Dec 2026 18:32:41 GMT",
+          "lang": "ja",
+          "tags": [
+            "規制・制裁"
+          ]
+        },
+        {
           "title_original": "中国レアアース磁石の対日輸出が低迷、11月は140トン 米国向けは前月比2割増",
           "title_ja": "中国レアアース磁石の対日輸出が低迷、11月は140トン 米国向けは前月比2割増",
           "source_name": "産経ニュース",
           "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWXdvdTl5MncwLWRjR3o1cmVFVEcybjR0MWpmSEExM2NUX0ItajF3ZnphN2R2YkM1Q2laa3BzbVVpblBkNElpWnhHX3VmS19NOUNybnAwSENjTkR3clUzZGtwLUxFV1BVb2s0SkFfUFZoR2p1TmNKMHNkR0VuTGZQSi1LZGFCZEhyQ3IwOQ?oc=5",
           "published_at": "Sun, 20 Dec 2026 09:03:04 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "中国のレアアース磁石、11月は対米輸出2割増 日本向けは3割減",
-          "title_ja": "中国のレアアース磁石、11月は対米輸出2割増 日本向けは3割減",
-          "source_name": "日本経済新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FUDRReTZ3QUhBUXJMc3RpRExtb1h4VnVNbEk5a25iYUMwelJJSURsWi1RTzVyWGNiZDR4TEpDRWJ5OEF0eGFDZmJCQ3E2UHlTMWJsejBWRWhrcTZSNDNDa3dBWGVzQUlsZjBqRw?oc=5",
-          "published_at": "Sun, 20 Dec 2026 11:27:39 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -980,6 +976,15 @@
           ]
         },
         {
+          "title_original": "Rare Earth Stocks Jump As China Vows Payback For Chip Controls",
+          "title_ja": "中国がチップ規制への報復を誓う中、レアアース株が急騰",
+          "source_name": "Investor's Business Daily",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0ZnZC1ZUWZOMnp6OWdNcDVuUGU5djJhRk15NENpbzVCUzVESW5sM2VsMW1aZ2FBaUplb2FOOG9LalVuS2l2clJnSjdZTnJpakJBbjZnVG9zUGxvLTNkMlpSSmVld2xDTEs0dXI0MzlDZnVtWi1xX01ZR2IyaU8wMk9zLVFWRDNDXzJGbGRlMXp1Ni1ROHVYVkJ5MGQ?oc=5",
+          "published_at": "Tue, 22 Dec 2026 17:59:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths",
           "title_ja": "下院がAI輸出規制を通過させるとレアアース株が上昇。中国はレアアースに対して報復する可能性がある",
           "source_name": "TradingView",
@@ -989,15 +994,6 @@
           "tags": [
             "規制・制裁"
           ]
-        },
-        {
-          "title_original": "China’s Rare-Earth Magnet Exports to US Highest Since Early 2025",
-          "title_ja": "中国のレアアース磁石の米国への輸出は2025年初め以来最高となる",
-          "source_name": "Yahoo Finance",
-          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOblN2MFlzTDZxUTVuY1R1NVp3Y2hvWTltcmt3WS1tcWlmN1BHMlNrUW0zR0g0Z0djQ3Vra3ZRZE94aXd0N1RTbjlGYWFZcTZ2bm9KQUdJd2g1eFd4NFdfV2ZjdHF1cUxmbm5lWnM1VUI1MWxOUWw2N3ljZFhXLXFTRHRKa1lZLWpfZ2VxcUxQb05nZG1sS3JVZG1oNFo?oc=5",
-          "published_at": "Tue, 22 Dec 2026 02:36:00 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
