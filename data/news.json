@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:53:56.288011+00:00",
+  "updated_at": "2026-12-23T02:41:50.940628+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -194,20 +194,20 @@
           "tags": []
         },
         {
-          "title_original": "Israel’s War: A Cost for Ukraine, a Lifeline for Russia",
-          "title_ja": "Israel’s War: A Cost for Ukraine, a Lifeline for Russia",
-          "source_name": "Politics Today",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWJoZWhMYzMtYXpLNDJUT2lKWlpqa3FOT083SGFGQ2s2OXhUSEFFbXFuclFCcmhBM19zZFFSWUlPd0VtYjRaTDVwNEJZUzROcWVrME93cE5qb2pKMzcyM3pZbXE3bXdIUlpfTmxuWUtCMzUxZGR3NW1WcXRpUzc3ekZEU0o?oc=5",
-          "published_at": "Tue, 22 Dec 2026 07:18:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "The dangerous distance between Anchorage and Miami for Trump’s Ukraine policy",
           "title_ja": "The dangerous distance between Anchorage and Miami for Trump’s Ukraine policy",
           "source_name": "Atlantic Council",
           "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcU9razBTS2JOVnV1TDhwWGF6S0xlUmtNZlR2MmF3RWgxSjFtLXMzYzVoTkIyejdxRzlsUnoyeUNBd1pCYjNzeEMwZy03eXUxSkUxUUlKWmlyQlk0S1ZLaUNBb1NQd0xwM2FoZ2U5cDVUYVcxYUN6OTl0UWVMalZsMUhfRGF5cDM5UngxV3Q5UHN2VFdMVjUzbWo2eEJLbkd6TVJOejRHeGNrS0pSbl9GSFVHeFBlc19GX2RvdEcyRmRZVEsycnlDclFnVW5BNE5zTF9sZGU0WGxXdw?oc=5",
           "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Israel’s War: A Cost for Ukraine, a Lifeline for Russia",
+          "title_ja": "Israel’s War: A Cost for Ukraine, a Lifeline for Russia",
+          "source_name": "Politics Today",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWJoZWhMYzMtYXpLNDJUT2lKWlpqa3FOT083SGFGQ2s2OXhUSEFFbXFuclFCcmhBM19zZFFSWUlPd0VtYjRaTDVwNEJZUzROcWVrME93cE5qb2pKMzcyM3pZbXE3bXdIUlpfTmxuWUtCMzUxZGR3NW1WcXRpUzc3ekZEU0o?oc=5",
+          "published_at": "Tue, 22 Dec 2026 07:18:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -294,11 +294,11 @@
           "tags": []
         },
         {
-          "title_original": "ロシア軍の空爆により、トゥアレグ族の反乱軍はキダル市から駆逐された。",
-          "title_ja": "ロシア軍の空爆により、トゥアレグ族の反乱軍はキダル市から駆逐された。",
-          "source_name": "Vietnam.vn",
-          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb1BNR0NkdE9lX3h1TXJfdHJzTVdqeUdtbDlaeGRMZ3NWcHdIcHo4OXpMSWxoVXF6ak1lOVQ3MmtDeTZwTXJORVU1WEpmMDlqMU03ZFN1M0NIQmRyd1ZLR0xXcEJmWUtwdS1aSE13Sms5OGVCVzFxR3QtbUVnak9QZFhTYS1MVm5OT2ZjVU5nTHYwX3hJTVpwb050SXlsWW53SDRZ?oc=5",
-          "published_at": "Thu, 08 Oct 2026 07:00:00 GMT",
+          "title_original": "ロシアのアフリカ重要拠点・マリで高まる情勢不安…イスラーム過激派の脅威、鉱物資源掌握にも影響か？",
+          "title_ja": "ロシアのアフリカ重要拠点・マリで高まる情勢不安…イスラーム過激派の脅威、鉱物資源掌握にも影響か？",
+          "source_name": "Wedge ONLINE(ウェッジ・オンライン)",
+          "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vbUV0LUlhMXFWSl9zN29EeS0ydzRsZDVPeHFZdUhTdWMtWVI4QUZLSDVMUkNJdTc5NjNGdllhRGhhcXpHdXdOb1kzNDREQ1lOb0R2WGp0NVRpLXFvbmo5ckpzSFRvZnAz?oc=5",
+          "published_at": "Mon, 25 May 2026 07:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -330,20 +330,20 @@
           "tags": []
         },
         {
-          "title_original": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-          "title_ja": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-          "source_name": "BBC",
-          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiMS1FVUdSaUhjRXNYU0thVGtOQW8zUVZPaTUxQVJIdWNhNlN1UlJ5d1BvTmJGbkZxTlhnMzloRGstU2FfTzVzbHVXdHFpMHlpd0NfN3lsZFhWekU?oc=5",
-          "published_at": "Tue, 22 Dec 2026 17:38:10 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Eye on Africa - Nigeria partially shuts Niger border over refugee influx",
           "title_ja": "Eye on Africa - Nigeria partially shuts Niger border over refugee influx",
           "source_name": "France 24",
           "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3B4eUk0ay1CMHhLSEJhYy1nUHJRUmZOZE9fcm9YZWoyVTd4YjU5RFNmV0R2ZzV5Q0JJLVJLQkVzdUhMM3BpNmszbGJqcGlwbzNZcmNXU0Z1bkRYTThGLU5ORV85VmNpdWs3dnBOS1BLWWhJeGpNbEFXMktjVXRQX0xwc3dnQlpFUFVYMg?oc=5",
           "published_at": "Tue, 22 Dec 2026 21:45:24 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+          "title_ja": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiMS1FVUdSaUhjRXNYU0thVGtOQW8zUVZPaTUxQVJIdWNhNlN1UlJ5d1BvTmJGbkZxTlhnMzloRGstU2FfTzVzbHVXdHFpMHlpd0NfN3lsZFhWekU?oc=5",
+          "published_at": "Tue, 22 Dec 2026 17:38:10 GMT",
           "lang": "en",
           "tags": []
         }
@@ -362,15 +362,6 @@
           "tags": []
         },
         {
-          "title_original": "コンゴ民主共和国で武力紛争激化、エボラ封じ込め「ほぼ不可能」に WHO",
-          "title_ja": "コンゴ民主共和国で武力紛争激化、エボラ封じ込め「ほぼ不可能」に WHO",
-          "source_name": "AFPBB News",
-          "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDdUdKamFoNHZPWHBXeG9pRHUzSUpKNWFwaEIzR0pSalREbnZnRWMzeXFOSkRvZldvdDhoeUE4b2RLTkIxaEJhWDZ4T0tBanU4WHfSAVRBVV95cUxNRkVvMFBpTFUzLV92aG5nam9DTFY4SkR0bHdKQ2FYQkxNSVZpMm9OMWpfckNycWJfY3FtM0VHRUpacU53MlRyOS05aEpwaGs4aEg3eTc?oc=5",
-          "published_at": "Mon, 07 Dec 2026 01:42:56 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "コバルト採掘と人権問題の現状",
           "title_ja": "コバルト採掘と人権問題の現状",
           "source_name": "World Economic Forum",
@@ -385,6 +376,15 @@
           "source_name": "クラウドファンディング - READYFOR",
           "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXQmpwVlRWcFV4d3RRZlFQN3RlY2c1RmxpVk03eUlZRjFLS1hOZHYwMXZLbFc0RndQNG1ZZjlfZmE3d3VwOHhIaHNVUHZUak0tdWgxdA?oc=5",
           "published_at": "Wed, 21 Oct 2026 01:41:45 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "中国に輸出されたコバルト鉱石にウラン混入疑惑、コンゴが調査へ",
+          "title_ja": "中国に輸出されたコバルト鉱石にウラン混入疑惑、コンゴが調査へ",
+          "source_name": "AFPBB News",
+          "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOTkliSXR5V0dqY3hDS0x6U3R3SGhUZFdyU3p1TVltcWpvQUpvc0lKZnZRMVVzLWxQTUhiNm1KUFgtZzNVWU9EVDFQWFVKcy1KWEHSAVRBVV95cUxNMzd0NS1oU0xteHcyb0VpdlJQSUZ1dTVMaTQtQXFwUkttd2ZoTDRmRDk3N2FpS0gycVpCZl9oZVBJVVJaN0UxTDA4cVNqWjVNMHQxdmc?oc=5",
+          "published_at": "Sat, 08 Aug 2026 03:45:16 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -475,11 +475,11 @@
           "tags": []
         },
         {
-          "title_original": "Chinese carrier’s record deployment shows improving capabilities, analyst says",
-          "title_ja": "Chinese carrier’s record deployment shows improving capabilities, analyst says",
-          "source_name": "Stars and Stripes",
-          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWVFKNEVZaEdHdENySzJITHRuOUJlWGwzXzBnNTRGMDRta21OV1laVHprZ0lMZ3hROUdaRjdPWWsybzVxaVRFZkZVU215RFppa3NQMmZKVzNobHRHSDNOME9WWmxHcks3SGhGT1NmYWZfamdjRWpSd25VZ1JzeXV0SHFJVTlhWWxPbGFaRWtQSHc2Ui1JQnAwLTF3RlM4aXlkdURNVnhLOUwzVG8?oc=5",
-          "published_at": "Tue, 22 Dec 2026 08:32:47 GMT",
+          "title_original": "Exclusive | Beijing sees stalled US$14b Taiwan arms sale as a test of Washington’s sincerity",
+          "title_ja": "Exclusive | Beijing sees stalled US$14b Taiwan arms sale as a test of Washington’s sincerity",
+          "source_name": "South China Morning Post",
+          "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc1cyVE9lS3dQRmxNSGpXY29RdEpQaHdoZm1TclM2cl9TZENTaU0yX0xqSGdKTFhsckxKQUk1T2VHcnVUYk8yZnVrZkJuQlpyeWlUSUJCNkp2SVZQbXg3dDlyTkxjakVfRGROMFQydUh1aVNrUEltWmgtM2ZGa0dCRWpRRkNpY19pWHBCOXFEWGppdFpyWE42NDgwZ3lYYWl0ajhRMHBXM3c1X0NyY1RYMWl5eVA4dGx4TUJfRHhJSDZ2andTTDItb0VBbUFlWTjSAc8BQVVfeXFMUHNXMlRPZUt3UEZsTUhqV2NvUXRKUGh3aGZtU3JTNnJfU2RDU2lNMl9MakhnSkxYbHJMSkFJNU9lR3J1VGJPMmZ1a2ZCbkJacnlpVElCQjZKdklWUG14N3Q5ck5MY2pFX0RkTjBUMnVIdWlTa1BJbVpoLTNmRmtHQkVqUUZDaWNfaVhwQjlxRFhqaXRaclhONjQ4MGd5WGFpdGo4UTBwVzN3NV9DcmNUWDFpeXlQOHRseE1CX0R4SUg2dmp3U0wyLW9FQW1BZVk4?oc=5",
+          "published_at": "Mon, 21 Dec 2026 04:00:04 GMT",
           "lang": "en",
           "tags": []
         }
@@ -530,6 +530,15 @@
           "tags": []
         },
         {
+          "title_original": "Oil prices fall slightly after Trump says no Iran attack plan",
+          "title_ja": "Oil prices fall slightly after Trump says no Iran attack plan",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+          "published_at": "Wed, 23 Dec 2026 01:58:06 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Iran says 3rd oil tanker caught fire after striking naval mine east of Strait of Hormuz",
           "title_ja": "Iran says 3rd oil tanker caught fire after striking naval mine east of Strait of Hormuz",
           "source_name": "Anadolu Ajansı",
@@ -548,17 +557,6 @@
           "published_at": "Mon, 21 Dec 2026 05:44:20 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-          "title_ja": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
-          "source_name": "Crude Oil Prices Today | OilPrice.com",
-          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnJIZkFwSDlQcmJCS21MUFpsdnBCYkl2eGp1b3FJbU5ETlpMTEtSYlowaW5DQmhYcTU1TUw5dHVKa19lckRHZ3dhSGN6SUhlTG5LaG1TdnVfR3BTWmN4Ynhpekx5dmdBX3ZGdVRrc2NxTWJLTDJGYXBsZVh2dW1IWS1IM2NNb21LbVR4SmlxWlBlaHE0b09xc013d1pUVUJQODVFb2VCMEJNa3d3c1FUcllOMETSAboBQVVfeXFMTktTc1V5enRLaWE3T0Q3amFJcUVXd0wtZ0dWeV9sLTJpSzc1ZlY3WnZWeW5ybjBmelh1MnlzbnE3VkFTME1PazBwaHFMdUVuV3ROQ2ZpUm5sV3V4MWZCN1ZsM3hZTGNDZi12LXU3SmVXUEV5ZDZnR3lpNzVYa0FBNVBHVDBXWlpWY3UyMTlwTzA4ME5rYXM3NkEyNS1TdTFwM2dZWVBwNk4ydUJ2Z05Mb196c1JnU1gyWE1B?oc=5",
-          "published_at": "Tue, 22 Dec 2026 09:45:00 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
         }
       ]
     },
@@ -987,15 +985,13 @@
           "tags": []
         },
         {
-          "title_original": "Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths",
-          "title_ja": "Rare earth stocks rise as House passes AI export controls; China could retaliate against rare earths",
-          "source_name": "TradingView",
-          "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSm1qLXZhdEN5LUUwSUt2M2VtQlZoSE40d2o2M3dpMjNDU2FtejFlNTk4UXpDcVMzcXpSRk5GRVhHdUQ0d1pvYUxieldLZ2RjeDdPanhzN1ZRQ2hub0ZNOEZ5SGVWckh6RGxiVkZIQmNGQ190aEQ2TVZuVFJTV0ZoRHIydWp3azJiOGZ0U0Q0QUxBSnpTUzRqbnM3TWNIdkN0YmRoV01TMFB1ckhLODdVc1QtX3NYYWlNb2M5djdpbEFnSmRSUklmVFFkcW42MUQ1VDN1TWVHWU0wbnpyc1ZudUFGcXFqMVV0cjZ3ZUVSV29HRWR1?oc=5",
-          "published_at": "Tue, 22 Dec 2026 16:33:19 GMT",
+          "title_original": "'The Concern That Matters Is Beijing, and That Is Where Rare Earths Come In,' Says Dan Ives. MP Materials Just Jumped 13% as Traders Brace for China Retaliation",
+          "title_ja": "'The Concern That Matters Is Beijing, and That Is Where Rare Earths Come In,' Says Dan Ives. MP Materials Just Jumped 13% as Traders Brace for China Retaliation",
+          "source_name": "24/7 Wall St.",
+          "source_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQUWRBSzl0RnNod2tNOU9nNTZTUUpMenV6RVVXSGtVQ3dQNTZtQUVLNmQtQ3JrUVJvZHRYSXN4UjdUbmxCSHV4RkhHczhpd1RMc2pucWtRZEc5R1gxWFhzakRVekJmdXdCenNLVUI4b05xZjY5WDhoNXh1QTNNei1VXzFlMkZnOHZlcWRFblloRjBBUU9SRHVzb3pkYnFway16RV8zckZCcGNfTUZ0Z1l4RmpRRWZOYVlsNDFSZ2dNd0RLS1dMRW9Bc0Q3ZllPNXZRdUtIdjJIVmhlX1p5bVNjMjlac0FFbWwxLWw5TWl3WTFQLUk4WGNmN1gwSVZzS2xVOGl3R25LVk41SmR1aG81eDBzZFp4X2ZTZzg0V3NwSE1BbWNK?oc=5",
+          "published_at": "Tue, 22 Dec 2026 19:53:00 GMT",
           "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
+          "tags": []
         }
       ]
     },
