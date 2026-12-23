@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23T12:52:28.311701+00:00",
+  "updated_at": "2026-12-23T18:46:46.888438+00:00",
   "verified_date": "2026-12",
   "policy": "定量指標・LNG貯蔵率・自然災害・輸出規制は一次/準一次資料の枠組みのみ記載。API/CSV未連携の数値やリアルタイム被害は「不明（連携待ち）」と明記。",
   "metrics": [
     {
       "label": "WTI原油",
-      "value": "77.73",
+      "value": "86.64",
       "unit": "USD/bbl",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-22",
       "source": "FRED/EIA",
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
     },
@@ -61,9 +61,9 @@
     },
     {
       "label": "ブレント原油",
-      "value": "83.33",
+      "value": "93.05",
       "unit": "USD/bbl",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-22",
       "source": "FRED/EIA",
       "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
     }
