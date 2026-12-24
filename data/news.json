@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:33:15.159830+00:00",
+  "updated_at": "2026-12-24T18:32:59.031062+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -14,15 +14,6 @@
           "source_name": "BBC",
           "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zX093ZGtXZ1RBSk5rcm9TTFBOdmtKUUsxM1VTTGxDb0s5QUktYmRucy1DX1o4THNVMDktQXZ3SlJOYXY4U3VGZXJzOVhIM042ZldRRzAwMmVtcmFuaEtmbtIBZkFVX3lxTFBmQXRSN3BRTno1OEVNUVJpUF9ORUpGYWlRVXRObXBlc19zb05iY0pubUxsQUJBbXNtakQzNFJ4Qk5lbXVQSlJPbVQyaDZDTmxub0FoNTR4aVBlNDB6TkNvQUlOVDdLZw?oc=5",
           "published_at": "Thu, 24 Dec 2026 03:19:51 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "AIから世界各地の紛争まで、 「極端な出来事が続いた10年」を振り返るグテーレス事務総長（UN News 記事・日本語訳）",
-          "title_ja": "AIから世界各地の紛争まで、 「極端な出来事が続いた10年」を振り返るグテーレス事務総長（UN News 記事・日本語訳）",
-          "source_name": "国連広報センター",
-          "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WNjVNbHVuTUtfTGQ3N1oxQnF0cmU2ZEJLbkpBNTdoUldaR3RJQU01bXh4TS1vQVVaOUc1dmVNMUtCaERqVlhucFdLY19HbF9kbVpUT0RMRDBUaVJ2c2huc1gxeXNtaFZKckl1Wm10V3Y?oc=5",
-          "published_at": "Thu, 24 Dec 2026 07:09:57 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -45,11 +36,20 @@
           "tags": []
         },
         {
+          "title_original": "戦争証言アーカイブス 一覧",
+          "title_ja": "戦争証言アーカイブス 一覧",
+          "source_name": "NHK",
+          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzakRXYmVuaGdnb0hWX3NEQkZidzR3RkZtdjRfcTNaWG1Zdlp1Y1dlVmNMV05UYmxiM3NyZElRaFFxU1RvRkhFYWRGQ25MaU9yT2s3Zl9uR0VuMGVvcHhQdkN5OA?oc=5",
+          "published_at": "Thu, 24 Dec 2026 04:49:32 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
           "title_ja": "独占記事：ゼレンスキー大統領、ロシアによる大規模攻撃の数時間前にトランプ大統領に警告したと語る",
           "source_name": "Axios",
           "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
-          "published_at": "Wed, 23 Dec 2026 19:29:40 GMT",
+          "published_at": "Wed, 23 Dec 2026 19:29:59 GMT",
           "lang": "en",
           "tags": []
         },
@@ -65,11 +65,11 @@
           ]
         },
         {
-          "title_original": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-          "title_ja": "ロシアとウクライナの停戦が始まる。歴史によれば、こうした取引はめったに成立しない",
+          "title_original": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
+          "title_ja": "ウクライナとロシア、クリスマス停戦違反で互いを非難",
           "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2dIXzI0b2dYMVFoZktyaDlPRHlsZWNDQkY2X1NSMjhMRVVjU21VenpxN1h6VEx0akhRdXdKYUFWUzhBT09QeVo3TXJBSDcyN3FydUg1ZkFZQWxjZm5FTWZlUVBTdlNFbXBBa0tGb0Yza1BibDhtVWJGTVM1R3MtemdkX0VZbWsxS19IVnJXX2ZYbmNtQVZhSGZVYWhNWXBma3lfQUJOQVVlb1FrZ3kteGpiQWzSAboBQVVfeXFMT25Ld2pJd1hVZXRrWXBjNHBQRlQ1eFNFSmI0OGx6UHpaZ3JlaWFsb29yM3BDQlpkWElfNVlHXzFpYk1hTmVrMWpQYk5zTnRTeVdNUHRlcHF0NHp1QWFkVmpLcjJNOFFCM1VFb3Z1VlllaUxzZGgwcnZNd3czQWxsS3ZHdE92MHd0SWd1YkVHZUo1cGI2ZUVEWnBFMTllOHFTcG1KYUE3SERNZnpSYXFNNjJ4MXp6QWNTM1J3?oc=5",
-          "published_at": "Thu, 24 Dec 2026 10:47:42 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
+          "published_at": "Thu, 24 Dec 2026 18:04:22 GMT",
           "lang": "en",
           "tags": []
         }
@@ -191,20 +191,20 @@
           "tags": []
         },
         {
-          "title_original": "AGI Sioux Falls rebuilds equipment lost in Ukraine war",
-          "title_ja": "AGIスーフォールズ、ウクライナ戦争で失われた装備を再建",
-          "source_name": "Brownfield Ag News",
-          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeFBmdWJsOVFBX1VXRWQ4dnBlMy1kanJmd0lNWjVnS3lhVWlSZnJLQUhEUm1hQ0FnZ3p4azNsX3hreGR2dVA3SnZTVENJUi16Qm5NQWJuQjJzOUtlRmQ4eEZzanBvYVNlaTdPaFRXVG9JX3ZCaEJFR2x4V1FCOHM4ajNTV0NEd1diUlA2NWNpdnJzcDQ?oc=5",
-          "published_at": "Wed, 23 Dec 2026 20:29:48 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Cheaper gas for Europe or more money for Russia's war? Ukrainian energy expert weighs Trump envoy Jared Kushner's plan to restart transit through Ukraine",
           "title_ja": "ヨーロッパのためのより安いガス、それともロシアの戦争のためのより多くのお金ですか？ウクライナのエネルギー専門家、ウクライナ経由の交通再開を目指すトランプ特使ジャレッド・クシュナー氏の計画を検討",
           "source_name": "Euromaidan Press",
           "source_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQUGdpX1lmT3ExdEZwbXdVajVLalNVeHFQVVA2dTdtUnJkZXRMazF2VTNhelhsRF9rSERfVXZCRm9ySnAtTk9xclJJSVR5TlAwWHAwdjFxRUoyTzdMMWFwMU9VelVjRk5mZ3g2M3lzTlFvOWhDZmI3d2FXSnMydlVqdHhSSVFxc09pRkxRM1ZHYi1WQjkxeUJsYWNWYlNQM0ZyTk1PWlpOQXhQOFFNVVVfZHFkNzZiUVBwUWI1NGxsNUNmUF92eTB0MUpuYWFmLWMySl9EYU55ZmlyUER1c1h2ak1yVS1YYkxMbHE3SFlOaHJuTWROMTl1SkdVOWg3Y09zaF9nQXdlOVlFUzFTLUd4Q2xkYXhUT0tEd0E?oc=5",
           "published_at": "Wed, 23 Dec 2026 16:49:57 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "AGI Sioux Falls rebuilds equipment lost in Ukraine war",
+          "title_ja": "AGIスーフォールズ、ウクライナ戦争で失われた装備を再建",
+          "source_name": "Brownfield Ag News",
+          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeFBmdWJsOVFBX1VXRWQ4dnBlMy1kanJmd0lNWjVnS3lhVWlSZnJLQUhEUm1hQ0FnZ3p4azNsX3hreGR2dVA3SnZTVENJUi16Qm5NQWJuQjJzOUtlRmQ4eEZzanBvYVNlaTdPaFRXVG9JX3ZCaEJFR2x4V1FCOHM4ajNTV0NEd1diUlA2NWNpdnJzcDQ?oc=5",
+          "published_at": "Wed, 23 Dec 2026 20:29:48 GMT",
           "lang": "en",
           "tags": []
         },
@@ -347,11 +347,11 @@
           "tags": []
         },
         {
-          "title_original": "Mahamid Arabs: Chad say dem receive about 10,000 members of migrants expelled from Niger Republic",
-          "title_ja": "マハミド・アラブ人：チャドはニジェール共和国から追放された約1万人の移民を受け入れていると語る",
-          "source_name": "BBC",
-          "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZVHRCNFRidE1lZnFmX3dwSkUxSXlqUW9heU5pNmEzWHZNT1RMVjFZdEpvanpXZUtZazZjc3hpWUZMay0yeUY0RGhLXzJuNW80R0ZaeG9Gc21iczNkSGfSAWNBVV95cUxOdEp0VWZfdUNxSWtkSFliRVhYcGthbFh4WmlCVmUwV0Z4a2lkU0tLYWxoTzhkLWFLczhtbXZSTUJtb0ZLZERaM1JLeTNTMGhKWTdmNC03cHhuVU80czN2dThNalU?oc=5",
-          "published_at": "Thu, 24 Dec 2026 12:57:37 GMT",
+          "title_original": "IRAN AND THE SAHEL: THE EMERGENCE OF A NEW AFRO-ASIAN STRATEGIC AXIS",
+          "title_ja": "イランとサヘル：新たなアフリカ・アジア戦略軸の出現",
+          "source_name": "https://debuglies.com",
+          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm9nU3duNnNwd3ltM0JGcUxVQlF5VWxyZEpTQVJZOW9vZEw0akVjU2Iwc25xcV81MEZKZ3FZY2NSaTBUUU8tT3gyRk10bzExNUZRNWEtcFRqR0dkdU52TnplOEtDOXRPbVhMbTNWYnQ2SnpHSVJHdDRRN3pCZjhFQngwdmRIQjJZRktTQlRORG5PMTBxR1hBeHE5UU1OeXNMUGZn?oc=5",
+          "published_at": "Thu, 24 Dec 2026 16:50:30 GMT",
           "lang": "en",
           "tags": []
         }
@@ -370,11 +370,11 @@
           "tags": []
         },
         {
-          "title_original": "コバルト価格が高値からほぼ半減、コンゴ民主共和国が11月末に再び輸出禁止措置",
-          "title_ja": "コバルト価格が高値からほぼ半減、コンゴ民主共和国が11月末に再び輸出禁止措置",
+          "title_original": "コンゴ、コバルト輸出全面禁止を再導入－価格が1ポンド20ドル割れに下落",
+          "title_ja": "コンゴ、コバルト輸出全面禁止を再導入－価格が1ポンド20ドル割れに下落",
           "source_name": "BigGo ファイナンス",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZeDNoQUFjRG5pLS13bkNnRUk0VGFzaldpbGR2V1NLNVNKLUxpam0wT2JzbDR4MW5qTWpHUjVIODM2cEVNczRqdHB4ZEZJZ09ydEVRZzlIckhySWNtbzFXUlZKcFZpM3lXd2owRndXWEFXNGhD?oc=5",
-          "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pSnVzLWMyTTg4enFBNmd5RGR4bG9yS0FsYTJWaVZzbHU0dVVKUGVaZ1dSQUdNdFhjZ0tweHFidGFpSnk2NFY1STI5VFIzVThYOW9xOXVXTkphYTdCcXhKbGJJZ1NDV0NiRGx1X0U2aUVLdXB6?oc=5",
+          "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -467,20 +467,20 @@
           "tags": []
         },
         {
-          "title_original": "War Books: MWI’s 2026 Holiday Reading List",
-          "title_ja": "戦争関連書籍: MWI の 2026 年ホリデー リーディング リスト",
-          "source_name": "Modern War Institute -",
-          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hVFRJQmdWRlNBRDByTU43TGJ4djFYUTdDOTA5OWlqOG1tSGdfeGUtQzQ2eTQ0ZzJfbkRRdHV3STlabDA3TFY5alJCenJISHdhR2prSzdkNWdQdTNzMFAtbGNLZzltWlBLUzU3Qk5tNWpzWFFTTHc?oc=5",
-          "published_at": "Thu, 24 Dec 2026 13:50:56 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "China has no rights over waters east of Taiwan: CGA",
           "title_ja": "中国には台湾東方海域に対する権利はない：CGA",
           "source_name": "Taipei Times",
           "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yYWFKLUJPSm1sU05wMXBPUzlrNmdtVFZLRVVHVHcxeUhBRktPZWIxSUN1NUE1Sy1iZXhNTDFNS3Q0ajdJbkRZSndHczhfRGlXZWM0ckR1XzlWTmcwcGI0Mjl4Vi1FR1BrVEVxbGhfMVpqZmdxMVhsQg?oc=5",
           "published_at": "Thu, 24 Dec 2026 16:00:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "War Books: MWI’s 2026 Holiday Reading List",
+          "title_ja": "戦争関連書籍: MWI の 2026 年ホリデー リーディング リスト",
+          "source_name": "Modern War Institute -",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hVFRJQmdWRlNBRDByTU43TGJ4djFYUTdDOTA5OWlqOG1tSGdfeGUtQzQ2eTQ0ZzJfbkRRdHV3STlabDA3TFY5alJCenJISHdhR2prSzdkNWdQdTNzMFAtbGNLZzltWlBLUzU3Qk5tNWpzWFFTTHc?oc=5",
+          "published_at": "Thu, 24 Dec 2026 13:50:56 GMT",
           "lang": "en",
           "tags": []
         },
@@ -699,11 +699,11 @@
           "tags": []
         },
         {
-          "title_original": "Indonesia reaffirms it has no plan to impose tolls in Malacca Strait",
-          "title_ja": "インドネシア、マラッカ海峡に通行料を課す計画はないことを再確認",
-          "source_name": "DD News",
-          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNHNQcHZPNFhHbkx3YWNEd21Fb1RRM3hWVDNIb3dXblV4Nk9qeElXWUU1czhrUlF3NVBwT2d5cGdQMjlGVjkyOHlpWHBFZHBRNU83czFWVW5OSXcyd083MVBndGlhQ2RvcDBGbHZPck9vVzVQVVYtZXYxaWl1d0lJbHBRWVFnZldnRWxJZTlHdVludm1NeVRoa2ZB?oc=5",
-          "published_at": "Mon, 21 Dec 2026 19:09:27 GMT",
+          "title_original": "Strait of Hormuz Latest News Update: Rubio Says War Not Close to Ending as Iran Tightens Grip on Key Waterway",
+          "title_ja": "ホルムズ海峡最新ニュース更新：イランが主要水路の支配を強める中、ルビオ氏は戦争終結に近づいていないと語る",
+          "source_name": "International Business Times Australia",
+          "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObFduV3pfMWVrc2kwdDFObGdDNTZOVGV6YU16bGZGNl9kMFdXYVd6NnE2Y2VNNVcteFU0OHRTTElKNnZxVkgtelpqNmNia0hfU3BMYTZwcjBsaWxzeG8zczg0dUhoWXRYamtNSnNyNFlFOWk3cjEyZ2hIVWNjd0JYVkZB?oc=5",
+          "published_at": "Wed, 23 Dec 2026 03:15:30 GMT",
           "lang": "en",
           "tags": []
         }
@@ -756,6 +756,17 @@
           "tags": []
         },
         {
+          "title_original": "How Long It Takes A Shipping Container From China To Reach New York",
+          "title_ja": "中国から輸送用コンテナがニューヨークに到着するまでにかかる時間",
+          "source_name": "WorldAtlas",
+          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2gtMlBvODN2SUV4a1I4aXFNOGtOLXU1S2NrV3ZiTF93Vlh3d2c1NmtBNWdObjRyYUpTMDF6cGwyaHBNZ1k1MmFTdmdOQzB0VjZRcS05R19vOWR6SUw5M2ZIWk1mbjJuVXVOWTg4dm9BUjZvWjFXZy0taTBjUzlxblY3bHFhMlhzazE5R0xsUk9PVnRBMmJ6ZzdkZWlVRlRhQXRtTWZ1TUZURHZGSjF4ZHU4MDRpdw?oc=5",
+          "published_at": "Thu, 24 Dec 2026 17:45:00 GMT",
+          "lang": "en",
+          "tags": [
+            "海運"
+          ]
+        },
+        {
           "title_original": "Panama Canal to Name Shortlisted Bidders for Terminal Project by Year-End",
           "title_ja": "パナマ運河、年末までにターミナルプロジェクトの最終入札者を指名",
           "source_name": "EnergyNow.com",
@@ -770,17 +781,6 @@
           "source_name": "EnergyNow",
           "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkZGaVNycjBQQ2F5T0ZhaWJIbDZaOUJiTTdubV8zSWpUbTBRdG54dkxSXzR4S2ttVWtnRzRYcUdxMTFqbThwazhpZGdaVHBGNUpocnlBNE1BQmFFUXlITUJ3dXljbkdHc3pDcHBrMUlFMjZIbGplUl81WnROT1l5eGVjT2YyZS1FQUdraFhGQVEwOFpyVVlBZ0JXTGFoRVYtLXlPYmF6azdmOGoxWGI3VE5ZWDM?oc=5",
           "published_at": "Wed, 23 Dec 2026 09:08:01 GMT",
-          "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
-        },
-        {
-          "title_original": "Australia Ships First LNG From Scarborough Gas Field Discovered Nearly 50 Years Ago",
-          "title_ja": "オーストラリア、約50年前に発見されたスカボロー・ガス田から初のLNGを出荷",
-          "source_name": "Marine Insight",
-          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYcmtoRENaRkdNNWp2T0tybC1YOHA4YWZrSkxBemVlRk5uWFMzdHN0MDlySVFWNHI4TlN2aktIWmZ5bWdSNGNOOFVvMHVJS1B0ZjFqS1h4S3JDbnIxVUMzX2t1X1V6b3RQaDZUcGlFNXVidw?oc=5",
-          "published_at": "Thu, 24 Dec 2026 12:15:05 GMT",
           "lang": "en",
           "tags": [
             "インフラ"
@@ -907,20 +907,20 @@
           "tags": []
         },
         {
+          "title_original": "Anglo’s Copper-Mine Halt Extended as Chile Pursues Damages",
+          "title_ja": "チリが損害賠償を求める中、アングロ銅鉱山の停止延長",
+          "source_name": "Bloomberg.com",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzRSM1loeUtxTXM5SHRKODhCcWtTRlVjZ2k2OXNjOXhTX293X3NJREdrenNZdFcySzVCZ1FGak81QW9Cd0RJeVp3X05kOThHWDR4ak9rY1ZrWTJMLTBxcVY2QzBlMVY0UWxBd292NV9QV09Ta2RZWnZMSE9FSnpwQmVYNmVaLTFmMFRfazR1b25UVWJmN05DbG9iVXk0c0FSWFBqVVRFNnhTSFkzZlFDYg?oc=5",
+          "published_at": "Thu, 24 Dec 2026 16:46:58 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Chile shuts down major copper mine amid environmental contamination crisis",
           "title_ja": "チリ、環境汚染危機の中、主要な銅鉱山を閉鎖",
           "source_name": "Al Jazeera",
           "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUpTaG54RjU1SmRZTzE0YWF0bUI5WWd0NlAxTTRqdVUwOFpqWmo1cVM5cFdOZmNzRkF5SkNWNTNJQzlQUllRMFBMOXNTYmp1NUE1WE1fRWRBa2hKTWgwSFd0NHJoLTh0ZVhLU1JsOUVoak1iN1hEZ0hPSmxVeDBDM0NTNUpXWnhmNVcwTGRpa3VEX3p3QkRLM2Z6MHhjelVkTjZXX0llcE92R3o4bi1IeHZENVNGZE5fT3Yw0gHAAUFVX3lxTFBuQm1fMEtpaW5VRGtGakNyeGtKYjB2VDJZbGw4Ykg1WXd1TWZxY3cwUWxHMnZmRGtuSFltV3l6eU92emZhV1hhRFFKcmNqZVB2MmRxSlRPb2NTMF9nT1h4V1dRUXZBY1FyTzNmYm1zMm1YWTg1ZGtNSVJyZWZheWl0VGhwZE12bGkyMnFSaTlfX3pwa1lyYmZOQ1lOcEdyS1VieDN4U1ZBNFpfTjFjSmFPZmtVa1h2ckdoRENUWC1aYQ?oc=5",
           "published_at": "Wed, 23 Dec 2026 22:36:54 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Anglo Says Chile Copper Mine Will Be Halted for 15 More Days",
-          "title_ja": "アングロ、チリ銅鉱山をさらに15日間停止すると発表",
-          "source_name": "Bloomberg.com",
-          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzRSM1loeUtxTXM5SHRKODhCcWtTRlVjZ2k2OXNjOXhTX293X3NJREdrenNZdFcySzVCZ1FGak81QW9Cd0RJeVp3X05kOThHWDR4ak9rY1ZrWTJMLTBxcVY2QzBlMVY0UWxBd292NV9QV09Ta2RZWnZMSE9FSnpwQmVYNmVaLTFmMFRfazR1b25UVWJmN05DbG9iVXk0c0FSWFBqVVRFNnhTSFkzZlFDYg?oc=5",
-          "published_at": "Thu, 24 Dec 2026 13:46:21 GMT",
           "lang": "en",
           "tags": []
         }
@@ -930,11 +930,11 @@
       "label": "中国・内モンゴル",
       "items": [
         {
-          "title_original": "中国、レアアース輸出規制強化検討 米半導体規制に対抗―報道",
-          "title_ja": "中国、レアアース輸出規制強化検討 米半導体規制に対抗―報道",
-          "source_name": "時事ドットコム",
-          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uVFV4WVR0WV95UXBDZ00wVzJhcFFpTVplMTQ3cTBQZXd2eEUtdXFIRUFlVVo5S0pxZGJTSWRkd241QVY2cWFlQ3kzVzhQb0pJU2V0bmthRnExeDhBaVVSbzdodw?oc=5",
-          "published_at": "Wed, 23 Dec 2026 14:42:00 GMT",
+          "title_original": "【速報】中国がレアアース輸出規制検討とロイター",
+          "title_ja": "【速報】中国がレアアース輸出規制検討とロイター",
+          "source_name": "47NEWS",
+          "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrSkM0QVJNcTJhZTZheGZwMjExSll1cXNHYXdtcVhjTmk0dUl6RDF5SWVWYk9aclhPUUNOTFh0bTJyOGNVUXBwa1dQcw?oc=5",
+          "published_at": "Wed, 23 Dec 2026 09:13:07 GMT",
           "lang": "ja",
           "tags": [
             "規制・制裁"
@@ -950,17 +950,6 @@
           "tags": []
         },
         {
-          "title_original": "中国、レアアース輸出規制強化検討 米半導体規制に対抗 報道（時事通信）",
-          "title_ja": "中国、レアアース輸出規制強化検討 米半導体規制に対抗 報道（時事通信）",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtSzV2TkVnUkRtdUl3VzYtZTlXVkJtZHE0bGs3LThZZHlOMEpmN2tOZVZUbDlPbHp3bDVpcWFHdlV5S0loZGVNcXBTUURMcTFwelRnb2trejNQUXJ0RWVVUC1aUnEtdDlKckZabGlfbGktUnR5VDN4WnQ3Q1pCQmM?oc=5",
-          "published_at": "Wed, 23 Dec 2026 12:07:35 GMT",
-          "lang": "ja",
-          "tags": [
-            "規制・制裁"
-          ]
-        },
-        {
           "title_original": "【独自】中国、レアアースなど輸出規制を強化 “輸出管理違反”企業に 摘発件数は去年の2倍近く",
           "title_ja": "【独自】中国、レアアースなど輸出規制を強化 “輸出管理違反”企業に 摘発件数は去年の2倍近く",
           "source_name": "日テレNEWS NNN",
@@ -972,24 +961,37 @@
           ]
         },
         {
+          "title_original": "中国、レアアース輸出規制強化検討 米半導体規制に対抗 報道（時事通信）",
+          "title_ja": "中国、レアアース輸出規制強化検討 米半導体規制に対抗 報道（時事通信）",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtSzV2TkVnUkRtdUl3VzYtZTlXVkJtZHE0bGs3LThZZHlOMEpmN2tOZVZUbDlPbHp3bDVpcWFHdlV5S0loZGVNcXBTUURMcTFwelRnb2trejNQUXJ0RWVVUC1aUnEtdDlKckZabGlfbGktUnR5VDN4WnQ3Q1pCQmM?oc=5",
+          "published_at": "Wed, 23 Dec 2026 12:07:35 GMT",
+          "lang": "ja",
+          "tags": [
+            "規制・制裁"
+          ]
+        },
+        {
           "title_original": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
           "title_ja": "独占：中国は米国のチップ法案をめぐる対決で、より広範なレアアース輸出制限を検討していると情報筋が語る",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-          "published_at": "Wed, 23 Dec 2026 08:40:00 GMT",
+          "published_at": "Thu, 24 Dec 2026 12:51:53 GMT",
           "lang": "en",
           "tags": [
             "規制・制裁"
           ]
         },
         {
-          "title_original": "Rare Earth Stocks Sink As Trump, Congress Head To Showdown Over China",
-          "title_ja": "トランプ大統領と議会が中国を巡る対決に向かう中、レアアース株は下落",
-          "source_name": "Investor's Business Daily",
-          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzh0T0VhOGRESG1IRW9BeVRLTjVtUEYzTEdhQTRwYXNtaFRrMXBwX1ZCaV9WWHJ0dkwwcmd3SW15ZW14SXFLbFlkRWFTVFBmOTdrSUxCTU1MOEN3d2lrTHJTV3Z6MFRWNG40RE4wVnN2SHlhcFlxakxuZGxDQldwdlVQRENHN2Y5UFU0NjQ4LVVGS1RqTWdWMm8xZHFQVHBxZ0VELWdGVnl2Zy1RaGc?oc=5",
-          "published_at": "Thu, 24 Dec 2026 14:40:00 GMT",
+          "title_original": "MP Materials, USA Rare Earth Stocks Surge as China Weighs Rare-Earth Export Ban",
+          "title_ja": "MPマテリアルズ社、中国がレアアース輸出禁止を検討中、米国レアアース在庫が急上昇",
+          "source_name": "Barron's",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUIwdHRLNm5SZzRYZ2xZX0J5TlZMajNsSzBhWGZUUExpR0U1NEQwT3FQVnhOSll1Q1kzZ0dvdnR2LWJuNllucFJTbmhxS2hfN1RxbndPV0stbmZFWHRlTkVxUU5fQm5HZFdNaVJ1SE5ZQzgxS0JXa1BSeElIeTVzd1FaUHpmQjNob2pHS3N5N25MeDZ1N2Z4dg?oc=5",
+          "published_at": "Thu, 24 Dec 2026 12:29:30 GMT",
           "lang": "en",
-          "tags": []
+          "tags": [
+            "規制・制裁"
+          ]
         },
         {
           "title_original": "China reportedly considering rare earth export ban after US curbs on AI chips",
@@ -1008,15 +1010,6 @@
       "label": "カザフスタン",
       "items": [
         {
-          "title_original": "世界初の「低濃縮ウラン（LEU）備蓄バンク」を取材",
-          "title_ja": "世界初の「低濃縮ウラン（LEU）備蓄バンク」を取材",
-          "source_name": "INPS Japan",
-          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGFFVzdNMHY5SlpkNnZHeDhPM3RNcmJKbjhWdEd4OHhLZGVLNmRvR1Y5R0RiTEZOanhvVEwyM3Z4VmQ3M284T09NNnVOTHVsNU5nS25NeGpTejhBU0JUZUNrbDNrcURTZ3JHYWpySUpMUUZoVHQtN1FCbEtudmdSdEowelFEeDdYbUgwOQ?oc=5",
-          "published_at": "Wed, 23 Dec 2026 21:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "小池都知事、中央アジア最大級の産油国・カザフスタン大統領に「原油供給」協力を依頼",
           "title_ja": "小池都知事、中央アジア最大級の産油国・カザフスタン大統領に「原油供給」協力を依頼",
           "source_name": "TOKYO MX",
@@ -1031,6 +1024,15 @@
           "source_name": "World Economic Forum",
           "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEpWWkVWUHA4bGdMd3Y5TXZXQ2s0UVplQzNBV0cxNUIySGk1aDFpRHJmSnVQOWQ0bzlRQVBjTUtuaDV0UlIxaV9DTHBwZ0ZMVWRLVFZKVDBuS2dDUy1ydkZCLXpOeGEtVG9MZXlwbGVUUm9hVGZpUjFOdE1icnd4SjJuSFJyWm11LUJPNU8zczB4Rkk?oc=5",
           "published_at": "Mon, 26 Oct 2026 22:38:25 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "世界初の「低濃縮ウラン（LEU）備蓄バンク」を取材",
+          "title_ja": "世界初の「低濃縮ウラン（LEU）備蓄バンク」を取材",
+          "source_name": "INPS Japan",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGFFVzdNMHY5SlpkNnZHeDhPM3RNcmJKbjhWdEd4OHhLZGVLNmRvR1Y5R0RiTEZOanhvVEwyM3Z4VmQ3M284T09NNnVOTHVsNU5nS25NeGpTejhBU0JUZUNrbDNrcURTZ3JHYWpySUpMUUZoVHQtN1FCbEtudmdSdEowelFEeDdYbUgwOQ?oc=5",
+          "published_at": "Sun, 06 Dec 2026 19:10:13 GMT",
           "lang": "ja",
           "tags": []
         },
