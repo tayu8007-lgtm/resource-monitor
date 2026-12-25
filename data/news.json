@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:37:13.024954+00:00",
+  "updated_at": "2026-12-25T20:28:59.196151+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -63,11 +63,11 @@
           "tags": []
         },
         {
-          "title_original": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-          "title_ja": "ロシア、停戦前にウクライナに電撃攻撃、勝利していると主張",
+          "title_original": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "title_ja": "ウクライナ人はクリスマス停戦終了で新たな攻撃を懸念",
           "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9iSGFNLWNNR1Yxei14QV9BOURORkU1VEVNczNldFBlUUk0aS1iZC05d2U1UkFfMlNTTzE0NTRLeUlTbWFFaWRkNV9CUzJWY1d4bEZWM05fTnVhcE83UERKMXdCR1ZaVlhrT3lkeHkxbUtRczBxQ2t4NHdZRUpmeVI2R3ZnRll3RGdvZEpxa0JZcmhHOW9FUzNRMmljUTdqQ2xSNWhTelgxUG1zQjBwYVRyUdIBuAFBVV95cUxPUmROUzhmRjBHd0pSa3lid2xHd29jb3kyRTlQcE9tSTVMdVR5cXl2QjJiWTZBTXQxdGNJWm02YV9OdXhqanQxZHN2RVM5cGRFaFlpWXJfcXRNdjF0OHZVcUdELVczekZ6S1gwNEwtclpFbVh0QjdvV08zOWItWFU3VjhRc0syMVBZLTM0YkJqREJWRnlIUXZxMlppUUpCMXhoZ1VrZTNZRmNKQWhqR0wwUU5YZkZ4aUtz?oc=5",
-          "published_at": "Fri, 25 Dec 2026 07:30:40 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzBIUlBTemx5X19KaFktVDRNZENOdGpONUJEeUc2ZTY1bGN4cWNCb19JSTJXZHVXejJid2JGRGdmdU1JTlRaeVNEcUJJQ1k1SUVZNERwQklSUDE1Ym9wajB5MkU5ZzRZTG15QjlrOWpkMF81a2pWa1dUOFdhRGlhT1dUamc5SEJHOGV6SlZMbGtscEtvWEdwaERYV1VGYjBLU19OU09mMk1VUjdYSnREUdIBtgFBVV95cUxOYjMwaElwWUlOeFpHMVFURFQ0aXRObVZneFlNSHAtaUhuOU5wdUtxQnU5SFRGTTJ6MlFTLVk0SFB4cHRHQ1pHSFZZcUNiWmJmLU5Oa1RzX210X1p0Y2E2a3d5eWpIN0xaejZMMkJvNTdTYUs1MEc1MWd2VmVZRTNFNGZMV1hOc1RzdUdIazNRRDF5b1VUNGprdDl5UDdQU0laa2gzVDc3bktUbzVvaFZMSG9EZlVGUQ?oc=5",
+          "published_at": "Fri, 25 Dec 2026 20:19:06 GMT",
           "lang": "en",
           "tags": []
         }
@@ -122,6 +122,15 @@
           "tags": []
         },
         {
+          "title_original": "IEA chief warns of potential copper supply shortages",
+          "title_ja": "IEA長官、銅の供給不足の可能性を警告",
+          "source_name": "AzerNews",
+          "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00M0FndnBXVWczbnUyRzFiNjl6SDB1MExMLXdLZndWYXhwV2VsNFhfUElHYmtzdDRGcnRmay1VSWdzbzVoelpqWGRJY0dwRUJHTTVRejNDTQ?oc=5",
+          "published_at": "Fri, 25 Dec 2026 19:25:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs",
           "title_ja": "新しいAIチップ規制でトランプ大統領の関税の戦略的愚かさが暴露される",
           "source_name": "Bloomberg.com",
@@ -131,15 +140,6 @@
           "tags": [
             "規制・制裁"
           ]
-        },
-        {
-          "title_original": "IEA chief warns of potential copper supply shortages",
-          "title_ja": "IEA長官、銅の供給不足の可能性を警告",
-          "source_name": "AzerNews",
-          "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00M0FndnBXVWczbnUyRzFiNjl6SDB1MExMLXdLZndWYXhwV2VsNFhfUElHYmtzdDRGcnRmay1VSWdzbzVoelpqWGRJY0dwRUJHTTVRejNDTQ?oc=5",
-          "published_at": "Fri, 25 Dec 2026 19:25:00 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -391,17 +391,8 @@
           "tags": []
         },
         {
-          "title_original": "Ongoing fighting in eastern DR Congo threatens efforts to contain the Ebola outbreak",
-          "title_ja": "コンゴ民主共和国東部で続く戦闘により、エボラ出血熱の流行を阻止する取り組みが脅かされる",
-          "source_name": "DW.com",
-          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVjlCeUNEeXhxN3ZWRkFNQTdJSDlmRl9uUENhZk40czJjWjhpRDlVUXhpMTNKOHdlS2tWY0NYeVZPZ0lEcENaalpKdFhoZmpGcTFCclBodkJhTHU3SWpOUmRVNlM0WENVNTNZMHdzeDVpcXNSbVBZTVRwWjc2LXNjdVlZRDQ3VmxtZEZGMXhn0gGOAUFVX3lxTE5mVHl4alN6enR1dFBnbS1id1hqWXMwOGpvYjBRZEFUVk9UMnd2Z3FkSl9VeEFrOC14dlZtN3lYLVM2M2VhWnJob0JCQ09telZYUnVBUklTaXl2SjFkN2xKSktJN0Qta29sX3NjZUJNQzNUNjJVdXdXUmtpS0IxdHBTQ3YxRVU4cG41TTNjeXc?oc=5",
-          "published_at": "Thu, 24 Dec 2026 13:27:32 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-          "title_ja": "コンゴ民主共和国の首都で洪水により少なくとも115人が死亡、5,600世帯が影響",
+          "title_ja": "コンゴ民主共和国の首都で洪水により少なくとも115人が死亡、5,600世帯に影響",
           "source_name": "Al Jazeera",
           "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmY3MzdLLVJzeWJrVmVTSWs1Z3hwTUhMTXJqYy1rSGFzalNyTUZzSHhlY3lscTJIQkhhY0E0VXBQQUdTbTNKQk5jdG4tSjZWcEFqY09kU1NOWHhUUUhNNHVmd1puclpkVFBEelNLMTBjU3RVWUVuT2F5WDVoMVpIVzd3cEVDdm5NckpoUVl3ZDNoTnp3MGRYOWFQdWpTZW9BNTg5SGRRN19VU29MMnpma1JqNNIBuAFBVV95cUxQcjJZZnB0N1N6NDd3UjFOUnliTDBCZTZvUS14SG14Z00yYUgxRVBNaG84eXhGYTlCbFhJVEc2WW9JVEZDNmhkSk1SU0F3WGZnWTd3ZzR2TU1DR0lXYjBUdm9pYnl6b1VqQWVsNVBQUVNHR2pTQW9LNUQ4R2w4YVdiNG9FZjlka0g5RjVvRjRFVnFuRXJiLWl4UVRrdjlaZ0w1Ukx3RWN6ZWZvTS1RVW5nTm9rVng4N29N?oc=5",
           "published_at": "Fri, 25 Dec 2026 05:24:50 GMT",
@@ -414,6 +405,15 @@
           "source_name": "Semafor",
           "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ1ZGa0thYU1ZeHZlQWdicTNxOGFYRmhnTG93VGRiT1RKQVVhVzliWm1DYWxpaEp1QmhCa2NYUXRiWVA5Z0t5ZS1GMFlvWC0tSGlXOUpKcUZkT2l1QnRZbEpVSmIwaGdpcE1mZUdzZnJSUVN6ZEh2Y1hfWXBWOGw1RzZ3eTk5X0d3V1M3NXdJOA?oc=5",
           "published_at": "Tue, 22 Dec 2026 23:20:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Ongoing fighting in eastern DR Congo threatens efforts to contain the Ebola outbreak",
+          "title_ja": "コンゴ民主共和国東部で続く戦闘により、エボラ出血熱の流行を阻止する取り組みが脅かされる",
+          "source_name": "DW.com",
+          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVjlCeUNEeXhxN3ZWRkFNQTdJSDlmRl9uUENhZk40czJjWjhpRDlVUXhpMTNKOHdlS2tWY0NYeVZPZ0lEcENaalpKdFhoZmpGcTFCclBodkJhTHU3SWpOUmRVNlM0WENVNTNZMHdzeDVpcXNSbVBZTVRwWjc2LXNjdVlZRDQ3VmxtZEZGMXhn0gGOAUFVX3lxTE5mVHl4alN6enR1dFBnbS1id1hqWXMwOGpvYjBRZEFUVk9UMnd2Z3FkSl9VeEFrOC14dlZtN3lYLVM2M2VhWnJob0JCQ09telZYUnVBUklTaXl2SjFkN2xKSktJN0Qta29sX3NjZUJNQzNUNjJVdXdXUmtpS0IxdHBTQ3YxRVU4cG41TTNjeXc?oc=5",
+          "published_at": "Wed, 23 Dec 2026 15:00:38 GMT",
           "lang": "en",
           "tags": []
         }
@@ -441,20 +441,20 @@
           "tags": []
         },
         {
+          "title_original": "Book Review：台湾海峡の平和と安定のために日本にできることを問う書 評者・近藤伸二",
+          "title_ja": "Book Review：台湾海峡の平和と安定のために日本にできることを問う書 評者・近藤伸二",
+          "source_name": "週刊エコノミスト Online",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JeWNXUlBlWHVEdHF2SzVxT1lIQnBFcmM5VkVWc1h1dkQxVEVDOHRpcTluN19zUy1nOS1tZ3Y5dG1zOGc2MUtjRm0zeW9nWDFRT21DMTFkSmVXUkQ0Wk1wOE5nOWFOX2Y3V3lMNUV1MkZwS2Y2cHRiWm9nc2tjTEE?oc=5",
+          "published_at": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "中国が台湾海峡で実弾射撃伴う軍事演習、台湾は強く非難",
           "title_ja": "中国が台湾海峡で実弾射撃伴う軍事演習、台湾は強く非難",
           "source_name": "ROC-Taiwan.org",
           "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yZ1p2YThUdUtBVFFzSFA1eGdqdG5IXzlQLUsyb0tROTFWSTlXY1g1R21IMi1DMl9aeENaQ0lhVlpNdFRKRkdkOGMxOG5ScHVwSGhHMVZQT3pZVEFubGc?oc=5",
           "published_at": "Fri, 24 Jul 2026 08:14:03 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "中国が台湾海峡で軍事演習 実弾射撃で船舶航行禁止（2026年7月23日掲載）｜日テレNEWS NNN",
-          "title_ja": "中国が台湾海峡で軍事演習 実弾射撃で船舶航行禁止（2026年7月23日掲載）｜日テレNEWS NNN",
-          "source_name": "日テレNEWS NNN",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUd3UzhzQjlJTWdWMHgzOXBXZ2poVGJmNC1kUFF2OGhSd1NQc2RzRnpSbWNZSnk2YXZhWDlsanFOb3RhNEJsWjluX3hGLS1jZ1V4VEFTM2ZSOVYzZS1KUTMtTFgzVkpXMGtRM284OW52aUY1WVEyNXhRZ1d1VkhoNlJQbGY?oc=5",
-          "published_at": "Thu, 23 Jul 2026 07:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -618,7 +618,7 @@
         },
         {
           "title_original": "Houthis say Saudi attack on Yemen's Ras Isa port killed two, vessel struck off Saudi Arabia",
-          "title_ja": "フーシ派は、イエメンのラス・イサ港に対するサウジの攻撃で2人死亡、船舶がサウジアラビア沖で衝突したと発表",
+          "title_ja": "フーシ派はイエメンのラス・イサ港に対するサウジの攻撃で2人死亡、船舶がサウジアラビア沖で衝突したと発表",
           "source_name": "The Jerusalem Post",
           "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRkVFQ051MWVhMFZqalJsVjVIQTc1ZFFYRjh4dnJrbjJlLWlJWE9NS2FjWVhoajdDdXpOSVJqelZiVDltSXpaZU5Qbml1VEh5dnpYS2lvSU5rbzRz?oc=5",
           "published_at": "Fri, 25 Dec 2026 16:32:54 GMT",
@@ -681,7 +681,7 @@
         },
         {
           "title_original": "EXPLAINER-Hormuz crisis throws spotlight on world’s largest ‘chokepoint’ – the Malacca Strait",
-          "title_ja": "解説者 - ホルムズ危機は世界最大の「チョークポイント」であるマラッカ海峡にスポットライトを当てる",
+          "title_ja": "説明者 - ホルムズ危機は世界最大の「チョークポイント」であるマラッカ海峡にスポットライトを当てています",
           "source_name": "DD News",
           "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2V0bzNxcXZEWkZtbjRlVXZKOVhLMExPUWpBYURjenFfNl9NWUxpWlN1NEU0TDlYc0ZORXp6ODhaNFdJckN1SzhnbFJjTE4wU0thblA5U3NINjdIR3JrTG1fS3NYTVd3VUY2bDk0THhpbFhEUkktS2p2T2ZlU1pWeEd1elJfNmc0Uzl2clVBZFdIaG1Nc2Jmbjl0QkJBR0NvX3VvTlNYMVluMFBNX19nYjJyb3Y?oc=5",
           "published_at": "Thu, 24 Dec 2026 18:40:47 GMT",
@@ -831,20 +831,20 @@
           "tags": []
         },
         {
-          "title_original": "As Russia chokes Ukraine's grain exports, Kyiv searches for new routes to world markets",
-          "title_ja": "ロシアがウクライナの穀物輸出を妨害する中、キエフは世界市場への新たなルートを模索",
-          "source_name": "Washington Times",
-          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmNoRmFCRkliN2owY0Y5UEdYT3JibWNSUzdiLVJVcTNUa0tkZVBoaVVhcUdsLTMzaHlBaFh3VXZKS0xDWWJya2x3UlVqRXlMbjh2c3lWbUJ6Uy1Ob1J1TGxBc0hHczN5dngwTGNqN2xKRnhDQ0NaYmhoODd0N3pBV2NVd1JVVUx0djR5ZV9uTDE1ZUR1S20xM1lWREljSjYwc05FYXRnQXlhWjBSN0p6dnFPbkFiSWll?oc=5",
-          "published_at": "Thu, 24 Dec 2026 15:38:00 GMT",
+          "title_original": "Russian Oil Exports by Arctic Route Jump Amid World Freight Crisis, Data Shows",
+          "title_ja": "世界貨物危機の中で北極ルートによるロシア石油輸出が急増、データが示す",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGliTEFnUU5XbE1MOFk1blQ4QjUwQW9WcVdtUWQwN1dSTkNZMVdkYklLYTNYakUxdFk5OVdfeDFLMkh3eWJtaHQ1U1o2RXUyQkdDTHp5dE1DMV9NcGFwNUVxUEFZc2pVYnZsMzVoaXJCNHdLWVZ1N2ktRl9EanUxbFlSZ09lbXBRRTJFWHRCZHdlbGs1VXo3Y0dfSGlPWkJsQ1F0MUNpakRUdS1Y?oc=5",
+          "published_at": "Fri, 25 Dec 2026 08:28:21 GMT",
           "lang": "en",
           "tags": []
         },
         {
-          "title_original": "Bosphorus Strait reopens after damaged BARRA cargo ship completes transit",
-          "title_ja": "損傷したBARRA貨物船が通過を完了し、ボスポラス海峡が再開",
-          "source_name": "Türkiye Today",
-          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLV9mSVdTdzhVT3lsRm9tVThscGlMNm1yUzZjOHllUGxpVFI0RWxQZ3JNNm0weWZ1cVczODI1RFdiek5hLXZXeklhZHh4Y3RpRkxXS0x2X21oOWZka0lNR29QcXp5cG83NUV4LU1xRHNOMVZzVGxDTTV2R1dBb3U5YXdxVTVBNzNGaktiV2hUcjJSS3IyelpraW5jRWdFNXozeFIzWDlkc3hTd0NkcnNIMlRrQTNBVHo4?oc=5",
-          "published_at": "Fri, 25 Dec 2026 18:32:06 GMT",
+          "title_original": "Putin, Erdogan To Discuss Stalled Ukraine Grain Deal Amid Rising Food Prices",
+          "title_ja": "プーチン大統領とエルドアン大統領、食料価格高騰で行き詰まっているウクライナ穀物協定について協議へ",
+          "source_name": "The Media Line",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJFOUpxYXBWT3VPMWFxcGF1SmFOclQtTVp5X1NsUHlpRUpQLTZMdWFSVUVyV3ZrZUtoWXZ2al9HWk1WMEVFeUNxV2k3OU9GX3d3TTl6X3JzZ3BJY016ZmM4RDNaZHJjZEJ2czFzS1FQcnZIRk45VEpqZjYzdWhMN25qd3NwSkVpeTN2b2RHUFJnWUwxTUZFMkFfdjJSanhaTkdKYzI1aUc5M3ZvQkc4cmRuNA?oc=5",
+          "published_at": "Wed, 23 Dec 2026 22:39:49 GMT",
           "lang": "en",
           "tags": []
         }
@@ -909,7 +909,7 @@
         },
         {
           "title_original": "Chile charges Anglo American execs over copper mine spill",
-          "title_ja": "チリ、銅鉱山流出で英系アメリカ人幹部らを告発",
+          "title_ja": "チリ、銅鉱山流出で英系アメリカ人幹部らを告訴",
           "source_name": "AFP.com",
           "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOWpIclNBcG9LcXNmcnRLNUZuZWhwSFp2NW0wVlpFemY0cVpuSTF4UXhtZXZMUWpyTHIxcmhaYlZUWW12a2pEVVRXcDFDZFNvTjNXNTJtZlhlUWd6ZWNsOWxpWnhLWU9kZVVMbDdHbXVicXZFQjB1anZxdzJSVmk0enpJVVdPNkk?oc=5",
           "published_at": "Tue, 22 Dec 2026 23:04:57 GMT",
