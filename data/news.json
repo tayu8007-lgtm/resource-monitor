@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:39:08.059640+00:00",
+  "updated_at": "2026-12-25T15:34:47.111218+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -36,11 +36,11 @@
           "tags": []
         },
         {
-          "title_original": "【法学部】生駒山上遊園地の飛行塔からたどる戦争の記憶 法学部の末吉洋文教授が生駒市図書館の公開講座で講演しました。",
-          "title_ja": "【法学部】生駒山上遊園地の飛行塔からたどる戦争の記憶 法学部の末吉洋文教授が生駒市図書館の公開講座で講演しました。",
-          "source_name": "帝塚山大学",
-          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uYUg3RUFjNHdCa1dBOVBoYTdVSzhjNWR0VmxVc0dMSkdNMEdJZzNvbjFlamVjNE1WMUpUaUYwTGR0Z0NyYjFkVFFKX0pxY25uamJzQXFBTVc?oc=5",
-          "published_at": "Fri, 25 Dec 2026 02:15:36 GMT",
+          "title_original": "「静かなクリスマス」は一筋の希望、それでも停戦持続は信じられず 攻撃止んだウクライナ(1/2)",
+          "title_ja": "「静かなクリスマス」は一筋の希望、それでも停戦持続は信じられず 攻撃止んだウクライナ(1/2)",
+          "source_name": "CNN.co.jp",
+          "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKMWZ4YlNVX0xVbERxNlJyd0VYVnJ2aEpZTzZjZVhOZGNON0tLYnBJMGlkMklCa2JZYlVBQ1dXMVdFeG1EYWRLQ0h3OXVkZ2Nqck5j?oc=5",
+          "published_at": "Fri, 25 Dec 2026 01:43:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -133,15 +133,13 @@
           ]
         },
         {
-          "title_original": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "title_ja": "米国によるAIチップ規制を受け、中国はレアアースの輸出禁止を検討していると報じられている",
-          "source_name": "The Guardian",
-          "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1JMRFhNaGpaYms4X1U3QndJejJLX05CaFlkQzFEcjB3LTRQMDJEYWFWaF9pckVVUm04RWNla2ozS001RVMxT3dVWWF1REs3R3lyd0hIdkpSQ1lXRWVHSjNnRmF3NlJWbW56a1IwUm5Ha2FTcTM4RUphQld6bVJ5c3AwUFA3WGhibkFMa1FfYk5yUQ?oc=5",
-          "published_at": "Wed, 23 Dec 2026 10:23:00 GMT",
+          "title_original": "Japan plans $2.3 billion rare earth push at remote Pacific island",
+          "title_ja": "日本は太平洋の離島で23億ドルのレアアース推進を計画",
+          "source_name": "朝日新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZNVhDQk5rdnlhTzE3MG53Qy1fVUhtOUFpc3lBdWhMOWJNTWdLT3VzekEwZ281bEgyWFlrQVM3LTA2TVJyUDBGWVNuZ1FNa0VXbTM5WDBn?oc=5",
+          "published_at": "Fri, 25 Dec 2026 03:35:00 GMT",
           "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
+          "tags": []
         }
       ]
     },
@@ -194,6 +192,15 @@
           "tags": []
         },
         {
+          "title_original": "Poland Prepares 51st Military Aid Package for Ukraine With Air Defense in Focus",
+          "title_ja": "ポーランド、防空に焦点を当てたウクライナへの第51次軍事援助パッケージを準備",
+          "source_name": "UNITED24 Media",
+          "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVTdWV3JIazUyZEpndG1mODBIcEFlTUJoZm5KX004a09WY0RfYjZiNUpyZUJ6bFdjdmExajV5LXBNYW5xM3ZjUXdCQVpRV0MweG43N2RVc2hUTTQyUER6SndwUlhHWXpiUWQ2OVRBUHg4Z0pxTEY4TVpjZU11YXBlMDBpVmZqaEdYbFlweXpoeG5XSzIwU21QWDBwQ0xiR3NQWklaeHE3ZU00VmQtNEdWa1YyZmMzMGpseXE2YzZheXhPSTdV?oc=5",
+          "published_at": "Fri, 25 Dec 2026 10:32:16 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Russia strikes power plant in Ukraine after Trump announces energy ceasefire - ABC News",
           "title_ja": "トランプ大統領がエネルギー停戦発表後、ロシアがウクライナの発電所を攻撃 - ABCニュース",
           "source_name": "ABC News - Breaking News, Latest News and Videos",
@@ -203,15 +210,6 @@
           "tags": [
             "インフラ"
           ]
-        },
-        {
-          "title_original": "Cheaper gas for Europe or more money for Russia's war? Ukrainian energy expert weighs Trump envoy Jared Kushner's plan to restart transit through Ukraine",
-          "title_ja": "ヨーロッパのためのより安いガス、それともロシアの戦争のためのより多くのお金ですか？ウクライナのエネルギー専門家、ウクライナ経由の交通再開を目指すトランプ特使ジャレッド・クシュナー氏の計画を検討",
-          "source_name": "Euromaidan Press",
-          "source_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQUGdpX1lmT3ExdEZwbXdVajVLalNVeHFQVVA2dTdtUnJkZXRMazF2VTNhelhsRF9rSERfVXZCRm9ySnAtTk9xclJJSVR5TlAwWHAwdjFxRUoyTzdMMWFwMU9VelVjRk5mZ3g2M3lzTlFvOWhDZmI3d2FXSnMydlVqdHhSSVFxc09pRkxRM1ZHYi1WQjkxeUJsYWNWYlNQM0ZyTk1PWlpOQXhQOFFNVVVfZHFkNzZiUVBwUWI1NGxsNUNmUF92eTB0MUpuYWFmLWMySl9EYU55ZmlyUER1c1h2ak1yVS1YYkxMbHE3SFlOaHJuTWROMTl1SkdVOWg3Y09zaF9nQXdlOVlFUzFTLUd4Q2xkYXhUT0tEd0E?oc=5",
-          "published_at": "Wed, 23 Dec 2026 16:49:57 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -255,6 +253,17 @@
           "tags": []
         },
         {
+          "title_original": "Middle East LNG Industry Remains Hostage of Iran War: Bousso",
+          "title_ja": "中東のLNG産業はイラン戦争の人質のまま：ブッソ",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3IwT2k1SnNjVVd5NkI0RWMwQXIyVE1EUnRRdlNSd3JVUXN2OXpnWHAwLTRZVjh1cjdpbmdYRm9hdXQzWFlrb0JtQXNoWXRuVXFYODk2SDJpblNFV3hNNlBBb2tYZ1hQSW44VnNvZXVPYy1mUmZxb3NOb1JiNV9WYV9kS0s1azMtd3hKUFdZa2Q1c0Mw?oc=5",
+          "published_at": "Thu, 24 Dec 2026 11:01:55 GMT",
+          "lang": "en",
+          "tags": [
+            "インフラ"
+          ]
+        },
+        {
           "title_original": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
           "title_ja": "中東の輸出再開に伴い、原油価格は2027年に下落するとウォール街の銀行が予測",
           "source_name": "Financial Times",
@@ -271,15 +280,6 @@
           "source_name": "Ynetnews",
           "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rMUc2eGMtZWgxaGFhMmtTSm9Ld1NNZ2dQVkNoRTEyQVNrNzNZd2trQkRGbXhyZkVPOHRVQ1hvbmJEM1FQNHVxeWFhdEhuamkzOU1IbzVzanZQQmozaFBHY2pSM0dWVnhsZVl2VnIwaW0?oc=5",
           "published_at": "Thu, 24 Dec 2026 21:30:11 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Oil prices up more than 3% on escalating Middle East attacks",
-          "title_ja": "中東攻撃の激化で原油価格が3％以上上昇",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-          "published_at": "Tue, 22 Dec 2026 16:16:18 GMT",
           "lang": "en",
           "tags": []
         }
@@ -470,20 +470,20 @@
           "tags": []
         },
         {
-          "title_original": "China has no rights over waters east of Taiwan: CGA",
-          "title_ja": "中国には台湾東方海域に対する権利はない：CGA",
-          "source_name": "Taipei Times",
-          "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yYWFKLUJPSm1sU05wMXBPUzlrNmdtVFZLRVVHVHcxeUhBRktPZWIxSUN1NUE1Sy1iZXhNTDFNS3Q0ajdJbkRZSndHczhfRGlXZWM0ckR1XzlWTmcwcGI0Mjl4Vi1FR1BrVEVxbGhfMVpqZmdxMVhsQg?oc=5",
-          "published_at": "Thu, 24 Dec 2026 16:00:00 GMT",
+          "title_original": "China shows no sign of easing military pressure on Taiwan: Minister",
+          "title_ja": "中国は台湾への軍事的圧力を緩める気配なし：大臣",
+          "source_name": "Focus Taiwan",
+          "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83RnRsWnJlMVNXOHlkNjBhdVRSOHdvaU1rX1dOeEM4NlFhSmdHZkFPb3p2TUhlWEhLWDhCcWlOeGhsYXNlMktGX3NuM05GS1k0c1R0ZE45Yw?oc=5",
+          "published_at": "Thu, 24 Dec 2026 10:04:00 GMT",
           "lang": "en",
           "tags": []
         },
         {
-          "title_original": "China has sent 23 military aircraft and 11 ships to the Taiwan Strait",
-          "title_ja": "中国、軍用機23機と船舶11機を台湾海峡に派遣",
-          "source_name": "Agenzia Nova",
-          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3lqQU9tcVgxbngwWkhpZXcyTVdBYUgzaTlJck53SXJRQXI3OVl6NWl2eVVEX2QwbE9kWGJoOEIwTjBlcC1PRHdvZ19OTG5xeGYzT25kZ3E5UjhSR0R0Q0QtM3ZRWHBqNFRwRWhyWWlTUkMyNnp0aUEyMS1oNzAyMVNtcng2YjFaVEg0RXUySnE1TUtWYmJPc1Y2dGw5YzFfQlE1TjhOajg2dw?oc=5",
-          "published_at": "Thu, 24 Dec 2026 03:52:53 GMT",
+          "title_original": "Taiwan conflict: What is the US ‘Hellscape’ strategy that China fears?",
+          "title_ja": "台湾紛争：中国が恐れる米国の「地獄絵図」戦略とは？",
+          "source_name": "Open Magazine",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFhSeXVyRG9paEMzUXBVUnNyUHVsLWwycDFPeXZBTjhNUVRnR2NaMmhNQWFzOUNtT2F5d2xud0JLNzZzSnE2dGdXNmRYSUtCN3FCeW15dmE3eDllMFFfOFUtNFMwdEJlMHd4d3JEOFR0M2NHSG1VSG5mT0ZpRHVFNWlCMEpxeFZmRWV0ZWNJYWYtWFo0eXAwamo0VjhJWnk3U1E?oc=5",
+          "published_at": "Wed, 23 Dec 2026 02:59:27 GMT",
           "lang": "en",
           "tags": []
         }
@@ -610,6 +610,15 @@
           "tags": []
         },
         {
+          "title_original": "Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say",
+          "title_ja": "フーシ派封鎖後、紅海の戦争保険コストが上昇、関係者が語る",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5",
+          "published_at": "Thu, 24 Dec 2026 15:47:28 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
           "title_ja": "自国の巨大なガス貯蔵庫に座っているカタールはアメリカから購入している",
           "source_name": "The New York Times",
@@ -617,17 +626,6 @@
           "published_at": "Fri, 25 Dec 2026 10:00:50 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "Why Iranian, Houthi Threats to Red Sea Shipping Matter More For Oil Now",
-          "title_ja": "なぜイランとフーシ派が紅海輸送を脅迫するのか、今石油の方が重要なのか",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTGNHYmwzU1Zza21sWTB4UGFjZzFDUEpSYU0zLW5ZUWtHX25QTFZLZ3ZUZzVwM2M3YmJ6X3JOdWZMRVN6cHJBRUNiRWwwU0RwQW11UlFwWmc5UWhjS0xPMnl0NktMeWw2T1pFRTVDZTZEQlJtZktydFE0QUJzSG5tdWRRdVVNOE84eUJZeXlNdFFrR1B6T0xiVU9tQnJWVHV0ZW80?oc=5",
-          "published_at": "Tue, 22 Dec 2026 19:08:55 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
         }
       ]
     },
@@ -831,20 +829,20 @@
           "tags": []
         },
         {
-          "title_original": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
-          "title_ja": "黒海の貨物船に対するロシアの攻撃の波で貿易危機が激化",
-          "source_name": "FreightWaves",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaDVvOTl5WnU2TGttRmlfQmRFRndSb2F3QkZJS0MyNmUwVHBKQjlpdVQzdUlIZ211NEgtVjhscnp1Y09kWjRKSlNpbC1KYVgySUc4NHhLWklibW1zQ3hlYlQ4ZWwyeG5MSlJ1WjYza3VGS0lmRFpleUJjSnQta2JlVjljVDBsY19zSWlrdmY0bm8xdXJTdk1LOHZ5UUZtRUduTWMxNUhoYw?oc=5",
-          "published_at": "Tue, 22 Dec 2026 18:30:28 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Putin, Erdogan To Discuss Stalled Ukraine Grain Deal Amid Rising Food Prices",
           "title_ja": "プーチン大統領とエルドアン大統領、食料価格高騰で行き詰まっているウクライナ穀物協定について協議へ",
           "source_name": "The Media Line",
           "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJFOUpxYXBWT3VPMWFxcGF1SmFOclQtTVp5X1NsUHlpRUpQLTZMdWFSVUVyV3ZrZUtoWXZ2al9HWk1WMEVFeUNxV2k3OU9GX3d3TTl6X3JzZ3BJY016ZmM4RDNaZHJjZEJ2czFzS1FQcnZIRk45VEpqZjYzdWhMN25qd3NwSkVpeTN2b2RHUFJnWUwxTUZFMkFfdjJSanhaTkdKYzI1aUc5M3ZvQkc4cmRuNA?oc=5",
           "published_at": "Wed, 23 Dec 2026 22:39:49 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+          "title_ja": "黒海の貨物船に対するロシアの攻撃の波で貿易危機が激化",
+          "source_name": "FreightWaves",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaDVvOTl5WnU2TGttRmlfQmRFRndSb2F3QkZJS0MyNmUwVHBKQjlpdVQzdUlIZ211NEgtVjhscnp1Y09kWjRKSlNpbC1KYVgySUc4NHhLWklibW1zQ3hlYlQ4ZWwyeG5MSlJ1WjYza3VGS0lmRFpleUJjSnQta2JlVjljVDBsY19zSWlrdmY0bm8xdXJTdk1LOHZ5UUZtRUduTWMxNUhoYw?oc=5",
+          "published_at": "Tue, 22 Dec 2026 18:30:28 GMT",
           "lang": "en",
           "tags": []
         }
@@ -863,11 +861,11 @@
           "tags": []
         },
         {
-          "title_original": "銅はチリ鉱山停止とドル安で小幅高",
-          "title_ja": "銅はチリ鉱山停止とドル安で小幅高",
+          "title_original": "チリ鉱山停止とドル安で銅高",
+          "title_ja": "チリ鉱山停止とドル安で銅高",
           "source_name": "TradingView",
-          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CbmVScE5jNEtJd282ckxSY3FPNnpsUEZnYVVlaFBZbXdVRTkxWjlTT3NaZWpOSTRycmRRQVZsV1Y3T0NsczJjSVgwNWYzc0RISEJHMUkxRmFQVmpVN2t2WDNpUEVEZ1ktNDdDVFlEdGk3WEN4U0N3?oc=5",
-          "published_at": "Mon, 21 Dec 2026 17:13:25 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96eTZLaGtQV1pPc0t5c3NhSTNtRGdHaW4tLVZfbzcybG81U0xWLWlfb1QwSldQVXBTU3VlZ2xvUlI4dzBMTlY0MktvV2oxc2hVaWlMbG1iTG9qRm5Ob2wxSGFEajZvd2RiTWV6d25pdWQ3VklVTEVN?oc=5",
+          "published_at": "Mon, 21 Dec 2026 15:38:21 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -881,11 +879,11 @@
           "tags": []
         },
         {
-          "title_original": "チリ、新たな流出を受けアングロ・アメリカンのロス・ブロンセス銅鉱山に10日間の操業停止命令",
-          "title_ja": "チリ、新たな流出を受けアングロ・アメリカンのロス・ブロンセス銅鉱山に10日間の操業停止命令",
-          "source_name": "BigGo ファイナンス",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZZmxVSVdqWnhpM0tXYk1Edk9hZE5IcjYyZFNHdG9ndzFqTnhaN1FtS1RfQUxlRVZlbWd5Nmx4U1hvdkQwb205Z3JfbHk0LWdEamxBT0JSX0QtOXFzc3JJZHlWNjhnSDROZS0wS2w3T2JMbjlM?oc=5",
-          "published_at": "Tue, 22 Dec 2026 14:18:50 GMT",
+          "title_original": "首相、鉱物資源の調達多角化でペルー・チリと首脳会談 銅やリチウム",
+          "title_ja": "首相、鉱物資源の調達多角化でペルー・チリと首脳会談 銅やリチウム",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWWXNiVXpaYnAzWThuTHZWTENtWkkxV3B2dWt2OVRRckNsMGpDQnlqT252dkZmclFsNEpEX0J5RjdiMkJjSUlTZktoY3RIUHgzb3FDZjN3SDl5cjdSbjk1R2FDTEhhXzhvaTRDUQ?oc=5",
+          "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -986,11 +984,11 @@
           ]
         },
         {
-          "title_original": "China Considers Rare Earth Export Ban As Trump Declines To Commit To Signing AI Chip Restrictions",
-          "title_ja": "トランプ大統領がAIチップ規制への署名を拒否したため、中国はレアアースの輸出禁止を検討",
-          "source_name": "Forbes",
-          "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQkl3OWN3S3lDeEdqVkp2ZnU5YmUxdEUwY0QxWjhucmNEVHlDMnJpREJHNWMxVnpNTzZlaVlKclN6SFNNRE9Xc3RKSmJRajNFSFBvRlo0NENWWnlfTHpuWWI1aVhSRU8tdnZLRUEyRnF1WGJHNnM2ME1oOEJvZlBsaWFqYVltRFcxS2dHNFdSSllIVEk2LXU5eHNFalNzUXFEZU1OLU92ZjdJeWZaaUhpMmFfZ01PZnZ0WTRCbGJBaU5DTTVfV1NvQnlqYzItMUVfS05IQUFiQUE4MG1k?oc=5",
-          "published_at": "Wed, 23 Dec 2026 10:45:57 GMT",
+          "title_original": "Rare Earth Stocks Rise As Trump Says He'll Sign Export Control Bill",
+          "title_ja": "トランプ大統領が輸出規制法案に署名すると表明、レアアース株が上昇",
+          "source_name": "Investor's Business Daily",
+          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzh0T0VhOGRESG1IRW9BeVRLTjVtUEYzTEdhQTRwYXNtaFRrMXBwX1ZCaV9WWHJ0dkwwcmd3SW15ZW14SXFLbFlkRWFTVFBmOTdrSUxCTU1MOEN3d2lrTHJTV3Z6MFRWNG40RE4wVnN2SHlhcFlxakxuZGxDQldwdlVQRENHN2Y5UFU0NjQ4LVVGS1RqTWdWMm8xZHFQVHBxZ0VELWdGVnl2Zy1RaGc?oc=5",
+          "published_at": "Thu, 24 Dec 2026 19:56:00 GMT",
           "lang": "en",
           "tags": [
             "規制・制裁"
@@ -1042,7 +1040,16 @@
           "title_ja": "ニュースダイジェスト: カザフスタンの貿易、エネルギー、国際パートナーシップに関する海外メディア",
           "source_name": "The Astana Times",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmJjekFzTEIxd2Y3bzdEYk56ZXVfY0U4MTlZbkdFT2UxZS1MY0VBX08zOUpON2RzeHBZNmw1SmdKVVpiSk50QlNrX2JhVDctN3l3dW9PZ004S3NiYlh6ZmhqTUxoa3ZoMmpUNWRKTEhpakRGTUVxQ19rb2pEekZjS2RBLU9wNWU4SUVBWGc2RU5JS2VrZlpHV2hidHFYTWpRRFcwV3pHT3VabGN2Tmt5SnZmbXQwZVZC?oc=5",
-          "published_at": "Fri, 25 Dec 2026 11:03:45 GMT",
+          "published_at": "Fri, 25 Dec 2026 11:05:55 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Kazakhstan's oil exports to Germany fall 33.4% in Jan-Oct 2026",
+          "title_ja": "カザフスタンの対ドイツ石油輸出、2026年1～10月に33.4％減少",
+          "source_name": "Trend News Agency",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NUjRFUHUweE1MNnlDNFhMalJiekVTWXNwbHkyR0lOSW41SVRZcHhZaUJvYVN1TUh4SnlHTGVqUUhxeEZxbjYtMHJiU1FXcEFfUUlCbmcxd0stVEtYbTFJ?oc=5",
+          "published_at": "Fri, 25 Dec 2026 15:21:00 GMT",
           "lang": "en",
           "tags": []
         },
@@ -1056,15 +1063,6 @@
           "tags": [
             "インフラ"
           ]
-        },
-        {
-          "title_original": "Kazakhstan raises oil export revenue from Switzerland by 18% in Jan-Oct 2026",
-          "title_ja": "カザフスタン、2026年1～10月にスイスからの石油輸出収入を18％増加",
-          "source_name": "Trend News Agency",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1waU5kbEljamIwV1F1eXJBWFU5ZjJBMTRjWmp1RVZJNHQxc3NvQUJRTWdJTTlOY1ZtckxUV1hnU2dfLXZZZzhldjhyZmlkUlJZYkRMTmpEbjQya3dqcEZj?oc=5",
-          "published_at": "Fri, 25 Dec 2026 06:42:17 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     }
