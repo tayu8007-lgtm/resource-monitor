@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:58:54.070415+00:00",
+  "updated_at": "2026-12-25T08:51:06.037777+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -77,20 +77,20 @@
       "label": "世界の資源・供給網",
       "items": [
         {
-          "title_original": "南鳥島レアアース開発に5年で3700億円 首相肝いりで計画前倒し（朝日新聞）",
-          "title_ja": "南鳥島レアアース開発に5年で3700億円 首相肝いりで計画前倒し（朝日新聞）",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Za3o1UkxpbExYZkhtM3hjb1ROWnozcThnZFRvUTVLT1Q1YmM3R1lsVlBwMmJVOXlYTFdyMFVSajI4TjMxdWlXSHVKNmtZOVhZQVRLOVBhaGRkRDl1c0Fyc21DZGpTaGQ5azVldnkwRmlUN2VBSEtSa1hTV0F3R2c?oc=5",
-          "published_at": "Fri, 25 Dec 2026 01:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "南鳥島レアアース開発、次期5年計画に3702億円 31年商用生産へ",
           "title_ja": "南鳥島レアアース開発、次期5年計画に3702億円 31年商用生産へ",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLWNtQlNoc2NISDI0Y016c2Y5clFLZ0FKWDZDVVowLW96M3cxTGVXcWZLZEgtNXhKaHFJUk5rMmd6X2JCRUNrUkxFT2ZSS0ZLa2owRmd1Nk5iODIzNGtvU21JbGNwcXJ4aGxBUEdzSzlucVk2NHIyWkdreE9yejRqZ3FEb1k3S280cUpOa2dR?oc=5",
           "published_at": "Fri, 25 Dec 2026 00:36:56 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "南鳥島レアアース開発に5年で3700億円 首相肝いりで計画前倒し",
+          "title_ja": "南鳥島レアアース開発に5年で3700億円 首相肝いりで計画前倒し",
+          "source_name": "朝日新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LcjM5eTZVamx6NnVBYkdtYmFLdlhIVTdCV2Y2SVlsUU80Y1F4bkNjMHU0X3BodXRLbkxqcXBiQ1dVTlluX0VUYTdqYzhyT2d4REFKVjAwc2VvUUcwQW5TRTBJTnE5T3M?oc=5",
+          "published_at": "Fri, 25 Dec 2026 01:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -160,20 +160,20 @@
           "tags": []
         },
         {
-          "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月25日の動き）",
-          "title_ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月25日の動き）",
-          "source_name": "NHKニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JUldab0NtT054OUNuZk5iejdDME5OQjB0Q2s1RmRxZGVTRDBlRVBiUjZZbVFla1NBaS1Va3VSdElqcHJzWFlYaW9jd3NHVG9UaUxVNmcyTDJnNDZEMnRN?oc=5",
-          "published_at": "Fri, 25 Dec 2026 05:26:11 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "ウクライナのエネルギー供給支援 日本40億円供与 ロシアのインフラ攻撃で停電頻発",
           "title_ja": "ウクライナのエネルギー供給支援 日本40億円供与 ロシアのインフラ攻撃で停電頻発",
           "source_name": "産経ニュース",
           "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mZXZOM2dxRHh2TzhBN2Q3N3BVN0F3TjA1ekx1VS1vSGY1bnZabUR1TW9PQ3pwRkZHSDVmUE9nZmxCaXJERG1CTjZBcC1QYzFzYktheWFZamxQbG9IYVJJbWNjeW4zNTd5VFk3WkIyNkdlak10NVE?oc=5",
           "published_at": "Thu, 24 Dec 2026 22:43:04 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月25日の動き）",
+          "title_ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月25日の動き）",
+          "source_name": "NHKニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JUldab0NtT054OUNuZk5iejdDME5OQjB0Q2s1RmRxZGVTRDBlRVBiUjZZbVFla1NBaS1Va3VSdElqcHJzWFlYaW9jd3NHVG9UaUxVNmcyTDJnNDZEMnRN?oc=5",
+          "published_at": "Fri, 25 Dec 2026 05:26:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -248,11 +248,11 @@
           "tags": []
         },
         {
-          "title_original": "ネタニヤフ前首相なき中東は？…勢力均衡崩壊の中、低強度紛争の砲声が続く（ハンギョレ新聞）",
-          "title_ja": "ネタニヤフ前首相なき中東は？…勢力均衡崩壊の中、低強度紛争の砲声が続く（ハンギョレ新聞）",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1d1BTQWhySlE4aGdKN0dxLXFLcWo4dFk5aDFtbnRBNHhSbzBqNXdza3B6TmgyYUdZSDI0ZU00aS1ST1NRbFl1dUxRRk9MeWNnT1lIZTZKOWlWNHdMQ296aFdvQ3hFeVZyS1pLb0c0ci1qXzVBNk1jUmNMZ1pxRkE?oc=5",
-          "published_at": "Fri, 25 Dec 2026 00:29:18 GMT",
+          "title_original": "ウォール街「来年のブレント原油は70ドル台に回帰」…ただし軽油・航空燃料はさらに上昇",
+          "title_ja": "ウォール街「来年のブレント原油は70ドル台に回帰」…ただし軽油・航空燃料はさらに上昇",
+          "source_name": "BigGo ファイナンス",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sU1FmbGVTXzFSY0pmM1FMSW5Wc0ZhdEg2TFpDck0zWGhWOENYUFNoUmxjUm1uQkphYWMzYnNBa0F2MUd6WXgwVzY4V3V4TzRDU2otc0ZBU1FxbV85M3V2N0xiWkF6alVTVk5wbjJ3Y2cya1VS?oc=5",
+          "published_at": "Fri, 25 Dec 2026 07:25:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -408,7 +408,7 @@
           "title_ja": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
           "source_name": "Al Jazeera",
           "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmY3MzdLLVJzeWJrVmVTSWs1Z3hwTUhMTXJqYy1rSGFzalNyTUZzSHhlY3lscTJIQkhhY0E0VXBQQUdTbTNKQk5jdG4tSjZWcEFqY09kU1NOWHhUUUhNNHVmd1puclpkVFBEelNLMTBjU3RVWUVuT2F5WDVoMVpIVzd3cEVDdm5NckpoUVl3ZDNoTnp3MGRYOWFQdWpTZW9BNTg5SGRRN19VU29MMnpma1JqNNIBuAFBVV95cUxQcjJZZnB0N1N6NDd3UjFOUnliTDBCZTZvUS14SG14Z00yYUgxRVBNaG84eXhGYTlCbFhJVEc2WW9JVEZDNmhkSk1SU0F3WGZnWTd3ZzR2TU1DR0lXYjBUdm9pYnl6b1VqQWVsNVBQUVNHR2pTQW9LNUQ4R2w4YVdiNG9FZjlka0g5RjVvRjRFVnFuRXJiLWl4UVRrdjlaZ0w1Ukx3RWN6ZWZvTS1RVW5nTm9rVng4N29N?oc=5",
-          "published_at": "Fri, 25 Dec 2026 03:34:19 GMT",
+          "published_at": "Fri, 25 Dec 2026 05:24:50 GMT",
           "lang": "en",
           "tags": []
         },
@@ -481,11 +481,11 @@
           "tags": []
         },
         {
-          "title_original": "China shows no sign of easing military pressure on Taiwan: Minister",
-          "title_ja": "China shows no sign of easing military pressure on Taiwan: Minister",
-          "source_name": "Focus Taiwan",
-          "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83RnRsWnJlMVNXOHlkNjBhdVRSOHdvaU1rX1dOeEM4NlFhSmdHZkFPb3p2TUhlWEhLWDhCcWlOeGhsYXNlMktGX3NuM05GS1k0c1R0ZE45Yw?oc=5",
-          "published_at": "Thu, 24 Dec 2026 10:04:00 GMT",
+          "title_original": "Keen Sword 27: China shadows biggest Japan–US military drills near Taiwan",
+          "title_ja": "Keen Sword 27: China shadows biggest Japan–US military drills near Taiwan",
+          "source_name": "DD News",
+          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWxWOTV1N3FjWTl5bmpMcmpTM2huRXpBUURsbF80dnhIaGk1RWVncWpvWnJFT3YwM21iWEpxTnNaRFo3Y3U5T2NsOFRVcEM5RllFaEt1aG1EUzVRNmpsbk5fY3RTY0NILUc0NVViYnVxd3N3bHB6OXR0Y0t1a0RfaWc5YXNWendaaXo0TzVBY3kwa0Q3ZnZTdF8ydGVIdWc?oc=5",
+          "published_at": "Thu, 24 Dec 2026 19:07:34 GMT",
           "lang": "en",
           "tags": []
         }
@@ -605,15 +605,13 @@
           "tags": []
         },
         {
-          "title_original": "Why Iranian, Houthi Threats to Red Sea Shipping Matter More For Oil Now",
-          "title_ja": "Why Iranian, Houthi Threats to Red Sea Shipping Matter More For Oil Now",
+          "title_original": "Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say",
+          "title_ja": "Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say",
           "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTGNHYmwzU1Zza21sWTB4UGFjZzFDUEpSYU0zLW5ZUWtHX25QTFZLZ3ZUZzVwM2M3YmJ6X3JOdWZMRVN6cHJBRUNiRWwwU0RwQW11UlFwWmc5UWhjS0xPMnl0NktMeWw2T1pFRTVDZTZEQlJtZktydFE0QUJzSG5tdWRRdVVNOE84eUJZeXlNdFFrR1B6T0xiVU9tQnJWVHV0ZW80?oc=5",
-          "published_at": "Tue, 22 Dec 2026 19:08:55 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5",
+          "published_at": "Thu, 24 Dec 2026 15:47:28 GMT",
           "lang": "en",
-          "tags": [
-            "海運"
-          ]
+          "tags": []
         },
         {
           "title_original": "A Three-Coalition Strategy to Restore Red Sea Security",
@@ -625,13 +623,15 @@
           "tags": []
         },
         {
-          "title_original": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-          "title_ja": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjMwenUwdjlxckc2UjRuUldjNFl4WTI4VjltX3ptVHg5QW9SN255X0VvR0pBdUU1OGVJVmg1XzF5bTlkSjF4RzVLU1VuN3M4aHhsRjVaTnVrLUlabUpraTIwTE9rU2YtVGoxT280UWI1eFpmLXJQVDRwNl91NW51TUswVmRiNmE4YVRXRkJRdFpldVc3czA2RkNNTFVnQWVObkJ6TGlyVjFTTFFvN25ZMXR30gG3AUFVX3lxTE1QT2RNVmNoN2Nnc0taTWRlVHBWV194MjFQRldOWHNUR1NUWnM1UnYxcGhjVGtpTlJxWWJzOWpJWHllV2htVk9PaXBtSWdGemgxXzR5cEV6SVF3SV85TmU5Yi0tODBmTTF3dlZNc1Fva1VFUV9qZ1c4SGotenQtSGNnTzhMYmdUX1ozNnlxaUdGTTFLcmMwb0F1MWVzTDFYVFdqUDBZN2lOZ01HdFNUQklvSl96UXQ1RQ?oc=5",
-          "published_at": "Thu, 24 Dec 2026 04:49:30 GMT",
+          "title_original": "Why Iranian, Houthi Threats to Red Sea Shipping Matter More For Oil Now",
+          "title_ja": "Why Iranian, Houthi Threats to Red Sea Shipping Matter More For Oil Now",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTGNHYmwzU1Zza21sWTB4UGFjZzFDUEpSYU0zLW5ZUWtHX25QTFZLZ3ZUZzVwM2M3YmJ6X3JOdWZMRVN6cHJBRUNiRWwwU0RwQW11UlFwWmc5UWhjS0xPMnl0NktMeWw2T1pFRTVDZTZEQlJtZktydFE0QUJzSG5tdWRRdVVNOE84eUJZeXlNdFFrR1B6T0xiVU9tQnJWVHV0ZW80?oc=5",
+          "published_at": "Tue, 22 Dec 2026 19:08:55 GMT",
           "lang": "en",
-          "tags": []
+          "tags": [
+            "海運"
+          ]
         }
       ]
     },
@@ -817,11 +817,11 @@
           "tags": []
         },
         {
-          "title_original": "黒海の貨物輸送混乱で世界供給逼迫、小麦が上昇",
-          "title_ja": "黒海の貨物輸送混乱で世界供給逼迫、小麦が上昇",
-          "source_name": "BigGo ファイナンス",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZllyWGVYVlhnalNfMVQ0RHVmNG1jZ2tkQTg0WWdFVUlqc3RBRWp6M0x2RmZrSEppNklNVE13cEpaN2psVkJyMFVzZmRqNTB6eHMyekhXV3dtVkVFREN4TE9hU211XzFycjNwOHVlYU1XVTRa?oc=5",
-          "published_at": "Sun, 29 Nov 2026 08:00:00 GMT",
+          "title_original": "【国際】FAO食料見通し2026下期、黒海混乱で小麦貿易8.6%減。植物油と砂糖は需給逼迫 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
+          "title_ja": "【国際】FAO食料見通し2026下期、黒海混乱で小麦貿易8.6%減。植物油と砂糖は需給逼迫 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
+          "source_name": "Sustainable Japan",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lRGd0VHJMZE53dHZ6YkVvdmVDM0pCcGxXNTQ1QkNsSXBvMXI0NHgxWndGYjFKWTlZUFd3b0duakxaanp1NTFTa1JJNjd3SXFjV1g1THVObEZuYUJ4ak50TXpHQllINlhrMEk3aG9DX3lQRzVyNWfSAXtBVV95cUxNX3dnSVRqckJta3dsTXNjRFJDTjlSd3ZMTjNjODMxaDBfeUZuRzRzeG9JRVdFU3JvdW5WTlh6UWx5azZMdHNpcV9pVGFCYWNZYVBWZG52NndJODMyTEtXTG5MbzVXYVVScFdQbGg2UXRxLWhzSUZNd2lsdkE?oc=5",
+          "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -844,16 +844,13 @@
           "tags": []
         },
         {
-          "title_original": "An abandoned tanker built to carry about 150,000 tons is stuck on the rocks less than 500 feet from shore on the Black Sea, its owners say they can't move it, and getting it off may mean cutting away the rock before five or more tugboats can pull it free",
-          "title_ja": "An abandoned tanker built to carry about 150,000 tons is stuck on the rocks less than 500 feet from shore on the Black Sea, its owners say they can't move it, and getting it off may mean cutting away the rock before five or more tugboats can pull it free",
-          "source_name": "Autonocion.com",
-          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQzhpMVVNOGd3dDlNdkpienFtcnhfeGxHQ0dvX3RFMHdiVFg0d19BQzN6cTlGV0xYZWI5eENEQk5GOHl3N2JMWG92N2xNWmJwSmlUcFRjLVFMdUFFZUF2b0FXZDhrTkZFeThIbDRrWl8wcUlTYWloTlVXa204Y3lJdm03Yw?oc=5",
-          "published_at": "Thu, 24 Dec 2026 16:00:00 GMT",
+          "title_original": "As Russia chokes Ukraine's grain exports, Kyiv searches for new routes to world markets",
+          "title_ja": "As Russia chokes Ukraine's grain exports, Kyiv searches for new routes to world markets",
+          "source_name": "Washington Times",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmNoRmFCRkliN2owY0Y5UEdYT3JibWNSUzdiLVJVcTNUa0tkZVBoaVVhcUdsLTMzaHlBaFh3VXZKS0xDWWJya2x3UlVqRXlMbjh2c3lWbUJ6Uy1Ob1J1TGxBc0hHczN5dngwTGNqN2xKRnhDQ0NaYmhoODd0N3pBV2NVd1JVVUx0djR5ZV9uTDE1ZUR1S20xM1lWREljSjYwc05FYXRnQXlhWjBSN0p6dnFPbkFiSWll?oc=5",
+          "published_at": "Thu, 24 Dec 2026 15:38:00 GMT",
           "lang": "en",
-          "tags": [
-            "規制・制裁",
-            "海運"
-          ]
+          "tags": []
         }
       ]
     },
@@ -1054,6 +1051,15 @@
           "tags": []
         },
         {
+          "title_original": "Kazakhstan’s oil and gas industry surpasses key targets in 2026",
+          "title_ja": "Kazakhstan’s oil and gas industry surpasses key targets in 2026",
+          "source_name": "Qazinform",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYWZHWEZYdWtVTHByQXRDYzZSZjV1Q1F6ODBfXzUzS25aRm01WU1oeEhDMllzNmVGY3Z0cUtRSXp1ZEpoU2dtREJSYk84WWpIa1hVMjI5MlBpa0ZTbUJoaTh3OUlPMWxfTU90cndVZTFpeXBNamIxVHU5R0tEYjJadTJIQkN3bG5OZU55RDZRckhKdlhEUmNOQ2xjNWjSAZwBQVVfeXFMT0RTZXB4bloxMnJ0OE9RSDJKTnNyUlBJOU1NRXR0UEZoRGUyZHBIVDN3cmhxT1hOcHFMUHU3Y3FFTnNNTDYwOW1EeWxpQ3JScXNNWEZGT19Na3B2X3hNdFZCVGVYYjlqZXRIZVpxQmpvYUtKR1c3Wks1dE9icWhvTVNFUVV6MzZCbTQzNkxrbU9HakNxbVpNY1lqdW9n?oc=5",
+          "published_at": "Thu, 24 Dec 2026 07:14:17 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "What the Baku–Supsa Oil Pipeline Could Offer Kazakhstan",
           "title_ja": "What the Baku–Supsa Oil Pipeline Could Offer Kazakhstan",
           "source_name": "The Times Of Central Asia",
@@ -1063,15 +1069,6 @@
           "tags": [
             "インフラ"
           ]
-        },
-        {
-          "title_original": "Kazakhstan’s oil and gas industry surpasses key targets in 2026",
-          "title_ja": "Kazakhstan’s oil and gas industry surpasses key targets in 2026",
-          "source_name": "Qazinform",
-          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYWZHWEZYdWtVTHByQXRDYzZSZjV1Q1F6ODBfXzUzS25aRm01WU1oeEhDMllzNmVGY3Z0cUtRSXp1ZEpoU2dtREJSYk84WWpIa1hVMjI5MlBpa0ZTbUJoaTh3OUlPMWxfTU90cndVZTFpeXBNamIxVHU5R0tEYjJadTJIQkN3bG5OZU55RDZRckhKdlhEUmNOQ2xjNWjSAZwBQVVfeXFMT0RTZXB4bloxMnJ0OE9RSDJKTnNyUlBJOU1NRXR0UEZoRGUyZHBIVDN3cmhxT1hOcHFMUHU3Y3FFTnNNTDYwOW1EeWxpQ3JScXNNWEZGT19Na3B2X3hNdFZCVGVYYjlqZXRIZVpxQmpvYUtKR1c3Wks1dE9icWhvTVNFUVV6MzZCbTQzNkxrbU9HakNxbVpNY1lqdW9n?oc=5",
-          "published_at": "Thu, 24 Dec 2026 07:14:17 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     }
