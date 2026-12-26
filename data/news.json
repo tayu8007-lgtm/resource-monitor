@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:49:33.445103+00:00",
+  "updated_at": "2026-12-26T02:38:35.032304+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -18,20 +18,11 @@
           "tags": []
         },
         {
-          "title_original": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
-          "title_ja": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
+          "title_original": "クリスマス停戦開始、ウクライナでは直前にロシアの攻撃で16人死亡",
+          "title_ja": "クリスマス停戦開始、ウクライナでは直前にロシアの攻撃で16人死亡",
           "source_name": "BBC",
-          "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hRG1GcmpKaXFlVVFSaC1OR3dwcWNPSzdDaEw1SmUtTjd1VHBicWc1QVpxWWY3cE9lTzdJMGJtS0w5RmtoNFpZV0RMeGlydUp3RGNuWlRFWm1XdTBGQ2k0atIBZkFVX3lxTE9TRzhIY2ZnQ1NoaldxX3MzUTNLTXBTNXRzaDNwbUtTcGQ5dVJoZXhhNUtMcHlFYXFkckxBemxiVk1qMXRTNlVkMXh0SVVqaTM3MG0yZGJ4ZndVb1ZyWEZjZW9LZ0dGUQ?oc=5",
-          "published_at": "Fri, 25 Dec 2026 02:13:18 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "教皇：人間の尊厳の否定に根差す戦争や暴力",
-          "title_ja": "教皇：人間の尊厳の否定に根差す戦争や暴力",
-          "source_name": "Vatican News",
-          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeVAtRHVEOFRuUml6SUljSm9weDMyWlNXcUNoT3hFcGE1WXd6eGxteFJRWGtZSkRJWC1UNmVpM0hxak9TTWw1WjVJTTZRbm1EZFhpU1MyZ1p6NHBvSGVDWjF2ZVdGMGNxZkJyUy1haEVIRVBxMnhYbGdFRXFTRks5UVhvMDhrRXFPMlAycUE2YVV4Wm5ZX3ROV2hIRWZhclE?oc=5",
-          "published_at": "Sat, 26 Dec 2026 00:21:40 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zX093ZGtXZ1RBSk5rcm9TTFBOdmtKUUsxM1VTTGxDb0s5QUktYmRucy1DX1o4THNVMDktQXZ3SlJOYXY4U3VGZXJzOVhIM042ZldRRzAwMmVtcmFuaEtmbtIBZkFVX3lxTFBmQXRSN3BRTno1OEVNUVJpUF9ORUpGYWlRVXRObXBlc19zb05iY0pubUxsQUJBbXNtakQzNFJ4Qk5lbXVQSlJPbVQyaDZDTmxub0FoNTR4aVBlNDB6TkNvQUlOVDdLZw?oc=5",
+          "published_at": "Thu, 24 Dec 2026 03:19:51 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -40,8 +31,26 @@
           "title_ja": "クリスマス停戦終了、キーウで直後にミサイル攻撃と市長",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZkpvOWpVQ2d3bXhrWlJfcVRKRXNCTHd0ZjN4OURyakdxU2VSaVk0bmRrVnJnUkpFWlBENE9XUmN0N3MzeG1oUHdGN3hZTVpBVFlidzNNbTZQUktweF9BMC01YjlfQWYycVgtcEZlSGtrcDgzTzdHNFltdTIxZGJhbXJRdXRkdw?oc=5",
-          "published_at": "Sat, 26 Dec 2026 01:24:57 GMT",
+          "published_at": "Sat, 26 Dec 2026 01:25:02 GMT",
           "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "一時停戦終了直後に爆発音 キーウ",
+          "title_ja": "一時停戦終了直後に爆発音 キーウ",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GTEZGVWVWbENlWURzQUNENWE3YXVIdG5LR2hCc0c0THM5VzN6U3Z1UHkxbUlyclI3ekZRbHJ5RkxidzBnMnhwanlxb2FrRU9s?oc=5",
+          "published_at": "Sat, 26 Dec 2026 01:55:44 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "War correspondent Sally Hayden examines acts of love amid conflict",
+          "title_ja": "従軍記者サリー・ヘイデンが紛争下での愛の行為を考察",
+          "source_name": "The World from PRX",
+          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVG1HalA2SG1MRUt5WnVRbm84WXZaWTRTdkJVSHkxRG55QUxHRHMtYWtYTjFoZ2tFOUQ3aU9mYnFUczcxMGdwYnJyS0ZNOWk1ak9lMnVJMTF5QlU4ak5qb29TR3VXUWI3SDFPdW5QR1FXTHhETno4a1lXMy0yVDBiVkI1S2taTEdsWWRaZEswVTFaZXE2eUJhel9jMEdkZVR2WVFrb0RDb3JUdnN1clE?oc=5",
+          "published_at": "Fri, 25 Dec 2026 21:52:52 GMT",
+          "lang": "en",
           "tags": []
         },
         {
@@ -61,21 +70,30 @@
           "published_at": "Thu, 24 Dec 2026 23:50:41 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "War correspondent Sally Hayden examines acts of love amid conflict",
-          "title_ja": "従軍記者サリー・ヘイデンが紛争下での愛の行為を考察",
-          "source_name": "The World from PRX",
-          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVG1HalA2SG1MRUt5WnVRbm84WXZaWTRTdkJVSHkxRG55QUxHRHMtYWtYTjFoZ2tFOUQ3aU9mYnFUczcxMGdwYnJyS0ZNOWk1ak9lMnVJMTF5QlU4ak5qb29TR3VXUWI3SDFPdW5QR1FXTHhETno4a1lXMy0yVDBiVkI1S2taTEdsWWRaZEswVTFaZXE2eUJhel9jMEdkZVR2WVFrb0RDb3JUdnN1clE?oc=5",
-          "published_at": "Fri, 25 Dec 2026 21:52:52 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
     "global_resources": {
       "label": "世界の資源・供給網",
       "items": [
+        {
+          "title_original": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
+          "title_ja": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
+          "source_name": "JBpress",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yelNvbkNsV2F1RVdEdk1TbDJLREZCVkd6LUtJV2Fya1BrbkU4ZEZNbkF1VU5QeGpIRktfZFNCaU5TZFZNbkdFeTVkY2pXdnRRa0EtaVhR?oc=5",
+          "published_at": "Fri, 25 Dec 2026 21:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "政府／南鳥島レアアース泥開発／31年度に商用生産可能な体制整備",
+          "title_ja": "政府／南鳥島レアアース泥開発／31年度に商用生産可能な体制整備",
+          "source_name": "ニッキンONLINE",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tbXJ2S1JrRXNIUGRUWk5sbUgxSEVWbzRycEtrdVNMb0daa19qWEdhY2Z2bUtfd2stLTZSLVItZC1SdFRSczVFV3JWZnExRGdrS1RkTG5R?oc=5",
+          "published_at": "Sat, 26 Dec 2026 02:10:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
         {
           "title_original": "中国、レアアース規制強化検討 米半導体規制に報復 | ロイター",
           "title_ja": "中国、レアアース規制強化検討 米半導体規制に報復 | ロイター",
@@ -86,31 +104,11 @@
           "tags": []
         },
         {
-          "title_original": "LNG船の国産回帰、27年度に4隻契約狙う",
-          "title_ja": "LNG船の国産回帰、27年度に4隻契約狙う",
-          "source_name": "LOGISTICS TODAY",
-          "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5VFZTTHo3SHZ1V3R6b241WklZNW9SS3lBazNJNF81STZydkV1WDc4R0xPZ2VwdmhjSGhlZ2lQc1A4VGhFdmpqblhR?oc=5",
-          "published_at": "Fri, 25 Dec 2026 22:18:45 GMT",
-          "lang": "ja",
-          "tags": [
-            "インフラ"
-          ]
-        },
-        {
           "title_original": "南鳥島レアアース開発など約4300億を投資 2031年度の商業利用を目指す（テレビ朝日系（ANN））",
           "title_ja": "南鳥島レアアース開発など約4300億を投資 2031年度の商業利用を目指す（テレビ朝日系（ANN））",
           "source_name": "Yahoo!ニュース",
           "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MSVFNSy1kaHFPUzh6RldfNkN3WkFsV0dZdERSN3BzWGNRczMyTWQySFF0aDlydkVQNGNXcVBDdmZvU21CNW1wSzBsUld2N3ZFRkpaSkNSeHhCc3VoZTBOd1hNSVppQ3lCYi1KOVBNOHktZmNwM3JlN1o1emUwZDQ?oc=5",
           "published_at": "Thu, 24 Dec 2026 12:38:45 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
-          "title_ja": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
-          "source_name": "JBpress",
-          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjJwVXhna0N6WnhWQWNleHVOTTRXNmMyUmhTY2lrTG4zSWRWa3NMVkJDT3VTNnlJcFBVYk1HbDBKdGhxejBhU2FFc01Hd182T3VUVktENnFGZjVhRm1fLUQwaHpCVDRLZVV2Z20zQmZPYjlveWFKWVU3TXJHYnUzVzg4RWVqeVBUUDZyeDViVExwaGtnNFh4NDlCWllYMkVTNFJTeGJyM1VGUVQyNWc?oc=5",
-          "published_at": "Fri, 25 Dec 2026 21:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -255,17 +253,6 @@
           "tags": []
         },
         {
-          "title_original": "Middle East LNG Industry Remains Hostage of Iran War: Bousso",
-          "title_ja": "中東のLNG産業はイラン戦争の人質のまま：ブッソ",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3IwT2k1SnNjVVd5NkI0RWMwQXIyVE1EUnRRdlNSd3JVUXN2OXpnWHAwLTRZVjh1cjdpbmdYRm9hdXQzWFlrb0JtQXNoWXRuVXFYODk2SDJpblNFV3hNNlBBb2tYZ1hQSW44VnNvZXVPYy1mUmZxb3NOb1JiNV9WYV9kS0s1azMtd3hKUFdZa2Q1c0Mw?oc=5",
-          "published_at": "Thu, 24 Dec 2026 11:01:55 GMT",
-          "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
-        },
-        {
           "title_original": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
           "title_ja": "中東の輸出再開に伴い、原油価格は2027年に下落するとウォール街の銀行が予測",
           "source_name": "Financial Times",
@@ -282,6 +269,15 @@
           "source_name": "Moomoo",
           "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGFEdUIxUU5Oejlwb3JzOU0zLXFlR1FiM1hVeVhBMUVwXy0wMmZySGFKbU9xVFAwZ0VBS3F5b01LR2NoSmlsejlaYnpGWF95VkVJUXl6aXhZbkNYVkhDSVBPNXgtejRWdzY1eGUxTjJlVHFPbnFmUHNWRlhmQy1ab1hkb053akNCWEt3bm1GSGpiRmZkZEhOcDdmT2htRzB5ZnkxaTF6c2Vad1dMdGc?oc=5",
           "published_at": "Wed, 23 Dec 2026 09:06:58 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Iran’s war is raising the cost of keeping the lights on across the Middle East",
+          "title_ja": "イランの戦争により、中東全域の明かりを灯し続けるコストが上昇している",
+          "source_name": "Ynetnews",
+          "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rMUc2eGMtZWgxaGFhMmtTSm9Ld1NNZ2dQVkNoRTEyQVNrNzNZd2trQkRGbXhyZkVPOHRVQ1hvbmJEM1FQNHVxeWFhdEhuamkzOU1IbzVzanZQQmozaFBHY2pSM0dWVnhsZVl2VnIwaW0?oc=5",
+          "published_at": "Thu, 24 Dec 2026 21:30:11 GMT",
           "lang": "en",
           "tags": []
         }
@@ -537,7 +533,7 @@
           "title_ja": "チャート: ホルムズ海峡を通じた国別の石油貿易 – Visual Capitalist",
           "source_name": "EnergyNow.com",
           "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-          "published_at": "Fri, 25 Dec 2026 09:00:30 GMT",
+          "published_at": "Fri, 25 Dec 2026 09:08:34 GMT",
           "lang": "en",
           "tags": []
         },
@@ -695,11 +691,11 @@
           "tags": []
         },
         {
-          "title_original": "Strait of Hormuz Latest News Update: Rubio Says War Not Close to Ending as Iran Tightens Grip on Key Waterway",
-          "title_ja": "ホルムズ海峡最新ニュース更新：イランが主要水路の支配を強める中、ルビオ氏は戦争終結に近づいていないと語る",
-          "source_name": "International Business Times Australia",
-          "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObFduV3pfMWVrc2kwdDFObGdDNTZOVGV6YU16bGZGNl9kMFdXYVd6NnE2Y2VNNVcteFU0OHRTTElKNnZxVkgtelpqNmNia0hfU3BMYTZwcjBsaWxzeG8zczg0dUhoWXRYamtNSnNyNFlFOWk3cjEyZ2hIVWNjd0JYVkZB?oc=5",
-          "published_at": "Wed, 23 Dec 2026 03:15:30 GMT",
+          "title_original": "Beijing's Expanding Influence In Myanmar Carries Wider Implications In Bay Of Bengal Region",
+          "title_ja": "ミャンマーにおける中国の影響力拡大はベンガル湾地域にも広範な影響を与える",
+          "source_name": "Mena FN",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2duTzBfS1hvSm43UGkzTXdEcHFtT1AwT0syNWc3NXctMzRTUlhITXNabWdxc2lCbXdEeHN5VU1kMjdKd0Y3WDlxSndIUGJ2R3lLdjZfdVNDZF95Y2kwQnJ2ekVUcUpzNmZCWFJxbkViakV6dnFfWGJNcGJLUXpyeWI5bllLa1FXaFNTemlMTWNVWHpZT2FhTzJQSGtOTmhYeWxVT21OR3pVcDYwbU1xNTY4bDFhYnQwWDVWdQ?oc=5",
+          "published_at": "Fri, 25 Dec 2026 16:00:19 GMT",
           "lang": "en",
           "tags": []
         }
@@ -846,11 +842,11 @@
           "tags": []
         },
         {
-          "title_original": "Putin, Erdogan To Discuss Stalled Ukraine Grain Deal Amid Rising Food Prices",
-          "title_ja": "プーチン大統領とエルドアン大統領、食料価格高騰で行き詰まっているウクライナ穀物協定について協議へ",
-          "source_name": "The Media Line",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJFOUpxYXBWT3VPMWFxcGF1SmFOclQtTVp5X1NsUHlpRUpQLTZMdWFSVUVyV3ZrZUtoWXZ2al9HWk1WMEVFeUNxV2k3OU9GX3d3TTl6X3JzZ3BJY016ZmM4RDNaZHJjZEJ2czFzS1FQcnZIRk45VEpqZjYzdWhMN25qd3NwSkVpeTN2b2RHUFJnWUwxTUZFMkFfdjJSanhaTkdKYzI1aUc5M3ZvQkc4cmRuNA?oc=5",
-          "published_at": "Wed, 23 Dec 2026 22:39:49 GMT",
+          "title_original": "As Russia chokes Ukraine's grain exports, Kyiv searches for new routes to world markets",
+          "title_ja": "ロシアがウクライナの穀物輸出を妨害する中、キエフは世界市場への新たなルートを模索",
+          "source_name": "Washington Times",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmNoRmFCRkliN2owY0Y5UEdYT3JibWNSUzdiLVJVcTNUa0tkZVBoaVVhcUdsLTMzaHlBaFh3VXZKS0xDWWJya2x3UlVqRXlMbjh2c3lWbUJ6Uy1Ob1J1TGxBc0hHczN5dngwTGNqN2xKRnhDQ0NaYmhoODd0N3pBV2NVd1JVVUx0djR5ZV9uTDE1ZUR1S20xM1lWREljSjYwc05FYXRnQXlhWjBSN0p6dnFPbkFiSWll?oc=5",
+          "published_at": "Thu, 24 Dec 2026 15:38:00 GMT",
           "lang": "en",
           "tags": []
         }
