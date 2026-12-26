@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:32:15.019194+00:00",
+  "updated_at": "2026-12-26T06:37:40.931910+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -36,20 +36,20 @@
           "tags": []
         },
         {
-          "title_original": "クリスマス停戦終了、キーウで直後にミサイル攻撃と市長",
-          "title_ja": "クリスマス停戦終了、キーウで直後にミサイル攻撃と市長",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZkpvOWpVQ2d3bXhrWlJfcVRKRXNCTHd0ZjN4OURyakdxU2VSaVk0bmRrVnJnUkpFWlBENE9XUmN0N3MzeG1oUHdGN3hZTVpBVFlidzNNbTZQUktweF9BMC01YjlfQWYycVgtcEZlSGtrcDgzTzdHNFltdTIxZGJhbXJRdXRkdw?oc=5",
-          "published_at": "Sat, 26 Dec 2026 01:25:02 GMT",
+          "title_original": "教皇：人間の尊厳の否定に根差す戦争や暴力",
+          "title_ja": "教皇：人間の尊厳の否定に根差す戦争や暴力",
+          "source_name": "Vatican News",
+          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeVAtRHVEOFRuUml6SUljSm9weDMyWlNXcUNoT3hFcGE1WXd6eGxteFJRWGtZSkRJWC1UNmVpM0hxak9TTWw1WjVJTTZRbm1EZFhpU1MyZ1p6NHBvSGVDWjF2ZVdGMGNxZkJyUy1haEVIRVBxMnhYbGdFRXFTRks5UVhvMDhrRXFPMlAycUE2YVV4Wm5ZX3ROV2hIRWZhclE?oc=5",
+          "published_at": "Sat, 26 Dec 2026 00:21:40 GMT",
           "lang": "ja",
           "tags": []
         },
         {
-          "title_original": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
-          "title_ja": "モスクワとキエフがクリスマス停戦違反の非難を交わす中、ロシアの攻撃で2人死亡",
+          "title_original": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+          "title_ja": "クリスマス停戦が続く中、ウクライナ戦争の現状を振り返る",
           "source_name": "PBS",
-          "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMk9KLWlzd0VYMEp6a2ZCeDRydU5ibWp5Zk8tNnVyUzc3c2R3OVVKMjhhbWJmOHFQOFNJUzlsLXk1cWFVX0RnU1BpLVF1NGRTYmxZR3MyN3htMHViUHBudjE4LWhYTzNIVFYtcjF1ajlzRWNZZlZCODBlMmZkeUdSMWIyV1hKODUwRGtiRGgxRFRMMDRLVDB3WlVJNTA5REwyelVHUUdXVkFGcG55aHVZaG1yNFF4N1BoSjByQ2RZbFBmakJhUmc?oc=5",
-          "published_at": "Fri, 25 Dec 2026 18:53:46 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdPSXBpWjAwQ3lYeEhpMzRITzA0WnhmNS1JUGgtUTZOeHNOM25IeklVN3pVMGJWUmk3TGhYUFpDVnF2MEJObHlhbHVkSVRZWW90YmFGUVhmZUptVDFlYlJHZF9KNWVoeHA5RVcyYS1vN2dOVG1iLURXUmxXaFJFMEtsOUtRMDhSRW80YnRleGR5TDVZa01iVlUtWDdFbEJRWGcw?oc=5",
+          "published_at": "Thu, 24 Dec 2026 23:50:41 GMT",
           "lang": "en",
           "tags": []
         },
@@ -296,6 +296,15 @@
           "tags": []
         },
         {
+          "title_original": "ロシア軍の空爆により、トゥアレグ族の反乱軍はキダル市から駆逐された。",
+          "title_ja": "ロシア軍の空爆により、トゥアレグ族の反乱軍はキダル市から駆逐された。",
+          "source_name": "Vietnam.vn",
+          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb1BNR0NkdE9lX3h1TXJfdHJzTVdqeUdtbDlaeGRMZ3NWcHdIcHo4OXpMSWxoVXF6ak1lOVQ3MmtDeTZwTXJORVU1WEpmMDlqMU03ZFN1M0NIQmRyd1ZLR0xXcEJmWUtwdS1aSE13Sms5OGVCVzFxR3QtbUVnak9QZFhTYS1MVm5OT2ZjVU5nTHYwX3hJTVpwb050SXlsWW53SDRZ?oc=5",
+          "published_at": "Thu, 08 Oct 2026 07:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "ウクライナ危機下で存在感を示すフランスの原子力産業 ――欧米とのエネルギー協力とニジェール産ウラン調達の行方",
           "title_ja": "ウクライナ危機下で存在感を示すフランスの原子力産業 ――欧米とのエネルギー協力とニジェール産ウラン調達の行方",
           "source_name": "笹川平和財団",
@@ -310,15 +319,6 @@
           "source_name": "ジェトロ（日本貿易振興機構）",
           "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ob2xxWGptaFpJeUVnWHJIckpVVmo2U2dUblZxRmpzVXA0TGo1dHJNMTk0dUZqdVI1aGNLR0x5eU1MYWhVQlVuTlRFYlozd2NNWkgzYXN1ZmpNSXdmYnlMOWVvOEtNX09xMHBnNmNsaE5SNGdD?oc=5",
           "published_at": "Tue, 19 Sep 2023 07:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "仏、ニジェールから自国民退避へ 紛争激化の恐れ",
-          "title_ja": "仏、ニジェールから自国民退避へ 紛争激化の恐れ",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oQ2ZsRjZLVktmT0ZCQjBfQTV1eXd1eXpMNkxfTUZJYkVvVkVTQjRXam1aR3JmTFppX1JxaENGS0pFQzZqUmI5OW0wNFlURUkyQzE1N1NHWEFFUllHTzhzLTBYbw?oc=5",
-          "published_at": "Tue, 01 Aug 2023 07:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -391,20 +391,20 @@
           "tags": []
         },
         {
+          "title_original": "China dominates DR Congo mining despite US drive for share of spoils",
+          "title_ja": "米国が戦利品のシェアを狙うにもかかわらず、中国がコンゴ民主共和国の鉱山を支配",
+          "source_name": "Financial Times",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaEV4SF8xY0g4UXFVM2psekFCYlVmeHF1R20ya0dhT0g4WmVXVnc4eEUxT1NIVG4wMW9fMXdDUEo5LTdycmMxdmk0Z2N2OXhNLWEtNzJ0d1lSUHdueDJqWmFFVVQ4cW5tcC05UkJHMS1wWnFVeXFNMUxQZ0JfZ2E5WFJBeWU?oc=5",
+          "published_at": "Sat, 26 Dec 2026 05:00:19 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Ongoing fighting in eastern DR Congo threatens efforts to contain the Ebola outbreak",
           "title_ja": "コンゴ民主共和国東部で続く戦闘により、エボラ出血熱の流行を阻止する取り組みが脅かされる",
           "source_name": "DW.com",
           "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVjlCeUNEeXhxN3ZWRkFNQTdJSDlmRl9uUENhZk40czJjWjhpRDlVUXhpMTNKOHdlS2tWY0NYeVZPZ0lEcENaalpKdFhoZmpGcTFCclBodkJhTHU3SWpOUmRVNlM0WENVNTNZMHdzeDVpcXNSbVBZTVRwWjc2LXNjdVlZRDQ3VmxtZEZGMXhn0gGOAUFVX3lxTE5mVHl4alN6enR1dFBnbS1id1hqWXMwOGpvYjBRZEFUVk9UMnd2Z3FkSl9VeEFrOC14dlZtN3lYLVM2M2VhWnJob0JCQ09telZYUnVBUklTaXl2SjFkN2xKSktJN0Qta29sX3NjZUJNQzNUNjJVdXdXUmtpS0IxdHBTQ3YxRVU4cG41TTNjeXc?oc=5",
           "published_at": "Wed, 23 Dec 2026 15:00:38 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Hundreds of children celebrated Christmas in the conflict-hit city of Goma in the Democratic Republic of Congo on Wednesday, December 23. \n\nAn event dubbed “Santa’s Village” offered children a temporary escape from the hardships of conflict through gift-giving, dancing, painting, and games.",
-          "title_ja": "12月23日水曜日、紛争に見舞われたコンゴ民主共和国のゴマ市で数百人の子供たちがクリスマスを祝った。 \n\n「サンタの村」と名付けられたこのイベントでは、プレゼントを贈ったり、ダンスをしたり、絵を描いたり、ゲームをしたりすることで、子どもたちが紛争の苦難から一時的に逃れることができた。",
-          "source_name": "Facebook",
-          "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOTlDOHR4X1VOS3M4aFB1X09GR25CRlVoVHJyNTBHVTZkUGotR19OdmtLLXg0SXU5ODdKd1RGbDVGaWVtQmRsWUkxMDBVQ3pVWF9IWmI2dC02WHRFU2JRc2JIdFNzMkhPYlBkZWJFT1VFSjI5TGVVRzFvOEVpT1hnOFVLQ3BjMzJLZjV5eE1VbDlaMmFRUGVWTWZSRExzUXlCaG1IN3dST0YtbjBiTU1LZ0FvRGhoWG54bjMwbS12WjZPejRTc2Z4ZEhGTFI1WkduZkVtVVE0aw?oc=5",
-          "published_at": "Fri, 25 Dec 2026 13:10:09 GMT",
           "lang": "en",
           "tags": []
         },
@@ -511,20 +511,20 @@
           "tags": []
         },
         {
-          "title_original": "ホルムズ海峡攻撃下でも湾岸原油輸出は戦前水準超え、IEA長官は正常化は程遠いと警告",
-          "title_ja": "ホルムズ海峡攻撃下でも湾岸原油輸出は戦前水準超え、IEA長官は正常化は程遠いと警告",
-          "source_name": "BigGo ファイナンス",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwMGc0U2hndzFTQWJYeVNnc1lCUjhWSHYxZTNLV2xNSkNqbEg3TWJQb3IyaC1MdDlZS1lQR1BuaEN1VHExN0N4dFU3dG13c3I2ZE95QmtmTTA3V2tRRXNnM2xXTUtBTUQ0c2VWTmN2U2FnZFhY?oc=5",
-          "published_at": "Tue, 22 Dec 2026 20:40:52 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
           "title_ja": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
           "source_name": "資源エネルギー庁",
           "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZlBBSi1SdV94RkU5WUM5RlRjQWlwRGplbmY4VUVLbVpPNjM4c3JVLXd2RmpTdUNJZlRyZHRKYWFiTlhTZ3FSUUI4WDYwU05tdkVzMS1pTVgwSloxNDhkVmJfTF8yRklCbFA1OHdHa1lRT2taZTZmRVZScXpRX2hvSUhaUQ?oc=5",
           "published_at": "Mon, 21 Dec 2026 00:05:17 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "ホルムズ海峡攻撃下でも湾岸原油輸出は戦前水準超え、IEA長官は正常化は程遠いと警告",
+          "title_ja": "ホルムズ海峡攻撃下でも湾岸原油輸出は戦前水準超え、IEA長官は正常化は程遠いと警告",
+          "source_name": "BigGo ファイナンス",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwMGc0U2hndzFTQWJYeVNnc1lCUjhWSHYxZTNLV2xNSkNqbEg3TWJQb3IyaC1MdDlZS1lQR1BuaEN1VHExN0N4dFU3dG13c3I2ZE95QmtmTTA3V2tRRXNnM2xXTUtBTUQ0c2VWTmN2U2FnZFhY?oc=5",
+          "published_at": "Tue, 22 Dec 2026 20:40:52 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -549,11 +549,11 @@
           ]
         },
         {
-          "title_original": "Iran Claims 2 More Oil Tankers Explode In Strait Of Hormuz",
-          "title_ja": "イラン、ホルムズ海峡でさらに石油タンカー２隻が爆発したと主張",
-          "source_name": "NDTV",
-          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMGxGT0FlUHl4bFNTT1dabDR3cXVldkxrblJFQVdrUmVST2NGUkR2alA2bzY0NG5OeXZmaWF6b3RnWUpURFlIRGx1eFRRajJ2cFRVZHVieFRoSk9JTGJUSURKUFJudnU0TVlhNkhRZjk5MlVZcGdFdGlZSkdBUFJMTnA4cnhpdXZIYkZ1YWhfenBTLWoxWDdKNHRXbUxTdml10gGoAUFVX3lxTE1vR1pIOU1ENmw4RDNTNU96eHhKZ1BFZ0prdDNvaENzb3RmWExsY3RxOEljQldXWWtWV05UR25hbmZ0dnJRZi1Fdl9zRFFqNFJLMElfUU9SZWd4Q1NSQ194NUc5YkhzbUg1RTVvQ1VBWXV0V0N1UmRRTDhxT196S0FjZHNRVmYxUkRGU0VUMjhlZUlpR3BFd1c5WFdhZXFpN0FGSDNNWGxGQg?oc=5",
-          "published_at": "Sat, 26 Dec 2026 00:06:30 GMT",
+          "title_original": "Two More Oil Tankers Explode West of Strait of Hormuz",
+          "title_ja": "ホルムズ海峡西でさらに2隻の石油タンカーが爆発",
+          "source_name": "WANA News Agency",
+          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KMDBjS014S05YMWtWRWtVOUF2T0FWU3pPQmxIYTIxdjhJc2UwT01nRjZZdzA4NTFkVGwwbHBCNFZYV05xbVVsYUFQelR4M3VYWERSM0s3d3IzbUdlemdaQWpPZ2Y2YlIwYkk1ZC1Qd2RLUVNEVXEtV19tS1dpZw?oc=5",
+          "published_at": "Sat, 26 Dec 2026 03:58:46 GMT",
           "lang": "en",
           "tags": [
             "海運"
@@ -750,31 +750,31 @@
           ]
         },
         {
-          "title_original": "Panama Canal to cap ship transits due to El Nino drought",
-          "title_ja": "パナマ運河、エルニーニョ干ばつで船舶の通行を制限",
-          "source_name": "DW.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85WjRqRFlVblNta0YzX1VBNU9zTmpud2tHSjZnZnR4VnpFM3VZUWYxTThKR0c0aGtZN01QemI2eTVKSFpoSXEyYWlpZVI2amNuaWxaX2NXNGwyM2VDbUk2Mi13MNIBY0FVX3lxTFBxWHoySjFLVTBEMzFYWTRsaF9xVlhQMG1Mc3VqTE9HX05WTTNzZWg3WU4zLXA1THB1YVk1R2F2LURnWXEzYWdubVRtM1pBOEdIN3ZqM0ItelJqZFQ1cXltRlNxMA?oc=5",
-          "published_at": "Thu, 24 Dec 2026 08:32:55 GMT",
-          "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
-        },
-        {
-          "title_original": "Panama Canal to Name Shortlisted Bidders for Terminal Project by Year-End",
-          "title_ja": "パナマ運河、年末までにターミナルプロジェクトの最終入札者を指名",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHJhNkczemRiaXU4aXJXQlZ5aVVOOG9jNl9scW9SbkQ5aXVuaFloVmc5ZkRtNG5Ib3Zmalc5VmlTUlFVS1NjWkdyby1Gemg4U2VfX1VDcm9jeG9pZkpndzNmQmRVQXdRWTBKY29KZWtpQjlfSk5wcWMxcE9tYXlkbnlrNzJLZERBRTNEcmIweDl6YXJJZTdHMV8tMTZ3ZmRkclpvLTJlbw?oc=5",
-          "published_at": "Thu, 24 Dec 2026 15:48:40 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Caribbean Imports Face a $3.6 Billion Warning as Global Shipping Climate Talks Stretch Into 2027",
           "title_ja": "世界的な海運気候変動交渉が2027年まで延長される中、カリブ海の輸入額は36億ドルの警告に直面している",
           "source_name": "Latin Times",
           "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSd0taLXROSFJqZkhaT3JzUXZQMUFZdWxhYm9vbU9Md04wcXZsVnRLSWMxbGNscFYxT0wyQXZhYTBMM0g1czFER1ZZYjJWempGdnpvaDhoLTNyOFc3b1Y2VXFONThnSWh6bExMdUtkLWVNT1lZOExieGp4UWh5ZHc?oc=5",
           "published_at": "Fri, 25 Dec 2026 12:30:41 GMT",
+          "lang": "en",
+          "tags": [
+            "海運"
+          ]
+        },
+        {
+          "title_original": "Why Panama City is emerging as a safe haven for Jews seeking a new home",
+          "title_ja": "なぜパナマシティが新たな住居を求めるユダヤ人にとって安全な避難所として浮上しているのか",
+          "source_name": "The Jerusalem Post",
+          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wV3VPNHNTQVg2cV9tSllEMTAxX3ItcmxIVkpQVUQzaDlqTE80dlFaalFKWFVkSWRNVzRUbkYwN3FJMWlOQ1Vld2ZUZWl1cmlwRkcwV2Vpd3U?oc=5",
+          "published_at": "Fri, 25 Dec 2026 19:23:27 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "How Long It Takes A Shipping Container From China To Reach New York",
+          "title_ja": "中国から輸送用コンテナがニューヨークに到着するまでにかかる時間",
+          "source_name": "WorldAtlas",
+          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2gtMlBvODN2SUV4a1I4aXFNOGtOLXU1S2NrV3ZiTF93Vlh3d2c1NmtBNWdObjRyYUpTMDF6cGwyaHBNZ1k1MmFTdmdOQzB0VjZRcS05R19vOWR6SUw5M2ZIWk1mbjJuVXVOWTg4dm9BUjZvWjFXZy0taTBjUzlxblY3bHFhMlhzazE5R0xsUk9PVnRBMmJ6ZzdkZWlVRlRhQXRtTWZ1TUZURHZGSjF4ZHU4MDRpdw?oc=5",
+          "published_at": "Thu, 24 Dec 2026 17:45:00 GMT",
           "lang": "en",
           "tags": [
             "海運"
@@ -955,15 +955,13 @@
           ]
         },
         {
-          "title_original": "【独自】中国、レアアースなど輸出規制を強化 “輸出管理違反”企業に 摘発件数は去年の2倍近く",
-          "title_ja": "【独自】中国、レアアースなど輸出規制を強化 “輸出管理違反”企業に 摘発件数は去年の2倍近く",
-          "source_name": "日テレNEWS NNN",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUy1XNTNtZjlWMDlMV2g5b1pEcnlKeEluSVhpTm1nOEoxZURKdXd1ZzA5YkhiWmhkRHJuejBiZFJqWnhaVjVvLUVVb1NEcFJpbllWNWRSZUVIWGhwUUJTZldfZE93UVVYRkJIcW15N09OQlY2a2RwRXJWMHNhbVlaSGpFZEs?oc=5",
-          "published_at": "Tue, 22 Dec 2026 15:52:01 GMT",
+          "title_original": "対日イットリウム９８％減 中国輸出、レアアース規制",
+          "title_ja": "対日イットリウム９８％減 中国輸出、レアアース規制",
+          "source_name": "山陽新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02WHd3OW1nYUtDTkFWWGpTT1N6c2lHZGtfU1pWSTJWQW5PRHpyUWNqdk1aSjlORGVyM0p2M1N5OS0zeHUxRFZZeW8zTzRfM3FuUWdVcFVRSnA0eVdFNTc2dk0yaHZ3NkFIcTY0X1Nnbw?oc=5",
+          "published_at": "Sat, 26 Dec 2026 01:04:44 GMT",
           "lang": "ja",
-          "tags": [
-            "規制・制裁"
-          ]
+          "tags": []
         },
         {
           "title_original": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
@@ -1059,7 +1057,7 @@
         },
         {
           "title_original": "Kazakhstan boosts oil exports to Egypt nearly 6-fold",
-          "title_ja": "Kazakhstan boosts oil exports to Egypt nearly 6-fold",
+          "title_ja": "カザフスタン、エジプトへの石油輸出を6倍近くに拡大",
           "source_name": "Trend News Agency",
           "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zWGRvQ1F4bm1tbmp0alJtTHphcUxXbWdGRnRHU181b2NrMy1Cd0VJTTA3T3VXQ0ZibG9FeTJuMUhyTXZZNkhsN0F6Vmt4UUJadm9JekZYQUoxQlpueHNF?oc=5",
           "published_at": "Sat, 26 Dec 2026 00:07:00 GMT",
