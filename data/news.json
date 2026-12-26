@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:25:01.901009+00:00",
+  "updated_at": "2026-12-26T22:25:27.824071+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -36,11 +36,11 @@
           "tags": []
         },
         {
-          "title_original": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃（BBC News）",
-          "title_ja": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃（BBC News）",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdnF3eUdpT1Z6Q3Y2SkVfY1VIWFI2MDNYWl9CY2JKTDRkaVdSaTRVMGoxOUpfM2FtRGVWcHJTR3JWTXRmOG9qal8zWE5VZnZwYTBiZW55OC1RZnBqVlVuTVBnRENEU1F5NTJjSWZZU040cU42dGk3NGR5Ums1TjQ?oc=5",
-          "published_at": "Sat, 26 Dec 2026 02:56:00 GMT",
+          "title_original": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
+          "title_ja": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hRG1GcmpKaXFlVVFSaC1OR3dwcWNPSzdDaEw1SmUtTjd1VHBicWc1QVpxWWY3cE9lTzdJMGJtS0w5RmtoNFpZV0RMeGlydUp3RGNuWlRFWm1XdTBGQ2k0atIBZkFVX3lxTE9TRzhIY2ZnQ1NoaldxX3MzUTNLTXBTNXRzaDNwbUtTcGQ5dVJoZXhhNUtMcHlFYXFkckxBemxiVk1qMXRTNlVkMXh0SVVqaTM3MG0yZGJ4ZndVb1ZyWEZjZW9LZ0dGUQ?oc=5",
+          "published_at": "Fri, 25 Dec 2026 02:13:18 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -88,20 +88,20 @@
           ]
         },
         {
-          "title_original": "2027年のLME銅相場予測／みずほ銀行市場営業推進部・野村一智ディレクター／3カ月先物1万～1万5000ドルで推移／長期上昇トレンドも調整局面",
-          "title_ja": "2027年のLME銅相場予測／みずほ銀行市場営業推進部・野村一智ディレクター／3カ月先物1万～1万5000ドルで推移／長期上昇トレンドも調整局面",
-          "source_name": "ニッキンONLINE",
-          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92TDJrZkJYRDBtM3dmbkt3dGNaR0wxbnMyWnMtSmZwZkdlUXQzUzMyYWNPeklxdVQ0RHRrNGlWOWRKRmxQSThTTEdQNFVxN2xtUzQ0RXdB?oc=5",
-          "published_at": "Sat, 26 Dec 2026 20:10:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "【原油ウォッチ】場当たり的な米国の対応、繰り返されるフーシ派のサウジ攻撃…中東情勢は泥沼化の懸念(1/3)",
           "title_ja": "【原油ウォッチ】場当たり的な米国の対応、繰り返されるフーシ派のサウジ攻撃…中東情勢は泥沼化の懸念(1/3)",
           "source_name": "JBpress",
           "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Kc0V2azRkUGJEX1JOVFEzaXhjWGpMR2o1SVdBS3NHYmNTNWNPaUdZVEszM3hrT3l4QjNBbDlNNlpUM1V2c1ozaUV2aTBpbnk3am5CT1RB?oc=5",
           "published_at": "Sat, 26 Dec 2026 21:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "2027年のLME銅相場予測／みずほ銀行市場営業推進部・野村一智ディレクター／3カ月先物1万～1万5000ドルで推移／長期上昇トレンドも調整局面",
+          "title_ja": "2027年のLME銅相場予測／みずほ銀行市場営業推進部・野村一智ディレクター／3カ月先物1万～1万5000ドルで推移／長期上昇トレンドも調整局面",
+          "source_name": "ニッキンONLINE",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92TDJrZkJYRDBtM3dmbkt3dGNaR0wxbnMyWnMtSmZwZkdlUXQzUzMyYWNPeklxdVQ0RHRrNGlWOWRKRmxQSThTTEdQNFVxN2xtUzQ0RXdB?oc=5",
+          "published_at": "Sat, 26 Dec 2026 20:10:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -251,33 +251,6 @@
           "published_at": "Sat, 26 Dec 2026 10:35:00 GMT",
           "lang": "ja",
           "tags": []
-        },
-        {
-          "title_original": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso",
-          "title_ja": "中東原油価格戦争の先触れ、紛争後の過剰供給：ブッソ",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDAtNEN2TjAzSWowV2NvODJVTC1rZS1WYUVXU3NvVXpOb2F6T3oxTW14TDFJeG9sakNkSkNHR0FUdXVyM3FTZzQ3VU1SVXJhbHNOOF82V012Qk9XYUF3MS1CREdtWnZVNjU5MUszdTN1WXhpUGkyVk14QUtsZlAxc2RBSVlPQVVfUURWRzFFaWhYcHAy?oc=5",
-          "published_at": "Thu, 24 Dec 2026 15:34:49 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Iran’s war is raising the cost of keeping the lights on across the Middle East",
-          "title_ja": "イランの戦争により、中東全域の明かりを灯し続けるコストが上昇している",
-          "source_name": "Ynetnews",
-          "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rMUc2eGMtZWgxaGFhMmtTSm9Ld1NNZ2dQVkNoRTEyQVNrNzNZd2trQkRGbXhyZkVPOHRVQ1hvbmJEM1FQNHVxeWFhdEhuamkzOU1IbzVzanZQQmozaFBHY2pSM0dWVnhsZVl2VnIwaW0?oc=5",
-          "published_at": "Thu, 24 Dec 2026 21:30:11 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge",
-          "title_ja": "中東の不確実性により原油価格が下落し、市場は不安定な状況が続いている",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWMwWlJlWUVqWVcxYjY3eDRvdXVwdVlhbVByQWdWNnFqNDZkOEl6QXhaQTVzZUpCNlpVSmFUNzR3c09Uc3JOeVJDUXNLZWk5eVBobXB5RGtSRjJHUXlXTWpyaE55MzVNeXBPd0ZQVEFnbF9neFB1QXpsUW5ZTVMwYzhCa1NUZUs5ZXJUWFFOZi0zMFRi?oc=5",
-          "published_at": "Fri, 25 Dec 2026 09:18:02 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -353,15 +326,6 @@
       "label": "コンゴ民主共和国東部",
       "items": [
         {
-          "title_original": "元子ども兵士ミシェルと共に。紛争下のコンゴに食料と未来を届けたい！ - クラウドファンディング",
-          "title_ja": "元子ども兵士ミシェルと共に。紛争下のコンゴに食料と未来を届けたい！ - クラウドファンディング",
-          "source_name": "クラウドファンディング - READYFOR",
-          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXQmpwVlRWcFV4d3RRZlFQN3RlY2c1RmxpVk03eUlZRjFLS1hOZHYwMXZLbFc0RndQNG1ZZjlfZmE3d3VwOHhIaHNVUHZUak0tdWgxdA?oc=5",
-          "published_at": "Fri, 25 Dec 2026 00:24:15 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "コバルト採掘業界は人権の失敗だ――何をする必要があるのか",
           "title_ja": "コバルト採掘業界は人権の失敗だ――何をする必要があるのか",
           "source_name": "World Economic Forum",
@@ -380,6 +344,15 @@
           "tags": []
         },
         {
+          "title_original": "元子ども兵士ミシェルと共に。紛争下のコンゴに食料と未来を届けたい！ - クラウドファンディング",
+          "title_ja": "元子ども兵士ミシェルと共に。紛争下のコンゴに食料と未来を届けたい！ - クラウドファンディング",
+          "source_name": "クラウドファンディング - READYFOR",
+          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXQmpwVlRWcFV4d3RRZlFQN3RlY2c1RmxpVk03eUlZRjFLS1hOZHYwMXZLbFc0RndQNG1ZZjlfZmE3d3VwOHhIaHNVUHZUak0tdWgxdA?oc=5",
+          "published_at": "Wed, 21 Oct 2026 01:41:45 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "中国に輸出されたコバルト鉱石にウラン混入疑惑、コンゴが調査へ",
           "title_ja": "中国に輸出されたコバルト鉱石にウラン混入疑惑、コンゴが調査へ",
           "source_name": "AFPBB News",
@@ -389,11 +362,11 @@
           "tags": []
         },
         {
-          "title_original": "Democratic Republic of the Congo - Central Africa, Conflict, Resources",
-          "title_ja": "コンゴ民主共和国 - 中央アフリカ, 紛争, 資源",
-          "source_name": "Britannica",
-          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0FYQXJtVUNFY2J2RzBGZmNOdW95ZzB1eDV3ZW02V3piY2tVVzA5MUdjZURObmJoRkJETjJWRzlTcUdPZ0wybnNnS2tRTFJDYVkxS2xyQWQwXzNOSnBaUUMtRGZWZHkwTWxiQ0hmdUR2OFhnRndVa05pNnVtVGlqR0J0bFpfdE9RbWdWSDVyV2t2czhKSmVkSHpGLW01RDlQSlhobA?oc=5",
-          "published_at": "Thu, 24 Dec 2026 08:00:00 GMT",
+          "title_original": "China dominates DR Congo mining despite US drive for share of spoils",
+          "title_ja": "米国が戦利品のシェアを狙うにもかかわらず、中国がコンゴ民主共和国の鉱山を支配",
+          "source_name": "Financial Times",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaEV4SF8xY0g4UXFVM2psekFCYlVmeHF1R20ya0dhT0g4WmVXVnc4eEUxT1NIVG4wMW9fMXdDUEo5LTdycmMxdmk0Z2N2OXhNLWEtNzJ0d1lSUHdueDJqWmFFVVQ4cW5tcC05UkJHMS1wWnFVeXFNMUxQZ0JfZ2E5WFJBeWU?oc=5",
+          "published_at": "Sat, 26 Dec 2026 05:00:19 GMT",
           "lang": "en",
           "tags": []
         },
@@ -407,11 +380,11 @@
           "tags": []
         },
         {
-          "title_original": "China dominates DR Congo mining despite US drive for share of spoils",
-          "title_ja": "米国が戦利品のシェアを狙うにもかかわらず、中国がコンゴ民主共和国の鉱山を支配",
-          "source_name": "Financial Times",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaEV4SF8xY0g4UXFVM2psekFCYlVmeHF1R20ya0dhT0g4WmVXVnc4eEUxT1NIVG4wMW9fMXdDUEo5LTdycmMxdmk0Z2N2OXhNLWEtNzJ0d1lSUHdueDJqWmFFVVQ4cW5tcC05UkJHMS1wWnFVeXFNMUxQZ0JfZ2E5WFJBeWU?oc=5",
-          "published_at": "Sat, 26 Dec 2026 05:00:19 GMT",
+          "title_original": "Democratic Republic of the Congo - Central Africa, Conflict, Resources",
+          "title_ja": "コンゴ民主共和国 - 中央アフリカ, 紛争, 資源",
+          "source_name": "Britannica",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0FYQXJtVUNFY2J2RzBGZmNOdW95ZzB1eDV3ZW02V3piY2tVVzA5MUdjZURObmJoRkJETjJWRzlTcUdPZ0wybnNnS2tRTFJDYVkxS2xyQWQwXzNOSnBaUUMtRGZWZHkwTWxiQ0hmdUR2OFhnRndVa05pNnVtVGlqR0J0bFpfdE9RbWdWSDVyV2t2czhKSmVkSHpGLW01RDlQSlhobA?oc=5",
+          "published_at": "Thu, 24 Dec 2026 08:00:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -457,20 +430,20 @@
           "tags": []
         },
         {
-          "title_original": "\"Domestic Politics, Taiwan, and the Prospects for Conflict in US–China Relations\" - by CWP alum Scott Kastner",
-          "title_ja": "「国内政治、台湾、米中関係における紛争の見通し」 - CWP卒業生スコット・カストナー著",
-          "source_name": "Columbia-Harvard China and the World Program",
-          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSFltYnY0VnF3Skt4dGJoaWowTmRYLUJkUzdsbDFGcnZKMUNGVXRlaU0ybjZ5Q0piYS1CZkc0WWJRNEdldGExbHNRZzBRRGhBSEVfUTBreGJMa3BGd1RZYzMzbmFYVmpiMWdxc0dCQVBNclQ2SGtja1QyYlRVZFAxME9kSUdFbVA1SDBsZGx1Tm5SVzVkenJHaVloQ0xoZGdPbnROUVAxZkluNFFUc2xtUWFpT2hlZXZFWF9hR2pzaWM1QQ?oc=5",
-          "published_at": "Sat, 26 Dec 2026 03:14:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "China’s Top Stealth Fighter Makes First Appearance in Air Force Service with Next Generation WS-15 Engines",
           "title_ja": "中国トップのステルス戦闘機が次世代WS-15エンジンを搭載して空軍に初登場",
           "source_name": "Military Watch Magazine",
           "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5jSGlRM295aXNaRi1MX2M0VmxqT1VuaHZ0alpyU19HcE5ZbFFUcGJ0X0ljMG9OemlkVHhzeERHYk5HRVhDUkxQRTRzbExhYWRvcUFBbEtGeFkydUJ5M0VmRVk0ckJLZVZFTFpHNXRkcjBITS0xRnBYS3NxWnpENHU4YVRtY1lucDgwVWt3UVgxQW5UekZFdkIxU3plcjBh?oc=5",
           "published_at": "Sat, 26 Dec 2026 20:01:09 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Taiwan Strait stability vital to India's interests: Taiwan envoy",
+          "title_ja": "台湾海峡の安定はインドの国益にとって極めて重要：台湾特使",
+          "source_name": "中華民國僑務委員會",
+          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PeUVrT2JYeC1YUnZNV0s5RTN0dUpEc2FEcV9jbTFXclRnTUxTc0pYNS1BaUR0ZHFpcUNLR0NQTHZXRGphUkMzdEMyUGt2Tm1TeXpJcTVkTl9SbmFIang0ajU4QXlyb0N1XzNJVVZzZTQxQjlCQjNBbTVR?oc=5",
+          "published_at": "Fri, 25 Dec 2026 15:10:20 GMT",
           "lang": "en",
           "tags": []
         },
@@ -500,6 +473,15 @@
           ]
         },
         {
+          "title_original": "ホルムズ海峡攻撃下でも湾岸原油輸出は戦前水準超え、IEA長官は正常化は程遠いと警告",
+          "title_ja": "ホルムズ海峡攻撃下でも湾岸原油輸出は戦前水準超え、IEA長官は正常化は程遠いと警告",
+          "source_name": "BigGo ファイナンス",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwMGc0U2hndzFTQWJYeVNnc1lCUjhWSHYxZTNLV2xNSkNqbEg3TWJQb3IyaC1MdDlZS1lQR1BuaEN1VHExN0N4dFU3dG13c3I2ZE95QmtmTTA3V2tRRXNnM2xXTUtBTUQ0c2VWTmN2U2FnZFhY?oc=5",
+          "published_at": "Tue, 22 Dec 2026 20:40:52 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
           "title_ja": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
           "source_name": "資源エネルギー庁",
@@ -514,15 +496,6 @@
           "source_name": "Bloomberg.com",
           "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CbE5FWm9RazRrczR4SGFkQW83TE1fcVFLSlZDUzdFaVVJTGlITXJ4cENlVllWbnJHUW1PQWxzZkpmQy1WMWE1cElaM2dzWEFya3hzZlRWZFFPajNET0QxNzQ5eTdsZ1dzVXFKVzVCZlFkR3JFYzJZ?oc=5",
           "published_at": "Thu, 24 Dec 2026 10:10:40 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "【原油高はいつまで】ホルムズ海峡封鎖から「経験を積んだ」…原油調達の最前線／今後推進すべき「石油備蓄」戦略／「脱中東」の一長一短／中国が“第2のホルムズ海峡”に？脱炭素の盲点／ガス・石炭の価格見通し",
-          "title_ja": "【原油高はいつまで】ホルムズ海峡封鎖から「経験を積んだ」…原油調達の最前線／今後推進すべき「石油備蓄」戦略／「脱中東」の一長一短／中国が“第2のホルムズ海峡”に？脱炭素の盲点／ガス・石炭の価格見通し",
-          "source_name": "東洋経済オンライン",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55X3ZZVjN0Y2xvYldSOVN4clFvdG04X3pMWDhLY3UxZlh5OHMySXd4ZV8yVml4N3A3N0FMM2txazROLVhPeW1EZUlHMlA3M21LNFBoSTRHdUVaOEV3T0Uw?oc=5",
-          "published_at": "Fri, 25 Dec 2026 10:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -597,11 +570,11 @@
           "tags": []
         },
         {
-          "title_original": "Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say",
-          "title_ja": "フーシ派封鎖後、紅海の戦争保険コストが上昇、関係者が語る",
+          "title_original": "How a Houthi Blockade in the Red Sea Tightens Iran’s Grip on Global Energy Supplies",
+          "title_ja": "フーシ派の紅海封鎖が世界のエネルギー供給に対するイランの支配力をどのように強化するか",
           "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5",
-          "published_at": "Fri, 25 Dec 2026 19:18:33 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJndXMtbHRQb1Q1YnhKMk1vdGtSUG5GWGdDZHRMOUFwbVVDM3V0OHVCTzVhemt2clNmZFFTUjRKa05kdFNLYUNrTU9fQ1dHQnpCLWJ5YzFqazJESlhBOGtCU1F0MlVaVHBzbG5Bcmx3b1ZNS0E3X2pkNTF5TXVIUC1KMVJqNUNHZThmNF83T05jUHN5QzFlMmU1SzBpMkJQVWdUSFJlbGNXUVgxdGJ3cFN1dw?oc=5",
+          "published_at": "Fri, 25 Dec 2026 20:37:40 GMT",
           "lang": "en",
           "tags": []
         },
@@ -667,15 +640,6 @@
           ]
         },
         {
-          "title_original": "Russia’s Sechin Says U.S. Companies Benefit From the Closure of the Strait of Hormuz",
-          "title_ja": "ロシアのセチン氏、ホルムズ海峡閉鎖で米国企業は恩恵を受けると発言",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE42Y0FZdEtIYTdNNDM2NlFtbjZmdUllZHUta1dOZ21HYTFnY2FTZzdKUlM4V214Ui1GTk9QX1R1ZC02MXBERW9BUFA3UUZzanZpaVFtUTN4YXpvcjB3dWxmUWZHX19ZUUswS3FaendKdjhBb3ZwNVRYT252VEp6ZldyUzNTQ1gycEp6ZGZQSHJqOXQwck9EZlA3OWZSZTV2TDFhUEducHZsRXhCcUdFR0tHTQ?oc=5",
-          "published_at": "Sat, 26 Dec 2026 10:30:52 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Beyond Hormuz The Chokepoints Still Holding Global Energy Hostage",
           "title_ja": "ホルムズを越えて依然として世界のエネルギーを人質にとっている難所",
           "source_name": "Crude Oil Prices Today | OilPrice.com",
@@ -690,6 +654,15 @@
           "source_name": "DD News",
           "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2V0bzNxcXZEWkZtbjRlVXZKOVhLMExPUWpBYURjenFfNl9NWUxpWlN1NEU0TDlYc0ZORXp6ODhaNFdJckN1SzhnbFJjTE4wU0thblA5U3NINjdIR3JrTG1fS3NYTVd3VUY2bDk0THhpbFhEUkktS2p2T2ZlU1pWeEd1elJfNmc0Uzl2clVBZFdIaG1Nc2Jmbjl0QkJBR0NvX3VvTlNYMVluMFBNX19nYjJyb3Y?oc=5",
           "published_at": "Thu, 24 Dec 2026 18:40:47 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Beijing's Expanding Influence In Myanmar Carries Wider Implications In Bay Of Bengal Region",
+          "title_ja": "ミャンマーにおける中国の影響力拡大はベンガル湾地域にも広範な影響を与える",
+          "source_name": "Mena FN",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2duTzBfS1hvSm43UGkzTXdEcHFtT1AwT0syNWc3NXctMzRTUlhITXNabWdxc2lCbXdEeHN5VU1kMjdKd0Y3WDlxSndIUGJ2R3lLdjZfdVNDZF95Y2kwQnJ2ekVUcUpzNmZCWFJxbkViakV6dnFfWGJNcGJLUXpyeWI5bllLa1FXaFNTemlMTWNVWHpZT2FhTzJQSGtOTmhYeWxVT21OR3pVcDYwbU1xNTY4bDFhYnQwWDVWdQ?oc=5",
+          "published_at": "Fri, 25 Dec 2026 16:00:19 GMT",
           "lang": "en",
           "tags": []
         }
