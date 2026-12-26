@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:38:10.036973+00:00",
+  "updated_at": "2026-12-26T05:32:15.019194+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -18,6 +18,24 @@
           "tags": []
         },
         {
+          "title_original": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で",
+          "title_ja": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で",
+          "source_name": "CNN.co.jp",
+          "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xRlhWOTVJZzFjYWVlLVNCVXhlYzV4UmV2THQxNG8zQy1sYjRKX1M0dFdNQ2JGTVNoVjJmQzdmcXIxMUxrOXVhQXVXVG9SUkFtd2lV?oc=5",
+          "published_at": "Sat, 26 Dec 2026 04:52:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "フェイク根拠に戦果誇るプーチン氏のお粗末 戦争の終わりなお見えず",
+          "title_ja": "フェイク根拠に戦果誇るプーチン氏のお粗末 戦争の終わりなお見えず",
+          "source_name": "朝日新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WNVloaFA5M0tyMUltbFR3TndURndCSzBMVllvYTVpdVBHN21TSGRQV2hTODY4RlFJU2dhbW5oTHFLSEtOUXdXQ2JFWGF6RE1hU3hGaHdlNWItUzFBOVN0cFBPcnVNem8?oc=5",
+          "published_at": "Sat, 26 Dec 2026 04:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "クリスマス停戦終了、キーウで直後にミサイル攻撃と市長",
           "title_ja": "クリスマス停戦終了、キーウで直後にミサイル攻撃と市長",
           "source_name": "Reuters",
@@ -27,38 +45,11 @@
           "tags": []
         },
         {
-          "title_original": "ロシア・ウクライナのクリスマス停戦終了 大規模攻撃止む 年越しに2回目停戦も",
-          "title_ja": "ロシア・ウクライナのクリスマス停戦終了 大規模攻撃止む 年越しに2回目停戦も",
-          "source_name": "テレ朝NEWS",
-          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Wb3YxQ3RDY0hlZ0pzQXV5azNQRzd5X1dqcjEtVUZPS2t2TkFmaG16Umx3TVlSSFIxM3R2MklmenpqcHBEZjRlYjNVeWJBaXRmNlBwY215RWdkZ2pydVA5cGNBR1ZwaEJIN0pJMWkyd2lNLUVMLXhFV1N3?oc=5",
-          "published_at": "Fri, 25 Dec 2026 23:39:33 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "一時停戦終了直後に爆発音 キーウ",
-          "title_ja": "一時停戦終了直後に爆発音 キーウ",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GTEZGVWVWbENlWURzQUNENWE3YXVIdG5LR2hCc0c0THM5VzN6U3Z1UHkxbUlyclI3ekZRbHJ5RkxidzBnMnhwanlxb2FrRU9s?oc=5",
-          "published_at": "Sat, 26 Dec 2026 01:55:44 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "Kyiv attacked by missiles as Christmas ceasefire ends",
-          "title_ja": "クリスマス停戦終了、キエフがミサイル攻撃",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJvMEpja2g1SHE0WEJ4akJpSXZsWW0zY0Z6T0RJc0FfcGtXNHVfaWZ6YV9VSUVJWHJxRlF3SmY2WXRyZ2Q5WjdPTVpUQlJldmV1S0pXanVyVVV3SkVJMUQ1cjVILXRBcjJ0bjE1RnBBSW15TEdNX1B5LUVqWTBHMVlQS3g3M2VrV05oeGw5YmZNSmJJbTQ1eXFWdXFUMktXWTdSczRNWHXSAa4BQVVfeXFMT1dWem1EeU0zVDd2eUFIQk9IeVFJQmpubndmNTBmbWtQZ2xwckJpcmpaaUN0U2ZwNzYxRG1CUTFLT0lkYXAyRk02S01GbkxwbFlrU2J1LUdIZnZ1aE80MG9YMXdWbTdYT0p2S3ZSb2toOUYxd0ZRaEZvQ2hNM2JWZzRReUQyOUIyNkdDdGVXV2I1OVVvNUdIZW9LTnNhaWVmbF9ZaWkwM0QxY3NHUEVn?oc=5",
-          "published_at": "Sat, 26 Dec 2026 03:32:50 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
-          "title_ja": "クリスマス停戦が続く中、ウクライナ戦争の現状を振り返る",
+          "title_original": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+          "title_ja": "モスクワとキエフがクリスマス停戦違反の非難を交わす中、ロシアの攻撃で2人死亡",
           "source_name": "PBS",
-          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdPSXBpWjAwQ3lYeEhpMzRITzA0WnhmNS1JUGgtUTZOeHNOM25IeklVN3pVMGJWUmk3TGhYUFpDVnF2MEJObHlhbHVkSVRZWW90YmFGUVhmZUptVDFlYlJHZF9KNWVoeHA5RVcyYS1vN2dOVG1iLURXUmxXaFJFMEtsOUtRMDhSRW80YnRleGR5TDVZa01iVlUtWDdFbEJRWGcw?oc=5",
-          "published_at": "Thu, 24 Dec 2026 23:50:41 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMk9KLWlzd0VYMEp6a2ZCeDRydU5ibWp5Zk8tNnVyUzc3c2R3OVVKMjhhbWJmOHFQOFNJUzlsLXk1cWFVX0RnU1BpLVF1NGRTYmxZR3MyN3htMHViUHBudjE4LWhYTzNIVFYtcjF1ajlzRWNZZlZCODBlMmZkeUdSMWIyV1hKODUwRGtiRGgxRFRMMDRLVDB3WlVJNTA5REwyelVHUUdXVkFGcG55aHVZaG1yNFF4N1BoSjByQ2RZbFBmakJhUmc?oc=5",
+          "published_at": "Fri, 25 Dec 2026 18:53:46 GMT",
           "lang": "en",
           "tags": []
         },
@@ -68,6 +59,15 @@
           "source_name": "The World from PRX",
           "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVG1HalA2SG1MRUt5WnVRbm84WXZaWTRTdkJVSHkxRG55QUxHRHMtYWtYTjFoZ2tFOUQ3aU9mYnFUczcxMGdwYnJyS0ZNOWk1ak9lMnVJMTF5QlU4ak5qb29TR3VXUWI3SDFPdW5QR1FXTHhETno4a1lXMy0yVDBiVkI1S2taTEdsWWRaZEswVTFaZXE2eUJhel9jMEdkZVR2WVFrb0RDb3JUdnN1clE?oc=5",
           "published_at": "Fri, 25 Dec 2026 21:52:52 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Ukraine War, Day 1,765: Zelensky — Ceasefire Largely Holds But Some Russian Violations",
+          "title_ja": "ウクライナ戦争、1,765日目: ゼレンスキー大統領 ― 停戦はほぼ維持されたが、一部ロシアの違反もあった",
+          "source_name": "EA WorldView",
+          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZdGFuMWhlZUZuSGtlQXFoS3JRNWo1TV9ad09zTHU1UFRFS1pITnZCclJXazhXSGJlNkVCamJFLTJFWjRRVXdUV1dhREh4YnlEdm1ZWncwOFNUTEFSQmhEbXUzellZWmpQZmR4NFVzN1NFSkFNLVcxXzBn?oc=5",
+          "published_at": "Fri, 25 Dec 2026 15:47:03 GMT",
           "lang": "en",
           "tags": []
         }
@@ -95,11 +95,11 @@
           "tags": []
         },
         {
-          "title_original": "南鳥島沖のレアアース商用化計画に政府が３７０２億円、海底からの泥採取・輸送・精製までの体制構築へ（読売新聞オンライン）",
-          "title_ja": "南鳥島沖のレアアース商用化計画に政府が３７０２億円、海底からの泥採取・輸送・精製までの体制構築へ（読売新聞オンライン）",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3cVpiNnlvblBUWUFxd1pyUldpS0VTU2NUdnduZHl3eFZQWlEzWVQxWEpEaWZRcTQzZlBKOUpHTW5BLXljSnpqdUYzRHJuTTFKcHYyTkMtR1BReWVwVWFSS0V1TE1GY3c2Sk94eHhtR1NseVR1TUx1Q1ZzY3lqbnc?oc=5",
-          "published_at": "Sat, 26 Dec 2026 04:00:19 GMT",
+          "title_original": "南鳥島沖のレアアース商用化計画に政府が３７０２億円、海底からの泥採取・輸送・精製までの体制構築へ",
+          "title_ja": "南鳥島沖のレアアース商用化計画に政府が３７０２億円、海底からの泥採取・輸送・精製までの体制構築へ",
+          "source_name": "読売新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtVE45bzZzQ1U2UUZTTmMzMDFYTnp1U1FEZFVDcjB5blFhdjNpNlFtSmNjWVE5allQTnJGbE5acmlFb1hmaDVpc0I2bkhWMHcyczdNTUZrVFk5Z1FESE1jcFRzdnpNZw?oc=5",
+          "published_at": "Sat, 26 Dec 2026 04:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -183,6 +183,15 @@
           "tags": []
         },
         {
+          "title_original": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "title_ja": "クリスマス休戦終了後、ロシアのキエフをミサイル攻撃、市長が発言",
+          "source_name": "Al Jazeera",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3k4ODFxZUZGMzNuTHZZOG5KdDZaNmNxVmxBNnA4NDczQXphZGJ2dFJsUkZ1dXk2WnJDbl9KTkJiN0I3ODdIOXZHRGctQnZjVmhGNVdDd2ZpQlpVSXZkaWZQNlcweklTSGtHY0IzdTkwNWUwaU9RM1VoU293RnI0R2ZmckhnUGVCczROODFJektXeEZxejN0elA3cjBDcS15MjBEMkxnWHI5akh4alo3b1Bn0gG3AUFVX3lxTE5SbTNrODZaaXh5c2kwTUQwWXpkY0pNVF9GME9jZ3ByYmdOT0JHYjRNWHNZeHZlX0dERnJSdHdGbkFHbEpNTGJfVy03VU9XUjFiVGUzMkZpSGJ1Y0pTNzdWNTluUlhFUFdaY3JsOGRpV2ozX1RNaDNtcDU0TXp3cGVDdmJPTDYybG9qOHZvTGI2NXZBSXBZOG96bHZkcGg0MFpldzhsTFBWYXhacmhGVm1MNncwQjFrYw?oc=5",
+          "published_at": "Sat, 26 Dec 2026 01:39:57 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Russia strikes power plant in Ukraine after Trump announces energy ceasefire - ABC News",
           "title_ja": "トランプ大統領がエネルギー停戦発表後、ロシアがウクライナの発電所を攻撃 - ABCニュース",
           "source_name": "ABC News - Breaking News, Latest News and Videos",
@@ -192,15 +201,6 @@
           "tags": [
             "インフラ"
           ]
-        },
-        {
-          "title_original": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-          "title_ja": "ロシアとウクライナの停戦が始まる。歴史によれば、こうした取引はめったに成立しない",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2dIXzI0b2dYMVFoZktyaDlPRHlsZWNDQkY2X1NSMjhMRVVjU21VenpxN1h6VEx0akhRdXdKYUFWUzhBT09QeVo3TXJBSDcyN3FydUg1ZkFZQWxjZm5FTWZlUVBTdlNFbXBBa0tGb0Yza1BibDhtVWJGTVM1R3MtemdkX0VZbWsxS19IVnJXX2ZYbmNtQVZhSGZVYWhNWXBma3lfQUJOQVVlb1FrZ3kteGpiQWzSAboBQVVfeXFMT25Ld2pJd1hVZXRrWXBjNHBQRlQ1eFNFSmI0OGx6UHpaZ3JlaWFsb29yM3BDQlpkWElfNVlHXzFpYk1hTmVrMWpQYk5zTnRTeVdNUHRlcHF0NHp1QWFkVmpLcjJNOFFCM1VFb3Z1VlllaUxzZGgwcnZNd3czQWxsS3ZHdE92MHd0SWd1YkVHZUo1cGI2ZUVEWnBFMTllOHFTcG1KYUE3SERNZnpSYXFNNjJ4MXp6QWNTM1J3?oc=5",
-          "published_at": "Thu, 24 Dec 2026 10:47:42 GMT",
-          "lang": "en",
-          "tags": []
         },
         {
           "title_original": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
@@ -253,15 +253,13 @@
           "tags": []
         },
         {
-          "title_original": "Middle East LNG Industry Remains Hostage of Iran War: Bousso",
-          "title_ja": "中東のLNG産業はイラン戦争の人質のまま：ブッソ",
+          "title_original": "Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says",
+          "title_ja": "イラン戦争の影響で今年の世界の石油供給は需要を下回るとIEAが発表",
           "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3IwT2k1SnNjVVd5NkI0RWMwQXIyVE1EUnRRdlNSd3JVUXN2OXpnWHAwLTRZVjh1cjdpbmdYRm9hdXQzWFlrb0JtQXNoWXRuVXFYODk2SDJpblNFV3hNNlBBb2tYZ1hQSW44VnNvZXVPYy1mUmZxb3NOb1JiNV9WYV9kS0s1azMtd3hKUFdZa2Q1c0Mw?oc=5",
-          "published_at": "Thu, 24 Dec 2026 11:01:55 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaVBlWG5DSkFCVzhjMTZxbjlfMkxvZXZwdmJrUlZEUkx2Nm8xRnJRZC0zZFhna0p6VHJ3WTFpSEpCbjN4UHBOQ25lTVNaTFh3RmtRNXl4cWpFZzVLNXJhQ0d3MHg4RHNqSWN6V1g0Q2Nhem16ZkhubU1oVjJyME1hakxRUF8xRVJuZHNGQU5NYk0zeWgzNkt4ZlFnR2hoVEVSV0VabXBNcmdBZw?oc=5",
+          "published_at": "Fri, 25 Dec 2026 08:38:30 GMT",
           "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
+          "tags": []
         },
         {
           "title_original": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
@@ -298,15 +296,6 @@
           "tags": []
         },
         {
-          "title_original": "ロシア軍の空爆により、トゥアレグ族の反乱軍はキダル市から駆逐された。",
-          "title_ja": "ロシア軍の空爆により、トゥアレグ族の反乱軍はキダル市から駆逐された。",
-          "source_name": "Vietnam.vn",
-          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb1BNR0NkdE9lX3h1TXJfdHJzTVdqeUdtbDlaeGRMZ3NWcHdIcHo4OXpMSWxoVXF6ak1lOVQ3MmtDeTZwTXJORVU1WEpmMDlqMU03ZFN1M0NIQmRyd1ZLR0xXcEJmWUtwdS1aSE13Sms5OGVCVzFxR3QtbUVnak9QZFhTYS1MVm5OT2ZjVU5nTHYwX3hJTVpwb050SXlsWW53SDRZ?oc=5",
-          "published_at": "Thu, 08 Oct 2026 07:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "ウクライナ危機下で存在感を示すフランスの原子力産業 ――欧米とのエネルギー協力とニジェール産ウラン調達の行方",
           "title_ja": "ウクライナ危機下で存在感を示すフランスの原子力産業 ――欧米とのエネルギー協力とニジェール産ウラン調達の行方",
           "source_name": "笹川平和財団",
@@ -321,6 +310,15 @@
           "source_name": "ジェトロ（日本貿易振興機構）",
           "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ob2xxWGptaFpJeUVnWHJIckpVVmo2U2dUblZxRmpzVXA0TGo1dHJNMTk0dUZqdVI1aGNLR0x5eU1MYWhVQlVuTlRFYlozd2NNWkgzYXN1ZmpNSXdmYnlMOWVvOEtNX09xMHBnNmNsaE5SNGdD?oc=5",
           "published_at": "Tue, 19 Sep 2023 07:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "仏、ニジェールから自国民退避へ 紛争激化の恐れ",
+          "title_ja": "仏、ニジェールから自国民退避へ 紛争激化の恐れ",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oQ2ZsRjZLVktmT0ZCQjBfQTV1eXd1eXpMNkxfTUZJYkVvVkVTQjRXam1aR3JmTFppX1JxaENGS0pFQzZqUmI5OW0wNFlURUkyQzE1N1NHWEFFUllHTzhzLTBYbw?oc=5",
+          "published_at": "Tue, 01 Aug 2023 07:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -357,15 +355,6 @@
       "label": "コンゴ民主共和国東部",
       "items": [
         {
-          "title_original": "コンゴ、コバルト輸出全面禁止を再導入－価格が1ポンド20ドル割れに下落",
-          "title_ja": "コンゴ、コバルト輸出全面禁止を再導入－価格が1ポンド20ドル割れに下落",
-          "source_name": "BigGo ファイナンス",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pSnVzLWMyTTg4enFBNmd5RGR4bG9yS0FsYTJWaVZzbHU0dVVKUGVaZ1dSQUdNdFhjZ0tweHFidGFpSnk2NFY1STI5VFIzVThYOW9xOXVXTkphYTdCcXhKbGJJZ1NDV0NiRGx1X0U2aUVLdXB6?oc=5",
-          "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "コバルト採掘業界は人権の失敗だ――何をする必要があるのか",
           "title_ja": "コバルト採掘業界は人権の失敗だ――何をする必要があるのか",
           "source_name": "World Economic Forum",
@@ -375,11 +364,11 @@
           "tags": []
         },
         {
-          "title_original": "コンゴ民主共和国で武力紛争激化、エボラ封じ込め「ほぼ不可能」に WHO",
-          "title_ja": "コンゴ民主共和国で武力紛争激化、エボラ封じ込め「ほぼ不可能」に WHO",
-          "source_name": "AFPBB News",
-          "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDdUdKamFoNHZPWHBXeG9pRHUzSUpKNWFwaEIzR0pSalREbnZnRWMzeXFOSkRvZldvdDhoeUE4b2RLTkIxaEJhWDZ4T0tBanU4WHfSAVRBVV95cUxNRkVvMFBpTFUzLV92aG5nam9DTFY4SkR0bHdKQ2FYQkxNSVZpMm9OMWpfckNycWJfY3FtM0VHRUpacU53MlRyOS05aEpwaGs4aEg3eTc?oc=5",
-          "published_at": "Mon, 07 Dec 2026 01:42:56 GMT",
+          "title_original": "コバルト価格が高値からほぼ半減、コンゴ民主共和国が11月末に再び輸出禁止措置",
+          "title_ja": "コバルト価格が高値からほぼ半減、コンゴ民主共和国が11月末に再び輸出禁止措置",
+          "source_name": "BigGo ファイナンス",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZeDNoQUFjRG5pLS13bkNnRUk0VGFzaldpbGR2V1NLNVNKLUxpam0wT2JzbDR4MW5qTWpHUjVIODM2cEVNczRqdHB4ZEZJZ09ydEVRZzlIckhySWNtbzFXUlZKcFZpM3lXd2owRndXWEFXNGhD?oc=5",
+          "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -393,6 +382,15 @@
           "tags": []
         },
         {
+          "title_original": "中国に輸出されたコバルト鉱石にウラン混入疑惑、コンゴが調査へ",
+          "title_ja": "中国に輸出されたコバルト鉱石にウラン混入疑惑、コンゴが調査へ",
+          "source_name": "AFPBB News",
+          "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOTkliSXR5V0dqY3hDS0x6U3R3SGhUZFdyU3p1TVltcWpvQUpvc0lKZnZRMVVzLWxQTUhiNm1KUFgtZzNVWU9EVDFQWFVKcy1KWEHSAVRBVV95cUxNMzd0NS1oU0xteHcyb0VpdlJQSUZ1dTVMaTQtQXFwUkttd2ZoTDRmRDk3N2FpS0gycVpCZl9oZVBJVVJaN0UxTDA4cVNqWjVNMHQxdmc?oc=5",
+          "published_at": "Sat, 08 Aug 2026 03:45:16 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "Ongoing fighting in eastern DR Congo threatens efforts to contain the Ebola outbreak",
           "title_ja": "コンゴ民主共和国東部で続く戦闘により、エボラ出血熱の流行を阻止する取り組みが脅かされる",
           "source_name": "DW.com",
@@ -402,20 +400,20 @@
           "tags": []
         },
         {
+          "title_original": "Hundreds of children celebrated Christmas in the conflict-hit city of Goma in the Democratic Republic of Congo on Wednesday, December 23. \n\nAn event dubbed “Santa’s Village” offered children a temporary escape from the hardships of conflict through gift-giving, dancing, painting, and games.",
+          "title_ja": "12月23日水曜日、紛争に見舞われたコンゴ民主共和国のゴマ市で数百人の子供たちがクリスマスを祝った。 \n\n「サンタの村」と名付けられたこのイベントでは、プレゼントを贈ったり、ダンスをしたり、絵を描いたり、ゲームをしたりすることで、子どもたちが紛争の苦難から一時的に逃れることができた。",
+          "source_name": "Facebook",
+          "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOTlDOHR4X1VOS3M4aFB1X09GR25CRlVoVHJyNTBHVTZkUGotR19OdmtLLXg0SXU5ODdKd1RGbDVGaWVtQmRsWUkxMDBVQ3pVWF9IWmI2dC02WHRFU2JRc2JIdFNzMkhPYlBkZWJFT1VFSjI5TGVVRzFvOEVpT1hnOFVLQ3BjMzJLZjV5eE1VbDlaMmFRUGVWTWZSRExzUXlCaG1IN3dST0YtbjBiTU1LZ0FvRGhoWG54bjMwbS12WjZPejRTc2Z4ZEhGTFI1WkduZkVtVVE0aw?oc=5",
+          "published_at": "Fri, 25 Dec 2026 13:10:09 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
           "title_ja": "コンゴ民主共和国の首都で洪水により少なくとも115人が死亡、5,600世帯に影響",
           "source_name": "Al Jazeera",
           "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmY3MzdLLVJzeWJrVmVTSWs1Z3hwTUhMTXJqYy1rSGFzalNyTUZzSHhlY3lscTJIQkhhY0E0VXBQQUdTbTNKQk5jdG4tSjZWcEFqY09kU1NOWHhUUUhNNHVmd1puclpkVFBEelNLMTBjU3RVWUVuT2F5WDVoMVpIVzd3cEVDdm5NckpoUVl3ZDNoTnp3MGRYOWFQdWpTZW9BNTg5SGRRN19VU29MMnpma1JqNNIBuAFBVV95cUxQcjJZZnB0N1N6NDd3UjFOUnliTDBCZTZvUS14SG14Z00yYUgxRVBNaG84eXhGYTlCbFhJVEc2WW9JVEZDNmhkSk1SU0F3WGZnWTd3ZzR2TU1DR0lXYjBUdm9pYnl6b1VqQWVsNVBQUVNHR2pTQW9LNUQ4R2w4YVdiNG9FZjlka0g5RjVvRjRFVnFuRXJiLWl4UVRrdjlaZ0w1Ukx3RWN6ZWZvTS1RVW5nTm9rVng4N29N?oc=5",
           "published_at": "Fri, 25 Dec 2026 05:24:50 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Hundreds of children celebrated Christmas in the conflict-hit city of Goma in the Democratic Republic of Congo on Wednesday, December 23. \n\nAn event dubbed “Santa’s Village” offered children a temporary escape from the hardships of conflict through gift-giving, dancing, painting, and games.",
-          "title_ja": "12月23日水曜日、紛争に見舞われたコンゴ民主共和国のゴマ市で数百人の子供たちがクリスマスを祝った。 \n\n「サンタの村」と名付けられたこのイベントは、プレゼントを贈ったり、ダンスをしたり、絵を描いたり、ゲームをしたりすることで、子どもたちに紛争の苦難から一時的に逃れさせる機会を提供した。",
-          "source_name": "Facebook",
-          "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOTlDOHR4X1VOS3M4aFB1X09GR25CRlVoVHJyNTBHVTZkUGotR19OdmtLLXg0SXU5ODdKd1RGbDVGaWVtQmRsWUkxMDBVQ3pVWF9IWmI2dC02WHRFU2JRc2JIdFNzMkhPYlBkZWJFT1VFSjI5TGVVRzFvOEVpT1hnOFVLQ3BjMzJLZjV5eE1VbDlaMmFRUGVWTWZSRExzUXlCaG1IN3dST0YtbjBiTU1LZ0FvRGhoWG54bjMwbS12WjZPejRTc2Z4ZEhGTFI1WkduZkVtVVE0aw?oc=5",
-          "published_at": "Fri, 25 Dec 2026 13:10:09 GMT",
           "lang": "en",
           "tags": []
         }
@@ -461,6 +459,15 @@
           "tags": []
         },
         {
+          "title_original": "Keen Sword 27: China shadows biggest Japan–US military drills near Taiwan",
+          "title_ja": "キーン・ソード 27：台湾付近で最大規模の日米軍事演習を中国が監視",
+          "source_name": "DD News",
+          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWxWOTV1N3FjWTl5bmpMcmpTM2huRXpBUURsbF80dnhIaGk1RWVncWpvWnJFT3YwM21iWEpxTnNaRFo3Y3U5T2NsOFRVcEM5RllFaEt1aG1EUzVRNmpsbk5fY3RTY0NILUc0NVViYnVxd3N3bHB6OXR0Y0t1a0RfaWc5YXNWendaaXo0TzVBY3kwa0Q3ZnZTdF8ydGVIdWc?oc=5",
+          "published_at": "Sat, 26 Dec 2026 03:27:30 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Taiwan Strait stability vital to India's interests: Taiwan envoy",
           "title_ja": "台湾海峡の安定はインドの国益にとって極めて重要：台湾特使",
           "source_name": "中華民國僑務委員會",
@@ -475,15 +482,6 @@
           "source_name": "Stagecraft and Statecraft",
           "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS1JxR3ZFcGlNdkJqMTByUU5mRjlTRkYxOGg2ajlMaUNkTndPZlZPQXUweERENVd5bml5UEpza3E3ZjRyUUtqNGxxR2lqYThtUVNBNlNfYml4eE9BdVN3SVA2dkludTI4YTZXRVFOWVVCR0RvSTNKWHExSTAwMDJNVTNHT0EwbU4xaEJneW5fUjFoN0lyVHpj?oc=5",
           "published_at": "Fri, 25 Dec 2026 17:55:17 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Republic of China Army Deploys New U.S.-Supplied Abrams Tanks For First High Complexity Combined Arms Operations",
-          "title_ja": "中華民国陸軍、米国が供給した新型エイブラムス戦車を初の複雑性の高い連合軍作戦に配備",
-          "source_name": "Military Watch Magazine",
-          "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1dJaXBNUlplTXA2OVFXanA1dWlTX3lKRnNUeV9RNWppM250Nkl1OFRtZ1BrSGVPVXZJTm8zN1BuejBlazZtWm02X0FLbzIyUklNbkh3MVNfcjBpX1poVFVXb29iMjB4bmxkWm5ZYlVrT0k0UUtnQ3RaRkhTbjlNeTZ2eW1fWG1LTHBzUFdMYTNEQQ?oc=5",
-          "published_at": "Fri, 25 Dec 2026 21:21:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -541,7 +539,7 @@
         },
         {
           "title_original": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News",
-          "title_ja": "米国、世界の石油市場を混乱させる封鎖の中、ホルムズ海峡で機雷敷設船を標的に - ABCニュース",
+          "title_ja": "封鎖で世界の石油市場が混乱する中、米国、ホルムズ海峡で機雷敷設船を標的に - ABCニュース",
           "source_name": "ABC News - Breaking News, Latest News and Videos",
           "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
           "published_at": "Fri, 25 Dec 2026 10:12:02 GMT",
@@ -613,7 +611,7 @@
         },
         {
           "title_original": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook",
-          "title_ja": "紅海攻撃でコンテナ先物相場は上昇、しかし供給過剰は依然2027年の見通しを曇らせる",
+          "title_ja": "紅海攻撃でコンテナ先物相場は上昇、しかし供給過剰が依然として2027年の見通しを曇らせる",
           "source_name": "Kuehne+Nagel",
           "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTZuOWE1ZEFaUmlqQnc5YU1uUjk5WGllR0w1NzJfbkNWSnYwbDZWMGkwRzZtNVJlQlJiV2k5RnJGWjBSNy1XWWtwQXRBLTFZSVEzZXU5S2haOFdpaGswSkJiMi1xWnRSVjVnd2dwZVNNZ1Z0MUtLY0tfUFRBRkRmMV83V1J4YnhJZGFvYXR3?oc=5",
           "published_at": "Fri, 25 Dec 2026 09:00:00 GMT",
@@ -685,7 +683,7 @@
         },
         {
           "title_original": "EXPLAINER-Hormuz crisis throws spotlight on world’s largest ‘chokepoint’ – the Malacca Strait",
-          "title_ja": "説明者 - ホルムズ危機は世界最大の「チョークポイント」であるマラッカ海峡にスポットライトを当てています",
+          "title_ja": "解説者 - ホルムズ危機は世界最大の「チョークポイント」であるマラッカ海峡にスポットライトを当てる",
           "source_name": "DD News",
           "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2V0bzNxcXZEWkZtbjRlVXZKOVhLMExPUWpBYURjenFfNl9NWUxpWlN1NEU0TDlYc0ZORXp6ODhaNFdJckN1SzhnbFJjTE4wU0thblA5U3NINjdIR3JrTG1fS3NYTVd3VUY2bDk0THhpbFhEUkktS2p2T2ZlU1pWeEd1elJfNmc0Uzl2clVBZFdIaG1Nc2Jmbjl0QkJBR0NvX3VvTlNYMVluMFBNX19nYjJyb3Y?oc=5",
           "published_at": "Thu, 24 Dec 2026 18:40:47 GMT",
@@ -937,15 +935,13 @@
           ]
         },
         {
-          "title_original": "【独自】中国、レアアースなど輸出規制を強化 “輸出管理違反”企業に 摘発件数は去年の2倍近く",
-          "title_ja": "【独自】中国、レアアースなど輸出規制を強化 “輸出管理違反”企業に 摘発件数は去年の2倍近く",
-          "source_name": "ライブドアニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qVGVENk9aSmRJRGZ4djF6eGE1cFkzLTg3WVFGcmNzZDNXSm1WVW5teUxTZ3VrOHJwd043VEVLZlZoRUJ5QlRSN3Ryc09CaGNlaHNEZUZzZWZUdkFvQ1FB?oc=5",
-          "published_at": "Tue, 22 Dec 2026 15:52:01 GMT",
+          "title_original": "中国税関がレアアースなどの摘発強化 翻弄される日本企業…どう対応？【 #きっかけ解説 】（日テレNEWS NNN）",
+          "title_ja": "中国税関がレアアースなどの摘発強化 翻弄される日本企業…どう対応？【 #きっかけ解説 】（日テレNEWS NNN）",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QekNjVUlwVl9hOU9HaEduNlV2dk5TY3BHUWQ2V2M0Nzg0TmVjc3UwTm5sU1B0N3RTMWxmelZ4dmNfN2FmUnZ6WW5rajhBbF9rWWZmZVpxREduZzZWSVhMOHY4dm15V2FYWElDZHg2VTZkTjIyeGQ1ZVo3ZHRXcVk?oc=5",
+          "published_at": "Wed, 23 Dec 2026 03:35:00 GMT",
           "lang": "ja",
-          "tags": [
-            "規制・制裁"
-          ]
+          "tags": []
         },
         {
           "title_original": "米レアアース関連株が軒並み高 半導体輸出規制で中国が対抗措置の思惑",
@@ -959,11 +955,11 @@
           ]
         },
         {
-          "title_original": "中国、「レアアース輸出規制」拡大を検討…米国の「半導体規制法」への報復 : 中国•台湾 : 日本•国際",
-          "title_ja": "中国、「レアアース輸出規制」拡大を検討…米国の「半導体規制法」への報復 : 中国•台湾 : 日本•国際",
-          "source_name": "ハンギョレ新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14VnoyVXJQcmtIeE5fRENfa3RzV045VEZOWGZlZmJZUGdUZEM4Y1VxNlRhVjc1UkljNWxTaGIyVFNoT0RucFMzOFJNU0FBZEVubnZ6SGxqeDJaVDZRaHJxM1JsRkJ0cGZEMTBVcw?oc=5",
-          "published_at": "Wed, 23 Dec 2026 22:34:00 GMT",
+          "title_original": "【独自】中国、レアアースなど輸出規制を強化 “輸出管理違反”企業に 摘発件数は去年の2倍近く",
+          "title_ja": "【独自】中国、レアアースなど輸出規制を強化 “輸出管理違反”企業に 摘発件数は去年の2倍近く",
+          "source_name": "日テレNEWS NNN",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUy1XNTNtZjlWMDlMV2g5b1pEcnlKeEluSVhpTm1nOEoxZURKdXd1ZzA5YkhiWmhkRHJuejBiZFJqWnhaVjVvLUVVb1NEcFJpbllWNWRSZUVIWGhwUUJTZldfZE93UVVYRkJIcW15N09OQlY2a2RwRXJWMHNhbVlaSGpFZEs?oc=5",
+          "published_at": "Tue, 22 Dec 2026 15:52:01 GMT",
           "lang": "ja",
           "tags": [
             "規制・制裁"
@@ -1063,10 +1059,10 @@
         },
         {
           "title_original": "Kazakhstan boosts oil exports to Egypt nearly 6-fold",
-          "title_ja": "カザフスタン、エジプトへの石油輸出を6倍近くに拡大",
+          "title_ja": "Kazakhstan boosts oil exports to Egypt nearly 6-fold",
           "source_name": "Trend News Agency",
           "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zWGRvQ1F4bm1tbmp0alJtTHphcUxXbWdGRnRHU181b2NrMy1Cd0VJTTA3T3VXQ0ZibG9FeTJuMUhyTXZZNkhsN0F6Vmt4UUJadm9JekZYQUoxQlpueHNF?oc=5",
-          "published_at": "Sat, 26 Dec 2026 04:20:58 GMT",
+          "published_at": "Sat, 26 Dec 2026 00:07:00 GMT",
           "lang": "en",
           "tags": []
         }
