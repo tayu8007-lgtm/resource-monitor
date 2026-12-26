@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:25:15.389413+00:00",
+  "updated_at": "2026-12-26T15:24:58.328705+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -9,11 +9,29 @@
       "label": "世界の戦争・紛争",
       "items": [
         {
+          "title_original": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で",
+          "title_ja": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で",
+          "source_name": "CNN.co.jp",
+          "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xRlhWOTVJZzFjYWVlLVNCVXhlYzV4UmV2THQxNG8zQy1sYjRKX1M0dFdNQ2JGTVNoVjJmQzdmcXIxMUxrOXVhQXVXVG9SUkFtd2lV?oc=5",
+          "published_at": "Sat, 26 Dec 2026 04:52:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃（BBC News）",
           "title_ja": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃（BBC News）",
           "source_name": "Yahoo!ニュース",
           "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdnF3eUdpT1Z6Q3Y2SkVfY1VIWFI2MDNYWl9CY2JKTDRkaVdSaTRVMGoxOUpfM2FtRGVWcHJTR3JWTXRmOG9qal8zWE5VZnZwYTBiZW55OC1RZnBqVlVuTVBnRENEU1F5NTJjSWZZU040cU42dGk3NGR5Ums1TjQ?oc=5",
           "published_at": "Sat, 26 Dec 2026 02:56:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "ウクライナ、クリスマス停戦が終了 直後に首都キーウにミサイル攻撃",
+          "title_ja": "ウクライナ、クリスマス停戦が終了 直後に首都キーウにミサイル攻撃",
+          "source_name": "朝日新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OOFhMbVZTU0hnWmtZYlpTQjNFTl85TzBmTVM5YU1LQTRRRzBFMkVfMWZqU1h0MDBYcHNlMEpTYlN5TFBqcmE3SmZVaHZIazJ2dkhJWDFhVGxDWmVYRzR4OG56eUJTeU0?oc=5",
+          "published_at": "Sat, 26 Dec 2026 15:10:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -27,21 +45,12 @@
           "tags": []
         },
         {
-          "title_original": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
-          "title_ja": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
-          "source_name": "BBC",
-          "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hRG1GcmpKaXFlVVFSaC1OR3dwcWNPSzdDaEw1SmUtTjd1VHBicWc1QVpxWWY3cE9lTzdJMGJtS0w5RmtoNFpZV0RMeGlydUp3RGNuWlRFWm1XdTBGQ2k0atIBZkFVX3lxTE9TRzhIY2ZnQ1NoaldxX3MzUTNLTXBTNXRzaDNwbUtTcGQ5dVJoZXhhNUtMcHlFYXFkckxBemxiVk1qMXRTNlVkMXh0SVVqaTM3MG0yZGJ4ZndVb1ZyWEZjZW9LZ0dGUQ?oc=5",
-          "published_at": "Fri, 25 Dec 2026 02:13:18 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "ロシア、クリスマス停戦終了直後に攻撃、キーウで1人死亡",
-          "title_ja": "ロシア、クリスマス停戦終了直後に攻撃、キーウで1人死亡",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZkpvOWpVQ2d3bXhrWlJfcVRKRXNCTHd0ZjN4OURyakdxU2VSaVk0bmRrVnJnUkpFWlBENE9XUmN0N3MzeG1oUHdGN3hZTVpBVFlidzNNbTZQUktweF9BMC01YjlfQWYycVgtcEZlSGtrcDgzTzdHNFltdTIxZGJhbXJRdXRkdw?oc=5",
-          "published_at": "Sat, 26 Dec 2026 09:38:53 GMT",
-          "lang": "ja",
+          "title_original": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+          "title_ja": "クリスマス停戦終了、ロシアがキエフをミサイル攻撃",
+          "source_name": "AFP.com",
+          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xZVNNejRPTGdZYW5Gam9ZNHYwbV8teW9KbndtbU51XzlwNHQwQkFiNG5iY3p5aXdIUVRTLU81M3JvVFVQZ0FmZzNqOERkZ2lCLTI3TUFjV0RQclNRQy01aUxpZGctTF9MOUdFQWpvVnBlSzFZMEg3VnVVZ3dwUQ?oc=5",
+          "published_at": "Sat, 26 Dec 2026 09:56:15 GMT",
+          "lang": "en",
           "tags": []
         },
         {
@@ -59,15 +68,6 @@
           "source_name": "NBC News",
           "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5",
           "published_at": "Sat, 26 Dec 2026 08:17:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Ukraine War, Day 1,766: Russia Fires Missiles On Kyiv Immediately After End of Christmas Ceasefire",
-          "title_ja": "ウクライナ戦争1,766日目：クリスマス停戦終了直後、ロシアがキエフにミサイルを発射",
-          "source_name": "EA WorldView",
-          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnlqQm1SUFhzaEt5QkR2WWUzSWRkNmExdDJuODNXc3FEZGppYXd6RVROUEhZQUpMSy15TlQ5b19zREJUT2NNbmgtUXJvTnIwS3JQbjdwOWphVzRJLU5CZjRiZC1xamM5aFdtMERTVEoxWXdGV3FFZlZXVkJiRnRJN21iSnVjdjBraDlPbUVKb3NtRl9MVG43Q1VaOGEtQQ?oc=5",
-          "published_at": "Sat, 26 Dec 2026 09:21:21 GMT",
           "lang": "en",
           "tags": []
         }
@@ -269,11 +269,11 @@
           "tags": []
         },
         {
-          "title_original": "Middle East war: From Kuwait drone attacks to Hormuz tensions, the latest updates for UAE residents",
-          "title_ja": "中東戦争：クウェートの無人機攻撃からホルムズの緊張まで、UAE居住者向けの最新情報",
-          "source_name": "Gulf News",
-          "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZVVRQmxpLTMycnhkbFdmX25CS0RZWDkwYVlBd05fbzR5aENFeHNLaGhycVdnQmsyUDctdFJ2VFMxbnU3NHpKZXp0dUh0a0xBNmJla3hLY2dzQ01OWFByNi1Lc3VoZFU5bmRrQVVmd0o1MldJSm5NdWFEdkd0YWJSMEV6UmpORDBBY3hhVk5JOFJWWTlUUk1sV2poNTBnME5feHpjU01iT1FfbVM1RWNoaXZub1FONzZPVjZwM3dEN21sZmNsR3Z1cmlsdE5MbVd3d0tVSXczcErSAesBQVVfeXFMTkt5Q0xnN0RBOHlSNWtTTnp0YlpILWhkRmNIQ3FTSE1fYjBGZ1BZYUZyVVJHY1lpYmpEZ3lKdXlqS0hVY1RfaHhWU1BUdXBUTTNNVlVfVHB2aWM5dEROazJPNENyZ3YtZkNPMXZXVlBUSFRBNENEeG1mU3IxX243NERYTm9JanF4NG9KM2lZV1NBTG02eGNKcDFGYXlrTW5PaUthZGpWVXZKMVhzV3k4bHpzRUp5VDI2aUNuWjA0UUs3aG1nelFrdi1vOHo0VGdaN0ZXU2hIODVkdDFBRm5XTmdvRkVydnlnbU9rcw?oc=5",
-          "published_at": "Sat, 26 Dec 2026 05:52:57 GMT",
+          "title_original": "World Faces Largest-Ever Oil Supply Disruption on Middle East War, IEA Says",
+          "title_ja": "中東戦争により世界は史上最大の石油供給障害に直面するとIEAが発表",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOWtjSVEwbUNJREVxanlFRzZYV0NFbmFEdUtpelF1MTgxOVluNTQ5dmJFZnVJQWRwaUhpLWVOektSUzZfREVxSmtCRXNjaXl0cE5SOW5NWkdBOXpGdE9sbmFYR25zZHZubG1KbTBJWHo2T2pmNE9wMDZPME9xTWwwVThnRXlRb2ZkTXFzN2xCbjdlX0Q3dWJ2dDdQblVFT0NNUVdsVm56Vno?oc=5",
+          "published_at": "Thu, 24 Dec 2026 15:32:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -319,15 +319,6 @@
           "tags": []
         },
         {
-          "title_original": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "title_ja": "ボコ・ハラム、ニジェール国境付近でチャド兵士56人を殺害、軍発表",
-          "source_name": "BBC",
-          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMTIzRzl3b25HM3NNQU5ET1NzSU1rc0ZnTmFoZW9IVnB0WXZZTElPZE1UTTFNVEF6NnFQc1NXSUEwbTUwYXI3R2Fic0IyYW50YzlSeVVvMk1KY0U?oc=5",
-          "published_at": "Sat, 26 Dec 2026 08:34:20 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
           "title_ja": "ブルキナファソ、マリ、ニジェール、AES同盟を「不安定化」させる陰謀に警告",
           "source_name": "Al Jazeera",
@@ -337,11 +328,20 @@
           "tags": []
         },
         {
-          "title_original": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
-          "title_ja": "チャド首相、ニジェール国境近くのボコ・ハラム襲撃で兵士56人死亡と発表",
-          "source_name": "The Defense Post",
-          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkRtQ1pOVE4ySVVsVXJLeTAtMGxvbjVYeUItV194cWRCdkptZDBISm9mRGswQ3V5U3VIbXJabWZkMk5uV1VqVUc0cEprWXZJLXo0c1ZaZ1kxRC04NFEtb1pZcENZazBxSDlHRDhwcHpGNl9mX3pHc3lPZTAzNkE0REJFelpwUGQ4UHZneFV2bmtsYnNGbDZqQWxTMmttdzV4d3FMNkxSQ3gyUQ?oc=5",
-          "published_at": "Sat, 26 Dec 2026 04:17:02 GMT",
+          "title_original": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "title_ja": "ボコ・ハラム、ニジェール国境付近でチャド兵士56人を殺害、軍発表",
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMTIzRzl3b25HM3NNQU5ET1NzSU1rc0ZnTmFoZW9IVnB0WXZZTElPZE1UTTFNVEF6NnFQc1NXSUEwbTUwYXI3R2Fic0IyYW50YzlSeVVvMk1KY0U?oc=5",
+          "published_at": "Sat, 26 Dec 2026 08:34:20 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Women Are Building Peace on the Ground. It’s Time They Shaped It at the Table.",
+          "title_ja": "女性たちは現場で平和を築いています。テーブルでそれを形にする時が来ました。",
+          "source_name": "Welcome to the United Nations",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnhFbjlJU3Jxckw1bl9yNXEwdlU5MFM2WlMzYW1lYnlUeHBETDQ2bnk2Ykl3UmVjX3VIbzlKWjZFNWlNeHJqeTE4VEtqMDdRdlUxeVF6bTFkeGVaYm9FSllZTmY2TzRPbDZvMXVkRU5LX2ZGSnRlQ3lVdGR2YUF5ZGN5bXpzaU9MbTFDOVRSei1HVXQwdjMwR3ZSdTdHc0RpT2Joa3NPRnRZTU52ZE5qSDNFZ1I?oc=5",
+          "published_at": "Wed, 23 Dec 2026 21:32:46 GMT",
           "lang": "en",
           "tags": []
         }
@@ -534,22 +534,20 @@
           "tags": []
         },
         {
+          "title_original": "Strait of Hormuz Oil Spills: Everyone Is Poisoning the Gulf",
+          "title_ja": "ホルムズ海峡原油流出：誰もが湾を汚染している",
+          "source_name": "www.ahmedshihabeldin.com",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CcVIyeHB1S2h5TllPVWp6MW1pU0p5NjR5X2pvVzR6d2VZWHROT2F1dkd1MGJMdy04WjFsVTlQcTJCWWhxRDhBWHU5dkpNUlFpTEhVdjNBOXB6aUNnMkVxVDZtUXc2X3VMVUlPenc3Vng1NjdnUXc?oc=5",
+          "published_at": "Sat, 26 Dec 2026 14:48:04 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz",
           "title_ja": "イラン、ホルムズ海峡近くで機雷に衝突後、別の石油タンカーが火災発生と発表",
           "source_name": "Anadolu Ajansı",
           "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLTBCRjZXZGdtRmlyOHNpeXoxaFB0MUdGdzQ0RHMtU2o3eUNaM0phNUxQbWkyZVV6WDZveDBUNjR6c2dCM0xVYzYxd2t2RFpnWGk2VVRqTWZ6UEJTbGZUZ0RrVDdOc0lCUkVKeTFEbDhSNFZpSTVKeGFWTjBTTmhhdU5uaENWMUtjd1VIV3FmX3lPeFFNN1gzdXBDZ0hPUXhhOVZtZUhVUVpaM1NfcC16Tk85a0tPcklnM05WVnhHekxNY1R1WTB3?oc=5",
           "published_at": "Sat, 26 Dec 2026 09:11:59 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
-        },
-        {
-          "title_original": "Two Oil Tankers Explode in Western Strait of Hormuz",
-          "title_ja": "ホルムズ西海峡で石油タンカー２隻が爆発",
-          "source_name": "WANA News Agency",
-          "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rR0tNcHo3V3loOWYzMGEwa0Q0UlFTaUhVczdQVWE3U1pmLXFCRHA4a1d0QnpHVWFFZVVvY21HTGxzX3ktX2c4UkczTlo3cWdMQXp0cFJqeGc3eWF0Q2EzV0xBQjd5RVo0UlRXbkRSbFBUSExUblZJWXUwYw?oc=5",
-          "published_at": "Sat, 26 Dec 2026 12:15:21 GMT",
           "lang": "en",
           "tags": [
             "海運"
@@ -677,7 +675,7 @@
         },
         {
           "title_original": "EXPLAINER-Hormuz crisis throws spotlight on world’s largest ‘chokepoint’ – the Malacca Strait",
-          "title_ja": "解説者 - ホルムズ危機は世界最大の「チョークポイント」であるマラッカ海峡にスポットライトを当てる",
+          "title_ja": "説明者 - ホルムズ危機は世界最大の「チョークポイント」であるマラッカ海峡にスポットライトを当てています",
           "source_name": "DD News",
           "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2V0bzNxcXZEWkZtbjRlVXZKOVhLMExPUWpBYURjenFfNl9NWUxpWlN1NEU0TDlYc0ZORXp6ODhaNFdJckN1SzhnbFJjTE4wU0thblA5U3NINjdIR3JrTG1fS3NYTVd3VUY2bDk0THhpbFhEUkktS2p2T2ZlU1pWeEd1elJfNmc0Uzl2clVBZFdIaG1Nc2Jmbjl0QkJBR0NvX3VvTlNYMVluMFBNX19nYjJyb3Y?oc=5",
           "published_at": "Thu, 24 Dec 2026 18:40:47 GMT",
@@ -685,11 +683,11 @@
           "tags": []
         },
         {
-          "title_original": "Beijing's Expanding Influence In Myanmar Carries Wider Implications In Bay Of Bengal Region",
-          "title_ja": "ミャンマーにおける中国の影響力拡大はベンガル湾地域にも広範な影響を与える",
-          "source_name": "Mena FN",
-          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2duTzBfS1hvSm43UGkzTXdEcHFtT1AwT0syNWc3NXctMzRTUlhITXNabWdxc2lCbXdEeHN5VU1kMjdKd0Y3WDlxSndIUGJ2R3lLdjZfdVNDZF95Y2kwQnJ2ekVUcUpzNmZCWFJxbkViakV6dnFfWGJNcGJLUXpyeWI5bllLa1FXaFNTemlMTWNVWHpZT2FhTzJQSGtOTmhYeWxVT21OR3pVcDYwbU1xNTY4bDFhYnQwWDVWdQ?oc=5",
-          "published_at": "Fri, 25 Dec 2026 16:00:19 GMT",
+          "title_original": "From the ANI Archives: Australian-Indonesian naval relations",
+          "title_ja": "ANI アーカイブより: オーストラリアとインドネシアの海軍関係",
+          "source_name": "The Australian Naval Institute",
+          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObzhMTi14UGpRSHpCYmlTbjhDdGhjZ0VtZjFmUmRKWXhKZmwxdlNwSWJtTEkzOGtBR0p6d243dzNwa2FBT18zbzZlU3hvSzFfdlNlMFlleDEyNDNmWlFqLXNmcWJtWldxM2RYc2pIWUY4YjBBQXM1Vkw1N1RobWJvRGdRR1VXNGt4ZUZfd3lKMm9JVEZZ?oc=5",
+          "published_at": "Sat, 26 Dec 2026 02:06:47 GMT",
           "lang": "en",
           "tags": []
         }
@@ -894,7 +892,7 @@
         },
         {
           "title_original": "Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues",
-          "title_ja": "アングロ・アメリカン、流出事故への作業継続中チリ銅鉱山の停止を延長",
+          "title_ja": "アングロ・アメリカン、流出事故への作業継続中、チリ銅鉱山の停止を延長",
           "source_name": "WSJ",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2pRUVI0TkhGUGtESUpRUHlzZGxXT2RNaWFJalM0UjIxNTZsdmZXd2g0TTZ5TVJ2bXd1STI3cGJkX2JCRFduTWRrNDRscEVNZ2NSTjFNTEQtMUV1Ym5wUC1oQWh5Z0FWTDl0Z2JRSUZfUFUwMmZqdXZUdGdUb1ZLNm5UcDdlR2dZVUZsV2ZJMG95WEdRNFdLV3FvOVRsVW1pV0FHWjZGYlFfRGZRbVYtVVNkMG8tN1lV?oc=5",
           "published_at": "Thu, 24 Dec 2026 08:15:00 GMT",
@@ -1030,20 +1028,20 @@
           "tags": []
         },
         {
-          "title_original": "Kazakhstan’s oil and gas industry surpasses key targets in 2026",
-          "title_ja": "カザフスタンの石油・ガス産業は2026年に主要目標を超える",
-          "source_name": "Qazinform",
-          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYWZHWEZYdWtVTHByQXRDYzZSZjV1Q1F6ODBfXzUzS25aRm01WU1oeEhDMllzNmVGY3Z0cUtRSXp1ZEpoU2dtREJSYk84WWpIa1hVMjI5MlBpa0ZTbUJoaTh3OUlPMWxfTU90cndVZTFpeXBNamIxVHU5R0tEYjJadTJIQkN3bG5OZU55RDZRckhKdlhEUmNOQ2xjNWjSAZwBQVVfeXFMT0RTZXB4bloxMnJ0OE9RSDJKTnNyUlBJOU1NRXR0UEZoRGUyZHBIVDN3cmhxT1hOcHFMUHU3Y3FFTnNNTDYwOW1EeWxpQ3JScXNNWEZGT19Na3B2X3hNdFZCVGVYYjlqZXRIZVpxQmpvYUtKR1c3Wks1dE9icWhvTVNFUVV6MzZCbTQzNkxrbU9HakNxbVpNY1lqdW9n?oc=5",
-          "published_at": "Thu, 24 Dec 2026 07:14:17 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "News Digest: Foreign Media on Kazakhstan’s Trade, Energy and International Partnerships",
           "title_ja": "ニュースダイジェスト: カザフスタンの貿易、エネルギー、国際パートナーシップに関する海外メディア",
           "source_name": "The Astana Times",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmJjekFzTEIxd2Y3bzdEYk56ZXVfY0U4MTlZbkdFT2UxZS1MY0VBX08zOUpON2RzeHBZNmw1SmdKVVpiSk50QlNrX2JhVDctN3l3dW9PZ004S3NiYlh6ZmhqTUxoa3ZoMmpUNWRKTEhpakRGTUVxQ19rb2pEekZjS2RBLU9wNWU4SUVBWGc2RU5JS2VrZlpHV2hidHFYTWpRRFcwV3pHT3VabGN2Tmt5SnZmbXQwZVZC?oc=5",
           "published_at": "Fri, 25 Dec 2026 11:05:55 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Kazakhstan’s oil and gas industry surpasses key targets in 2026",
+          "title_ja": "Kazakhstan’s oil and gas industry surpasses key targets in 2026",
+          "source_name": "Qazinform",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYWZHWEZYdWtVTHByQXRDYzZSZjV1Q1F6ODBfXzUzS25aRm01WU1oeEhDMllzNmVGY3Z0cUtRSXp1ZEpoU2dtREJSYk84WWpIa1hVMjI5MlBpa0ZTbUJoaTh3OUlPMWxfTU90cndVZTFpeXBNamIxVHU5R0tEYjJadTJIQkN3bG5OZU55RDZRckhKdlhEUmNOQ2xjNWjSAZwBQVVfeXFMT0RTZXB4bloxMnJ0OE9RSDJKTnNyUlBJOU1NRXR0UEZoRGUyZHBIVDN3cmhxT1hOcHFMUHU3Y3FFTnNNTDYwOW1EeWxpQ3JScXNNWEZGT19Na3B2X3hNdFZCVGVYYjlqZXRIZVpxQmpvYUtKR1c3Wks1dE9icWhvTVNFUVV6MzZCbTQzNkxrbU9HakNxbVpNY1lqdW9n?oc=5",
+          "published_at": "Thu, 24 Dec 2026 07:14:17 GMT",
           "lang": "en",
           "tags": []
         },
