@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:24:58.328705+00:00",
+  "updated_at": "2026-12-26T16:27:02.758916+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -18,20 +18,20 @@
           "tags": []
         },
         {
-          "title_original": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃（BBC News）",
-          "title_ja": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃（BBC News）",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdnF3eUdpT1Z6Q3Y2SkVfY1VIWFI2MDNYWl9CY2JKTDRkaVdSaTRVMGoxOUpfM2FtRGVWcHJTR3JWTXRmOG9qal8zWE5VZnZwYTBiZW55OC1RZnBqVlVuTVBnRENEU1F5NTJjSWZZU040cU42dGk3NGR5Ums1TjQ?oc=5",
-          "published_at": "Sat, 26 Dec 2026 02:56:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "ウクライナ、クリスマス停戦が終了 直後に首都キーウにミサイル攻撃",
           "title_ja": "ウクライナ、クリスマス停戦が終了 直後に首都キーウにミサイル攻撃",
           "source_name": "朝日新聞",
           "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OOFhMbVZTU0hnWmtZYlpTQjNFTl85TzBmTVM5YU1LQTRRRzBFMkVfMWZqU1h0MDBYcHNlMEpTYlN5TFBqcmE3SmZVaHZIazJ2dkhJWDFhVGxDWmVYRzR4OG56eUJTeU0?oc=5",
           "published_at": "Sat, 26 Dec 2026 15:10:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃（BBC News）",
+          "title_ja": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃（BBC News）",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdnF3eUdpT1Z6Q3Y2SkVfY1VIWFI2MDNYWl9CY2JKTDRkaVdSaTRVMGoxOUpfM2FtRGVWcHJTR3JWTXRmOG9qal8zWE5VZnZwYTBiZW55OC1RZnBqVlVuTVBnRENEU1F5NTJjSWZZU040cU42dGk3NGR5Ums1TjQ?oc=5",
+          "published_at": "Sat, 26 Dec 2026 02:56:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -319,20 +319,20 @@
           "tags": []
         },
         {
-          "title_original": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-          "title_ja": "ブルキナファソ、マリ、ニジェール、AES同盟を「不安定化」させる陰謀に警告",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTDNXV29XaVpCajQzeVFYQkZYQkRZNlVxVUhTQWFjSWhPODNjcm10bnhmZFZ3blZrd3VmMVVHNkdKM1ZNandvMEpIOTJlalQ4MU4yVTBaX01uUHFKNjByNTBCaWxIU2xWUWU4Tlp3UFhJX05RVTZnanBHN2F5dU5WbXhSMVVlQkVoMXJBd2JlelQwUWVyeS1jU0laMFZSZzFWOU05RHhhTkdRNExyTVUyZS1XbGJCNFJuU1BrbFE4WdIBxAFBVV95cUxQd3ZoZzByWkpQSUczWE9YeEFCazMwVGJfVmJhbWxqZGhMNDJ0aWotb1R0MmZsN0ctdUJzYzd6aFc2T3JVMFNOZ3gtdHVvRS1CVWdHTlZmUUFtX24yazJFaUxjQWd3S0RWeHBaU3J2Z2ZpRkI4bGZyc3hJbDRDc3g4MDY1OGc0a2xIQzB5UFVLRDBNbmZSR0g4NlEyamY2R3FCXzBlRVJtbmFtM2xNeDNFcGdZTDVzWGRzRDdzS0t2QnlLMUto?oc=5",
-          "published_at": "Thu, 24 Dec 2026 12:00:58 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
           "title_ja": "ボコ・ハラム、ニジェール国境付近でチャド兵士56人を殺害、軍発表",
           "source_name": "BBC",
           "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMTIzRzl3b25HM3NNQU5ET1NzSU1rc0ZnTmFoZW9IVnB0WXZZTElPZE1UTTFNVEF6NnFQc1NXSUEwbTUwYXI3R2Fic0IyYW50YzlSeVVvMk1KY0U?oc=5",
           "published_at": "Sat, 26 Dec 2026 08:34:20 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Chad says 56 soldiers killed in Boko Haram attack",
+          "title_ja": "チャドはボコ・ハラムの攻撃で56人の兵士が死亡したと発表",
+          "source_name": "Al Jazeera",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5",
+          "published_at": "Sat, 26 Dec 2026 09:30:18 GMT",
           "lang": "en",
           "tags": []
         },
@@ -464,20 +464,20 @@
           "tags": []
         },
         {
+          "title_original": "China’s Top Stealth Fighter Makes First Appearance in Air Force Service with Next Generation WS-15 Engines",
+          "title_ja": "中国トップのステルス戦闘機が次世代WS-15エンジンを搭載して空軍に初登場",
+          "source_name": "Military Watch Magazine",
+          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5jSGlRM295aXNaRi1MX2M0VmxqT1VuaHZ0alpyU19HcE5ZbFFUcGJ0X0ljMG9OemlkVHhzeERHYk5HRVhDUkxQRTRzbExhYWRvcUFBbEtGeFkydUJ5M0VmRVk0ckJLZVZFTFpHNXRkcjBITS0xRnBYS3NxWnpENHU4YVRtY1lucDgwVWt3UVgxQW5UekZFdkIxU3plcjBh?oc=5",
+          "published_at": "Sat, 26 Dec 2026 15:34:42 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Keen Sword 27: China shadows biggest Japan–US military drills near Taiwan",
           "title_ja": "キーン・ソード 27：台湾付近で最大規模の日米軍事演習を中国が監視",
           "source_name": "DD News",
           "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWxWOTV1N3FjWTl5bmpMcmpTM2huRXpBUURsbF80dnhIaGk1RWVncWpvWnJFT3YwM21iWEpxTnNaRFo3Y3U5T2NsOFRVcEM5RllFaEt1aG1EUzVRNmpsbk5fY3RTY0NILUc0NVViYnVxd3N3bHB6OXR0Y0t1a0RfaWc5YXNWendaaXo0TzVBY3kwa0Q3ZnZTdF8ydGVIdWc?oc=5",
           "published_at": "Sat, 26 Dec 2026 03:27:30 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Taiwan Strait stability vital to India's interests: Taiwan envoy",
-          "title_ja": "台湾海峡の安定はインドの国益にとって極めて重要：台湾特使",
-          "source_name": "中華民國僑務委員會",
-          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PeUVrT2JYeC1YUnZNV0s5RTN0dUpEc2FEcV9jbTFXclRnTUxTc0pYNS1BaUR0ZHFpcUNLR0NQTHZXRGphUkMzdEMyUGt2Tm1TeXpJcTVkTl9SbmFIang0ajU4QXlyb0N1XzNJVVZzZTQxQjlCQjNBbTVR?oc=5",
-          "published_at": "Fri, 25 Dec 2026 15:10:20 GMT",
           "lang": "en",
           "tags": []
         }
@@ -751,20 +751,20 @@
           "tags": []
         },
         {
-          "title_original": "Panama Canal to Name Shortlisted Bidders for Terminal Project by Year-End",
-          "title_ja": "パナマ運河、年末までにターミナルプロジェクトの最終入札者を指名",
+          "title_original": "US Crude Heads to Asia via Panama Canal as Iran Crisis Redraws Trade Flows",
+          "title_ja": "イラン危機で貿易の流れが引き戻される中、米国原油はパナマ運河経由でアジアへ向かう",
           "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHJhNkczemRiaXU4aXJXQlZ5aVVOOG9jNl9scW9SbkQ5aXVuaFloVmc5ZkRtNG5Ib3Zmalc5VmlTUlFVS1NjWkdyby1Gemg4U2VfX1VDcm9jeG9pZkpndzNmQmRVQXdRWTBKY29KZWtpQjlfSk5wcWMxcE9tYXlkbnlrNzJLZERBRTNEcmIweDl6YXJJZTdHMV8tMTZ3ZmRkclpvLTJlbw?oc=5",
-          "published_at": "Thu, 24 Dec 2026 15:48:40 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVjlfRUtvV1JEUHdQTDlrWEdnenhSQXdlN3RjXy1VdGswVVBRTWtFYVU0TzNMRmw4VGFXSVZsMkJTaU43NnMxcEpsN2NwcUpCamowVXA3ZXZDTHJYZEYzeEp5UU9VNWdBbVZyelFFUUQxVS1BWmJRV1JoNnFXNFZMU191M3pEbUJOOVRUck93Ukw4QlFkdEE4NjQ4dHlIWUEtTnBqc0wtbkg?oc=5",
+          "published_at": "Fri, 25 Dec 2026 14:12:02 GMT",
           "lang": "en",
           "tags": []
         },
         {
-          "title_original": "Five Maritime Events That Redefined Global Shipping in 2026",
-          "title_ja": "2026 年の世界海運を再定義した 5 つの海事イベント",
-          "source_name": "Global Trade Magazine",
-          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXpHblg5VW5MTlAxMVVkZXdOV2pLZW9ySHVnbTRDRjkwdUczVi0wUl9tS3NnZEZvU0UtbGlqV0FhX0F4R21mcE5JazVyMDhyQzQ5aWxBLU1FMHRoeFhXbHluTFB6N2RYU3NyZFl1YlBUTTBIQWFaRWpZdVBmT2pBdnhvVFlEc09GR211VFU2bzZPdXJXWWc?oc=5",
-          "published_at": "Sat, 26 Dec 2026 07:54:30 GMT",
+          "title_original": "Caribbean Imports Face a $3.6 Billion Warning as Global Shipping Climate Talks Stretch Into 2027",
+          "title_ja": "世界的な海運気候変動交渉が2027年まで延長される中、カリブ海の輸入額は36億ドルの警告に直面している",
+          "source_name": "Latin Times",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSd0taLXROSFJqZkhaT3JzUXZQMUFZdWxhYm9vbU9Md04wcXZsVnRLSWMxbGNscFYxT0wyQXZhYTBMM0g1czFER1ZZYjJWempGdnpvaDhoLTNyOFc3b1Y2VXFONThnSWh6bExMdUtkLWVNT1lZOExieGp4UWh5ZHc?oc=5",
+          "published_at": "Fri, 25 Dec 2026 12:30:41 GMT",
           "lang": "en",
           "tags": [
             "海運"
@@ -976,15 +976,13 @@
           "tags": []
         },
         {
-          "title_original": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
-          "title_ja": "中国、米国のチップ法案に対抗するためレアアースの輸出禁止を検討",
-          "source_name": "Crude Oil Prices Today | OilPrice.com",
-          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT2dZM2tMMm1xdHdHOWhodnFTZ00zU050ZVZBV21lejJVTGxvUDVpb3hwbnBHVG5adi04VkVZeXphejc1X1Y3MnRCOWdyelVVWlltV2VyRTFPX0lpdGM5WE9UT3EyOGlybmJJcVZRb08ydU9YSVBtMS1vZUFsV0FZeURmbTl5b09YMDdJbDQwWkNxZHJXU1RxYkttcVUwSE9fb0RIUmNfSEFOdEZXZHZfTWVxb3nSAboBQVVfeXFMTWdiY3VoeVlydUZKUHQ3U2twcmU1TG1CWmZ1cFpMX2dPRklWYjdfSE54bm51LTM5QzFwRDVSeUJVdWd2TDdpRGRaWng2ano3a2hyMXpRbjNFZFk4RjlDXzhFRWp0eXA4akdKMXNGS3haMWREbFZWeDhKMl9jUnNlVXhOWnRUdEVZSldSejd1OGJxeTFrWHBaSVhGZjN1REp0RVR6UjYwcl94NFlpZmlfVmtBbFoxLVpUQTd3?oc=5",
-          "published_at": "Wed, 23 Dec 2026 15:30:00 GMT",
+          "title_original": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
+          "title_ja": "中国、米国のチップ規制への報復を警戒し、レアアース割当違反者に操業停止と10倍の罰金を科すと脅す―MIITはオフチャネル供給を抑制するために全国で罰則を標準化",
+          "source_name": "Yahoo Finance",
+          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeXU5amlmZXhZSkN5X2NSMm9kVW1rcUJ2R2dJdkpyZ2hlYkhGUnF6WWtRWW4yTHVxU0dKRDVyY2FnMVo0aGF0NFJhZTAyVWpuN2l0Ym5Od0ZYZXNHV2VTZVlpS3BjbWlOYjhjbldZNjBncV9vekZ2a2RQUC1JNkphQmVXdGVSWl9QY3JuTmNEUG81ZGhlOXZr?oc=5",
+          "published_at": "Sat, 26 Dec 2026 13:30:00 GMT",
           "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
+          "tags": []
         }
       ]
     },
@@ -1028,20 +1026,20 @@
           "tags": []
         },
         {
+          "title_original": "What is Kazakhstan’s greatest energy achievement in 35 years?",
+          "title_ja": "カザフスタンの過去 35 年間における最大のエネルギー成果は何ですか?",
+          "source_name": "Qazinform",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzZxRTctdm9TOF9xLS1aSDZ0UXNFSnZkZWExakVhb1YwTkM1NG0xa0FXNHpmaFBmVjROMHp4MXE5TnRDSjJVeC1JNzM3TjV0aGFwX1hKMU9lR2FpdWplS2ZPMFcwWWRhdmY0cmxWZDQzOTFqdlhvUjVIMHh4QWYwZnRpdU5wTVpxanhPRTdKalhCU2RUQzdzOdIBmAFBVV95cUxOQzFqOFZoSzJOZDRQWTNCSnBIZk9vWl9JMmJWZ05QWm8tUEpyaEt2TFluZU1VUjVJMnNnOGRreVRKSHVpNjU5ZFY1NWVSanlGMHlmTW5sd0o3MXJ3SkdRUTF5NkxkR1RoNm5rMEMwalk2VVlSWlpKZjJFbjExVzIwMEQxNGlaSkpNd1l4ZHF3UVMzcVBTbG9CUQ?oc=5",
+          "published_at": "Sat, 26 Dec 2026 15:40:51 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "News Digest: Foreign Media on Kazakhstan’s Trade, Energy and International Partnerships",
           "title_ja": "ニュースダイジェスト: カザフスタンの貿易、エネルギー、国際パートナーシップに関する海外メディア",
           "source_name": "The Astana Times",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmJjekFzTEIxd2Y3bzdEYk56ZXVfY0U4MTlZbkdFT2UxZS1MY0VBX08zOUpON2RzeHBZNmw1SmdKVVpiSk50QlNrX2JhVDctN3l3dW9PZ004S3NiYlh6ZmhqTUxoa3ZoMmpUNWRKTEhpakRGTUVxQ19rb2pEekZjS2RBLU9wNWU4SUVBWGc2RU5JS2VrZlpHV2hidHFYTWpRRFcwV3pHT3VabGN2Tmt5SnZmbXQwZVZC?oc=5",
           "published_at": "Fri, 25 Dec 2026 11:05:55 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Kazakhstan’s oil and gas industry surpasses key targets in 2026",
-          "title_ja": "Kazakhstan’s oil and gas industry surpasses key targets in 2026",
-          "source_name": "Qazinform",
-          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYWZHWEZYdWtVTHByQXRDYzZSZjV1Q1F6ODBfXzUzS25aRm01WU1oeEhDMllzNmVGY3Z0cUtRSXp1ZEpoU2dtREJSYk84WWpIa1hVMjI5MlBpa0ZTbUJoaTh3OUlPMWxfTU90cndVZTFpeXBNamIxVHU5R0tEYjJadTJIQkN3bG5OZU55RDZRckhKdlhEUmNOQ2xjNWjSAZwBQVVfeXFMT0RTZXB4bloxMnJ0OE9RSDJKTnNyUlBJOU1NRXR0UEZoRGUyZHBIVDN3cmhxT1hOcHFMUHU3Y3FFTnNNTDYwOW1EeWxpQ3JScXNNWEZGT19Na3B2X3hNdFZCVGVYYjlqZXRIZVpxQmpvYUtKR1c3Wks1dE9icWhvTVNFUVV6MzZCbTQzNkxrbU9HakNxbVpNY1lqdW9n?oc=5",
-          "published_at": "Thu, 24 Dec 2026 07:14:17 GMT",
           "lang": "en",
           "tags": []
         },
