@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:27:02.758916+00:00",
+  "updated_at": "2026-12-26T17:24:14.164211+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -9,20 +9,20 @@
       "label": "世界の戦争・紛争",
       "items": [
         {
-          "title_original": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で",
-          "title_ja": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で",
-          "source_name": "CNN.co.jp",
-          "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xRlhWOTVJZzFjYWVlLVNCVXhlYzV4UmV2THQxNG8zQy1sYjRKX1M0dFdNQ2JGTVNoVjJmQzdmcXIxMUxrOXVhQXVXVG9SUkFtd2lV?oc=5",
-          "published_at": "Sat, 26 Dec 2026 04:52:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "ウクライナ、クリスマス停戦が終了 直後に首都キーウにミサイル攻撃",
           "title_ja": "ウクライナ、クリスマス停戦が終了 直後に首都キーウにミサイル攻撃",
           "source_name": "朝日新聞",
           "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OOFhMbVZTU0hnWmtZYlpTQjNFTl85TzBmTVM5YU1LQTRRRzBFMkVfMWZqU1h0MDBYcHNlMEpTYlN5TFBqcmE3SmZVaHZIazJ2dkhJWDFhVGxDWmVYRzR4OG56eUJTeU0?oc=5",
           "published_at": "Sat, 26 Dec 2026 15:10:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で",
+          "title_ja": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で",
+          "source_name": "CNN.co.jp",
+          "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xRlhWOTVJZzFjYWVlLVNCVXhlYzV4UmV2THQxNG8zQy1sYjRKX1M0dFdNQ2JGTVNoVjJmQzdmcXIxMUxrOXVhQXVXVG9SUkFtd2lV?oc=5",
+          "published_at": "Sat, 26 Dec 2026 04:52:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -36,11 +36,11 @@
           "tags": []
         },
         {
-          "title_original": "第62話「Inherit the crown」",
-          "title_ja": "第62話「Inherit the crown」",
-          "source_name": "TVer",
-          "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yTUJ3cDJoeHZKWFdtTWR5UHpZU3VRRWRmWm50azJ4MWcyNWRSZ2wwaWhBVVRxVnpUejhlMDM3bnNXeHF2ZWxWaXB0TQ?oc=5",
-          "published_at": "Sat, 26 Dec 2026 03:20:11 GMT",
+          "title_original": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
+          "title_ja": "ロシアとウクライナのクリスマス停戦、おおむね維持と両大統領　ウクライナと支援各国は延長求める",
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hRG1GcmpKaXFlVVFSaC1OR3dwcWNPSzdDaEw1SmUtTjd1VHBicWc1QVpxWWY3cE9lTzdJMGJtS0w5RmtoNFpZV0RMeGlydUp3RGNuWlRFWm1XdTBGQ2k0atIBZkFVX3lxTE9TRzhIY2ZnQ1NoaldxX3MzUTNLTXBTNXRzaDNwbUtTcGQ5dVJoZXhhNUtMcHlFYXFkckxBemxiVk1qMXRTNlVkMXh0SVVqaTM3MG0yZGJ4ZndVb1ZyWEZjZW9LZ0dGUQ?oc=5",
+          "published_at": "Fri, 25 Dec 2026 02:13:18 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -67,7 +67,7 @@
           "title_ja": "ロシアとウクライナの停戦が終了する中、キエフは新たな攻撃を受けた",
           "source_name": "NBC News",
           "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5",
-          "published_at": "Sat, 26 Dec 2026 08:17:00 GMT",
+          "published_at": "Sat, 26 Dec 2026 16:51:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -76,6 +76,17 @@
     "global_resources": {
       "label": "世界の資源・供給網",
       "items": [
+        {
+          "title_original": "中東エネ供給の目詰まり緩和 LNG輸送5割まで回復、原油在庫上向く",
+          "title_ja": "中東エネ供給の目詰まり緩和 LNG輸送5割まで回復、原油在庫上向く",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QcFJneXBURV9IVE95NkR1TkprSDhSYTJpMllvZ2t3cWZwM3loeFcyY0FKUlJ2YWlwbWx3azNubDVnbS1ITHU2TXlEMVJ0TERJdkZfMi00c2VpaThRZVpFdi1nRDFLTEJwbkN5QQ?oc=5",
+          "published_at": "Sat, 26 Dec 2026 17:00:00 GMT",
+          "lang": "ja",
+          "tags": [
+            "インフラ"
+          ]
+        },
         {
           "title_original": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
           "title_ja": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
@@ -100,15 +111,6 @@
           "source_name": "ニッキンONLINE",
           "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tbXJ2S1JrRXNIUGRUWk5sbUgxSEVWbzRycEtrdVNMb0daa19qWEdhY2Z2bUtfd2stLTZSLVItZC1SdFRSczVFV3JWZnExRGdrS1RkTG5R?oc=5",
           "published_at": "Sat, 26 Dec 2026 02:10:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "中国、レアアース規制強化検討 米半導体規制に報復 | ロイター",
-          "title_ja": "中国、レアアース規制強化検討 米半導体規制に報復 | ロイター",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYW1ncVFmMlBKTGgxal84TkM3U1dDdFJFMlRObkp4QmxmclBlU2pINGJ3bTlFRU4yWDFOd04tUUtHc21lWEJkdTI3dlJoT3JYTFd6ejBSTHc5dVVoVFRwbkFoOTdjYVZWVUpvekNsUWJ1azlsQ2RMcWNqOS1DLU42cmdwUQ?oc=5",
-          "published_at": "Wed, 23 Dec 2026 09:17:30 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -199,21 +201,30 @@
           "tags": []
         },
         {
-          "title_original": "Russia strikes power plant in Ukraine after Trump announces energy ceasefire - ABC News",
-          "title_ja": "トランプ大統領がエネルギー停戦発表後、ロシアがウクライナの発電所を攻撃 - ABCニュース",
-          "source_name": "ABC News - Breaking News, Latest News and Videos",
-          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSTVKVU8tajFBRnZmQ2NNNldFMDZ0S1F5c2hKYjB1cEo3bkkwdjZodFFRU3c2V1ZPN3J5NzI1UzZRV2s3dndKSFF2UUxMQ3BTQnV0WkNUVGdQeGdnU25oM1lNUGRTREFsTUF6YUJFTU1lVlI3Q3U2bjQ0RG1vOHJCMC05eTJTNE9hdzNwMkNvMHBjNFAyb0ZUOExhaVFCN05EdWUwM3dlOXNkVTZyMWfSAbMBQVVfeXFMT0p1Wm5MMXNsSDQ4SUVzTjBlajdXUFBWM1EtNzF1MHJJYkJzTzhsSFZTMEx3eExROHhHQ2xBQmRUQU11OXFjMFFmR1RqZDl0NkxLdV81UHZqeExiQ3JSM3QyQkVST3dXeXU4OEM2ZU5tYWhJLWhKSTZtbXJFNURJRXNZTzRkclkxZ3ZZRzgzQjd3V2RIeEFXXzdXblNYVFNWaVJGZXhxcHp0VHlhZVZWeTJRNzA?oc=5",
-          "published_at": "Fri, 25 Dec 2026 10:27:01 GMT",
+          "title_original": "AGI Sioux Falls rebuilds equipment lost in Ukraine war",
+          "title_ja": "AGIスーフォールズ、ウクライナ戦争で失われた装備を再建",
+          "source_name": "Brownfield Ag News",
+          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeFBmdWJsOVFBX1VXRWQ4dnBlMy1kanJmd0lNWjVnS3lhVWlSZnJLQUhEUm1hQ0FnZ3p4azNsX3hreGR2dVA3SnZTVENJUi16Qm5NQWJuQjJzOUtlRmQ4eEZzanBvYVNlaTdPaFRXVG9JX3ZCaEJFR2x4V1FCOHM4ajNTV0NEd1diUlA2NWNpdnJzcDQ?oc=5",
+          "published_at": "Wed, 23 Dec 2026 20:29:48 GMT",
           "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
+          "tags": []
         }
       ]
     },
     "c2": {
       "label": "中東・レバント周辺",
       "items": [
+        {
+          "title_original": "中東エネ供給の目詰まり緩和 LNG輸送5割まで回復、原油在庫上向く",
+          "title_ja": "中東エネ供給の目詰まり緩和 LNG輸送5割まで回復、原油在庫上向く",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QcFJneXBURV9IVE95NkR1TkprSDhSYTJpMllvZ2t3cWZwM3loeFcyY0FKUlJ2YWlwbWx3azNubDVnbS1ITHU2TXlEMVJ0TERJdkZfMi00c2VpaThRZVpFdi1nRDFLTEJwbkN5QQ?oc=5",
+          "published_at": "Sat, 26 Dec 2026 17:00:00 GMT",
+          "lang": "ja",
+          "tags": [
+            "インフラ"
+          ]
+        },
         {
           "title_original": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
           "title_ja": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
@@ -242,20 +253,11 @@
           "tags": []
         },
         {
-          "title_original": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
-          "title_ja": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
-          "source_name": "JBpress",
-          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yelNvbkNsV2F1RVdEdk1TbDJLREZCVkd6LUtJV2Fya1BrbkU4ZEZNbkF1VU5QeGpIRktfZFNCaU5TZFZNbkdFeTVkY2pXdnRRa0EtaVhR?oc=5",
-          "published_at": "Fri, 25 Dec 2026 21:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge",
-          "title_ja": "中東の不確実性により原油価格が下落し、市場は不安定な状況が続いている",
+          "title_original": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso",
+          "title_ja": "中東原油価格戦争の先触れ、紛争後の過剰供給：ブッソ",
           "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWMwWlJlWUVqWVcxYjY3eDRvdXVwdVlhbVByQWdWNnFqNDZkOEl6QXhaQTVzZUpCNlpVSmFUNzR3c09Uc3JOeVJDUXNLZWk5eVBobXB5RGtSRjJHUXlXTWpyaE55MzVNeXBPd0ZQVEFnbF9neFB1QXpsUW5ZTVMwYzhCa1NUZUs5ZXJUWFFOZi0zMFRi?oc=5",
-          "published_at": "Fri, 25 Dec 2026 09:18:02 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDAtNEN2TjAzSWowV2NvODJVTC1rZS1WYUVXU3NvVXpOb2F6T3oxTW14TDFJeG9sakNkSkNHR0FUdXVyM3FTZzQ3VU1SVXJhbHNOOF82V012Qk9XYUF3MS1CREdtWnZVNjU5MUszdTN1WXhpUGkyVk14QUtsZlAxc2RBSVlPQVVfUURWRzFFaWhYcHAy?oc=5",
+          "published_at": "Thu, 24 Dec 2026 15:34:49 GMT",
           "lang": "en",
           "tags": []
         },
@@ -269,11 +271,11 @@
           "tags": []
         },
         {
-          "title_original": "World Faces Largest-Ever Oil Supply Disruption on Middle East War, IEA Says",
-          "title_ja": "中東戦争により世界は史上最大の石油供給障害に直面するとIEAが発表",
+          "title_original": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge",
+          "title_ja": "中東の不確実性により原油価格が下落し、市場は不安定な状況が続いている",
           "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOWtjSVEwbUNJREVxanlFRzZYV0NFbmFEdUtpelF1MTgxOVluNTQ5dmJFZnVJQWRwaUhpLWVOektSUzZfREVxSmtCRXNjaXl0cE5SOW5NWkdBOXpGdE9sbmFYR25zZHZubG1KbTBJWHo2T2pmNE9wMDZPME9xTWwwVThnRXlRb2ZkTXFzN2xCbjdlX0Q3dWJ2dDdQblVFT0NNUVdsVm56Vno?oc=5",
-          "published_at": "Thu, 24 Dec 2026 15:32:00 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWMwWlJlWUVqWVcxYjY3eDRvdXVwdVlhbVByQWdWNnFqNDZkOEl6QXhaQTVzZUpCNlpVSmFUNzR3c09Uc3JOeVJDUXNLZWk5eVBobXB5RGtSRjJHUXlXTWpyaE55MzVNeXBPd0ZQVEFnbF9neFB1QXpsUW5ZTVMwYzhCa1NUZUs5ZXJUWFFOZi0zMFRi?oc=5",
+          "published_at": "Fri, 25 Dec 2026 09:18:02 GMT",
           "lang": "en",
           "tags": []
         }
@@ -319,20 +321,20 @@
           "tags": []
         },
         {
+          "title_original": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+          "title_ja": "ブルキナファソ、マリ、ニジェール、AES同盟を「不安定化」させる陰謀に警告",
+          "source_name": "Al Jazeera",
+          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTDNXV29XaVpCajQzeVFYQkZYQkRZNlVxVUhTQWFjSWhPODNjcm10bnhmZFZ3blZrd3VmMVVHNkdKM1ZNandvMEpIOTJlalQ4MU4yVTBaX01uUHFKNjByNTBCaWxIU2xWUWU4Tlp3UFhJX05RVTZnanBHN2F5dU5WbXhSMVVlQkVoMXJBd2JlelQwUWVyeS1jU0laMFZSZzFWOU05RHhhTkdRNExyTVUyZS1XbGJCNFJuU1BrbFE4WdIBxAFBVV95cUxQd3ZoZzByWkpQSUczWE9YeEFCazMwVGJfVmJhbWxqZGhMNDJ0aWotb1R0MmZsN0ctdUJzYzd6aFc2T3JVMFNOZ3gtdHVvRS1CVWdHTlZmUUFtX24yazJFaUxjQWd3S0RWeHBaU3J2Z2ZpRkI4bGZyc3hJbDRDc3g4MDY1OGc0a2xIQzB5UFVLRDBNbmZSR0g4NlEyamY2R3FCXzBlRVJtbmFtM2xNeDNFcGdZTDVzWGRzRDdzS0t2QnlLMUto?oc=5",
+          "published_at": "Thu, 24 Dec 2026 12:00:58 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
           "title_ja": "ボコ・ハラム、ニジェール国境付近でチャド兵士56人を殺害、軍発表",
           "source_name": "BBC",
           "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMTIzRzl3b25HM3NNQU5ET1NzSU1rc0ZnTmFoZW9IVnB0WXZZTElPZE1UTTFNVEF6NnFQc1NXSUEwbTUwYXI3R2Fic0IyYW50YzlSeVVvMk1KY0U?oc=5",
           "published_at": "Sat, 26 Dec 2026 08:34:20 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Chad says 56 soldiers killed in Boko Haram attack",
-          "title_ja": "チャドはボコ・ハラムの攻撃で56人の兵士が死亡したと発表",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5",
-          "published_at": "Sat, 26 Dec 2026 09:30:18 GMT",
           "lang": "en",
           "tags": []
         },
@@ -400,7 +402,7 @@
           "title_ja": "米国が戦利品のシェアを狙うにもかかわらず、中国がコンゴ民主共和国の鉱山を支配",
           "source_name": "Financial Times",
           "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaEV4SF8xY0g4UXFVM2psekFCYlVmeHF1R20ya0dhT0g4WmVXVnc4eEUxT1NIVG4wMW9fMXdDUEo5LTdycmMxdmk0Z2N2OXhNLWEtNzJ0d1lSUHdueDJqWmFFVVQ4cW5tcC05UkJHMS1wWnFVeXFNMUxQZ0JfZ2E5WFJBeWU?oc=5",
-          "published_at": "Sat, 26 Dec 2026 05:00:19 GMT",
+          "published_at": "Sat, 26 Dec 2026 05:01:10 GMT",
           "lang": "en",
           "tags": []
         },
@@ -760,14 +762,14 @@
           "tags": []
         },
         {
-          "title_original": "Caribbean Imports Face a $3.6 Billion Warning as Global Shipping Climate Talks Stretch Into 2027",
-          "title_ja": "世界的な海運気候変動交渉が2027年まで延長される中、カリブ海の輸入額は36億ドルの警告に直面している",
-          "source_name": "Latin Times",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSd0taLXROSFJqZkhaT3JzUXZQMUFZdWxhYm9vbU9Md04wcXZsVnRLSWMxbGNscFYxT0wyQXZhYTBMM0g1czFER1ZZYjJWempGdnpvaDhoLTNyOFc3b1Y2VXFONThnSWh6bExMdUtkLWVNT1lZOExieGp4UWh5ZHc?oc=5",
-          "published_at": "Fri, 25 Dec 2026 12:30:41 GMT",
+          "title_original": "European Buyers Hold Talks to Ship Canadian LNG via Panama Canal to Diversify Supply",
+          "title_ja": "欧州のバイヤー、供給多角化のためパナマ運河経由でカナダ産LNG輸送に向け協議",
+          "source_name": "EnergyNow",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkZGaVNycjBQQ2F5T0ZhaWJIbDZaOUJiTTdubV8zSWpUbTBRdG54dkxSXzR4S2ttVWtnRzRYcUdxMTFqbThwazhpZGdaVHBGNUpocnlBNE1BQmFFUXlITUJ3dXljbkdHc3pDcHBrMUlFMjZIbGplUl81WnROT1l5eGVjT2YyZS1FQUdraFhGQVEwOFpyVVlBZ0JXTGFoRVYtLXlPYmF6azdmOGoxWGI3VE5ZWDM?oc=5",
+          "published_at": "Sat, 26 Dec 2026 07:13:17 GMT",
           "lang": "en",
           "tags": [
-            "海運"
+            "インフラ"
           ]
         }
       ]
@@ -882,15 +884,6 @@
           "tags": []
         },
         {
-          "title_original": "Chile shuts down major copper mine amid environmental contamination crisis",
-          "title_ja": "チリ、環境汚染危機の中、主要な銅鉱山を閉鎖",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUpTaG54RjU1SmRZTzE0YWF0bUI5WWd0NlAxTTRqdVUwOFpqWmo1cVM5cFdOZmNzRkF5SkNWNTNJQzlQUllRMFBMOXNTYmp1NUE1WE1fRWRBa2hKTWgwSFd0NHJoLTh0ZVhLU1JsOUVoak1iN1hEZ0hPSmxVeDBDM0NTNUpXWnhmNVcwTGRpa3VEX3p3QkRLM2Z6MHhjelVkTjZXX0llcE92R3o4bi1IeHZENVNGZE5fT3Yw0gHAAUFVX3lxTFBuQm1fMEtpaW5VRGtGakNyeGtKYjB2VDJZbGw4Ykg1WXd1TWZxY3cwUWxHMnZmRGtuSFltV3l6eU92emZhV1hhRFFKcmNqZVB2MmRxSlRPb2NTMF9nT1h4V1dRUXZBY1FyTzNmYm1zMm1YWTg1ZGtNSVJyZWZheWl0VGhwZE12bGkyMnFSaTlfX3pwa1lyYmZOQ1lOcEdyS1VieDN4U1ZBNFpfTjFjSmFPZmtVa1h2ckdoRENUWC1aYQ?oc=5",
-          "published_at": "Wed, 23 Dec 2026 22:36:54 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues",
           "title_ja": "アングロ・アメリカン、流出事故への作業継続中、チリ銅鉱山の停止を延長",
           "source_name": "WSJ",
@@ -900,11 +893,20 @@
           "tags": []
         },
         {
-          "title_original": "Copper Price Forecast: Rebound Builds as Chile Extends Mine Shutdown",
-          "title_ja": "銅価格予測：チリの鉱山閉鎖延長で反発が高まる",
-          "source_name": "FXEmpire",
-          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFYeEM3anVkQzRGZzEwN3JtODVfRDFPR25OVFZTMDEzbmVLLUwwSmRfaC1TbDhlQXVIY1BVaE5KX2FXT2VVdVZTMUhhc3FIaVdyUUU1SWZfZW9nVXEwUGxzU2E5RGZwYnVOaEtubk1zTXFGZktHMElQQjdVZ2VJWnVqRnRnSnJnajRoWVExQ1FyN3JKeWZOTlZxV0dEWjhnbi1xS0daRi1MVDFCRTl0ZDBtNUlBRlA3QVE?oc=5",
-          "published_at": "Thu, 24 Dec 2026 10:47:27 GMT",
+          "title_original": "Chile shuts down major copper mine amid environmental contamination crisis",
+          "title_ja": "チリ、環境汚染危機の中、主要な銅鉱山を閉鎖",
+          "source_name": "Al Jazeera",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUpTaG54RjU1SmRZTzE0YWF0bUI5WWd0NlAxTTRqdVUwOFpqWmo1cVM5cFdOZmNzRkF5SkNWNTNJQzlQUllRMFBMOXNTYmp1NUE1WE1fRWRBa2hKTWgwSFd0NHJoLTh0ZVhLU1JsOUVoak1iN1hEZ0hPSmxVeDBDM0NTNUpXWnhmNVcwTGRpa3VEX3p3QkRLM2Z6MHhjelVkTjZXX0llcE92R3o4bi1IeHZENVNGZE5fT3Yw0gHAAUFVX3lxTFBuQm1fMEtpaW5VRGtGakNyeGtKYjB2VDJZbGw4Ykg1WXd1TWZxY3cwUWxHMnZmRGtuSFltV3l6eU92emZhV1hhRFFKcmNqZVB2MmRxSlRPb2NTMF9nT1h4V1dRUXZBY1FyTzNmYm1zMm1YWTg1ZGtNSVJyZWZheWl0VGhwZE12bGkyMnFSaTlfX3pwa1lyYmZOQ1lOcEdyS1VieDN4U1ZBNFpfTjFjSmFPZmtVa1h2ckdoRENUWC1aYQ?oc=5",
+          "published_at": "Wed, 23 Dec 2026 22:36:54 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "British copper mine in Chile behind major toxic spill will remain closed for 3 more weeks",
+          "title_ja": "大規模な有毒物質流出の背後にあるチリの英国銅鉱山はさらに3週間閉鎖される",
+          "source_name": "Los Angeles Times",
+          "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb3dZYmQ2S1JoS19oMkZNcDFTNktnMDdkc2hieTdSa2pzYjNhbnFNRHZjMlFfUENSWThLMGFQb1A3UHc0N3VrQk54cnNETllTUGxiOFVlbWZzZXRDOHRnbjZUSWtqbF8tRzFVWFRTM1BSb2FULWJOZ3FiRERnN25Xck1vT2lWOEpYNjBkVkZ3eU9SdmVLakJlUC1WaXNEMEtoY2JuaGJ3NXB4UXNqeXd1UTVsZ0dRTDQ4d09RWW1mMFgyaDhGMWltRGd0LXpfbFlLeTl2OENRYlRBa00?oc=5",
+          "published_at": "Thu, 24 Dec 2026 19:13:41 GMT",
           "lang": "en",
           "tags": []
         }
