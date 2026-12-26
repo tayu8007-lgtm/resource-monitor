@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:37:40.931910+00:00",
+  "updated_at": "2026-12-26T07:46:11.094806+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -27,20 +27,20 @@
           "tags": []
         },
         {
-          "title_original": "フェイク根拠に戦果誇るプーチン氏のお粗末 戦争の終わりなお見えず",
-          "title_ja": "フェイク根拠に戦果誇るプーチン氏のお粗末 戦争の終わりなお見えず",
-          "source_name": "朝日新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WNVloaFA5M0tyMUltbFR3TndURndCSzBMVllvYTVpdVBHN21TSGRQV2hTODY4RlFJU2dhbW5oTHFLSEtOUXdXQ2JFWGF6RE1hU3hGaHdlNWItUzFBOVN0cFBPcnVNem8?oc=5",
-          "published_at": "Sat, 26 Dec 2026 04:00:00 GMT",
+          "title_original": "ウクライナ首都に弾道ミサイル クリスマス停戦終了の1時間後に",
+          "title_ja": "ウクライナ首都に弾道ミサイル クリスマス停戦終了の1時間後に",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OZEtRUWc3dWJZbkZjZ1JseWFvSWNqZUJSeG1aSG1Zdi1BclhabTFhQU1yTFhEREs0Y3phZmNYOGRZUzQtTENYazIwM3dfWUR3VjV1dFd1SHA1eW5FSkc3azUtQXNOQW9HenRVUw?oc=5",
+          "published_at": "Sat, 26 Dec 2026 06:27:13 GMT",
           "lang": "ja",
           "tags": []
         },
         {
-          "title_original": "教皇：人間の尊厳の否定に根差す戦争や暴力",
-          "title_ja": "教皇：人間の尊厳の否定に根差す戦争や暴力",
-          "source_name": "Vatican News",
-          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeVAtRHVEOFRuUml6SUljSm9weDMyWlNXcUNoT3hFcGE1WXd6eGxteFJRWGtZSkRJWC1UNmVpM0hxak9TTWw1WjVJTTZRbm1EZFhpU1MyZ1p6NHBvSGVDWjF2ZVdGMGNxZkJyUy1haEVIRVBxMnhYbGdFRXFTRks5UVhvMDhrRXFPMlAycUE2YVV4Wm5ZX3ROV2hIRWZhclE?oc=5",
-          "published_at": "Sat, 26 Dec 2026 00:21:40 GMT",
+          "title_original": "洋上の激闘！マグロ戦争２０２７前哨戦(テレ東、2027/1/2 05:45 OA)の番組情報ページ",
+          "title_ja": "洋上の激闘！マグロ戦争２０２７前哨戦(テレ東、2027/1/2 05:45 OA)の番組情報ページ",
+          "source_name": "www.tv-tokyo.co.jp",
+          "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOXVVNmRDNHhhTG85WVRRMVI5Xy1wcEJxLVhEOHFRR0FNVnpTcDFLcEg1Mjk0QWd0eWJualZPemFPQURPRjNoV0JqMWVNbGVUbUdpQVVxM204WW44Sm5IWUZGd1BXN3JBWHlSTGh6WkQtMmdLTHdkR0lYNEhzRTNMeTBSbmgxQmpCeG0zSHZsMA?oc=5",
+          "published_at": "Sat, 26 Dec 2026 03:31:29 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -64,7 +64,7 @@
         },
         {
           "title_original": "Ukraine War, Day 1,765: Zelensky — Ceasefire Largely Holds But Some Russian Violations",
-          "title_ja": "ウクライナ戦争、1,765日目: ゼレンスキー大統領 ― 停戦はほぼ維持されたが、一部ロシアの違反もあった",
+          "title_ja": "ウクライナ戦争、1,765日目: ゼレンスキー氏 ― 停戦はほぼ維持されたが、一部ロシアの違反もあった",
           "source_name": "EA WorldView",
           "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZdGFuMWhlZUZuSGtlQXFoS3JRNWo1TV9ad09zTHU1UFRFS1pITnZCclJXazhXSGJlNkVCamJFLTJFWjRRVXdUV1dhREh4YnlEdm1ZWncwOFNUTEFSQmhEbXUzellZWmpQZmR4NFVzN1NFSkFNLVcxXzBn?oc=5",
           "published_at": "Fri, 25 Dec 2026 15:47:03 GMT",
@@ -226,20 +226,20 @@
           "tags": []
         },
         {
-          "title_original": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
-          "title_ja": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
-          "source_name": "JBpress",
-          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yelNvbkNsV2F1RVdEdk1TbDJLREZCVkd6LUtJV2Fya1BrbkU4ZEZNbkF1VU5QeGpIRktfZFNCaU5TZFZNbkdFeTVkY2pXdnRRa0EtaVhR?oc=5",
-          "published_at": "Fri, 25 Dec 2026 21:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "原油先物小幅上昇、供給過剰懸念と中東緊張で値動き不安定",
           "title_ja": "原油先物小幅上昇、供給過剰懸念と中東緊張で値動き不安定",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmFzMmtOMVBQNkwyYTBVaXNRaDRvUlR5UVo1cGJ0bXh5M1pTUF9iLWFDdlBBaEZPb2trOHV2aU9wSHBSNFlHV1owdVcwREd2dGJQNVVBaHYyOUJnZ0s3Qko3eHBvM0N2aUsxdENhMWhGbEo5dUpmS251WEtoZUJ3amVtQQ?oc=5",
           "published_at": "Mon, 21 Dec 2026 21:02:04 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
+          "title_ja": "原油相場は75ドルでも日本の輸入価格は130ドル、高市首相がガソリン補助縮小を凍結せざるを得ない事情とは",
+          "source_name": "JBpress",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yelNvbkNsV2F1RVdEdk1TbDJLREZCVkd6LUtJV2Fya1BrbkU4ZEZNbkF1VU5QeGpIRktfZFNCaU5TZFZNbkdFeTVkY2pXdnRRa0EtaVhR?oc=5",
+          "published_at": "Fri, 25 Dec 2026 21:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -395,7 +395,7 @@
           "title_ja": "米国が戦利品のシェアを狙うにもかかわらず、中国がコンゴ民主共和国の鉱山を支配",
           "source_name": "Financial Times",
           "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaEV4SF8xY0g4UXFVM2psekFCYlVmeHF1R20ya0dhT0g4WmVXVnc4eEUxT1NIVG4wMW9fMXdDUEo5LTdycmMxdmk0Z2N2OXhNLWEtNzJ0d1lSUHdueDJqWmFFVVQ4cW5tcC05UkJHMS1wWnFVeXFNMUxQZ0JfZ2E5WFJBeWU?oc=5",
-          "published_at": "Sat, 26 Dec 2026 05:00:19 GMT",
+          "published_at": "Sat, 26 Dec 2026 05:01:10 GMT",
           "lang": "en",
           "tags": []
         },
@@ -410,7 +410,7 @@
         },
         {
           "title_original": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-          "title_ja": "コンゴ民主共和国の首都で洪水により少なくとも115人が死亡、5,600世帯に影響",
+          "title_ja": "コンゴ民主共和国の首都で洪水により少なくとも115人が死亡、5,600世帯が影響",
           "source_name": "Al Jazeera",
           "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmY3MzdLLVJzeWJrVmVTSWs1Z3hwTUhMTXJqYy1rSGFzalNyTUZzSHhlY3lscTJIQkhhY0E0VXBQQUdTbTNKQk5jdG4tSjZWcEFqY09kU1NOWHhUUUhNNHVmd1puclpkVFBEelNLMTBjU3RVWUVuT2F5WDVoMVpIVzd3cEVDdm5NckpoUVl3ZDNoTnp3MGRYOWFQdWpTZW9BNTg5SGRRN19VU29MMnpma1JqNNIBuAFBVV95cUxQcjJZZnB0N1N6NDd3UjFOUnliTDBCZTZvUS14SG14Z00yYUgxRVBNaG84eXhGYTlCbFhJVEc2WW9JVEZDNmhkSk1SU0F3WGZnWTd3ZzR2TU1DR0lXYjBUdm9pYnl6b1VqQWVsNVBQUVNHR2pTQW9LNUQ4R2w4YVdiNG9FZjlka0g5RjVvRjRFVnFuRXJiLWl4UVRrdjlaZ0w1Ukx3RWN6ZWZvTS1RVW5nTm9rVng4N29N?oc=5",
           "published_at": "Fri, 25 Dec 2026 05:24:50 GMT",
@@ -511,15 +511,6 @@
           "tags": []
         },
         {
-          "title_original": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
-          "title_ja": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
-          "source_name": "資源エネルギー庁",
-          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZlBBSi1SdV94RkU5WUM5RlRjQWlwRGplbmY4VUVLbVpPNjM4c3JVLXd2RmpTdUNJZlRyZHRKYWFiTlhTZ3FSUUI4WDYwU05tdkVzMS1pTVgwSloxNDhkVmJfTF8yRklCbFA1OHdHa1lRT2taZTZmRVZScXpRX2hvSUhaUQ?oc=5",
-          "published_at": "Mon, 21 Dec 2026 00:05:17 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "ホルムズ海峡攻撃下でも湾岸原油輸出は戦前水準超え、IEA長官は正常化は程遠いと警告",
           "title_ja": "ホルムズ海峡攻撃下でも湾岸原油輸出は戦前水準超え、IEA長官は正常化は程遠いと警告",
           "source_name": "BigGo ファイナンス",
@@ -529,12 +520,12 @@
           "tags": []
         },
         {
-          "title_original": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
-          "title_ja": "チャート: ホルムズ海峡を通じた国別の石油貿易 – Visual Capitalist",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-          "published_at": "Fri, 25 Dec 2026 09:08:34 GMT",
-          "lang": "en",
+          "title_original": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
+          "title_ja": "中東情勢に日本はどう対応した？「エネルギー白書2026」で振り返る（前編）｜エネこれ",
+          "source_name": "資源エネルギー庁",
+          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZlBBSi1SdV94RkU5WUM5RlRjQWlwRGplbmY4VUVLbVpPNjM4c3JVLXd2RmpTdUNJZlRyZHRKYWFiTlhTZ3FSUUI4WDYwU05tdkVzMS1pTVgwSloxNDhkVmJfTF8yRklCbFA1OHdHa1lRT2taZTZmRVZScXpRX2hvSUhaUQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 00:05:17 GMT",
+          "lang": "ja",
           "tags": []
         },
         {
@@ -547,6 +538,15 @@
           "tags": [
             "海運"
           ]
+        },
+        {
+          "title_original": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+          "title_ja": "チャート: ホルムズ海峡を通じた国別の石油貿易 – Visual Capitalist",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+          "published_at": "Fri, 25 Dec 2026 09:08:34 GMT",
+          "lang": "en",
+          "tags": []
         },
         {
           "title_original": "Two More Oil Tankers Explode West of Strait of Hormuz",
@@ -601,6 +601,15 @@
           "tags": []
         },
         {
+          "title_original": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
+          "title_ja": "フーシ派、イエメン西部の紅海の2港への空爆を報告",
+          "source_name": "Anadolu Ajansı",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaldZekgzbkJBaFNjWmhCV19kZVg2QkRyTVJPN0xsVXItSDVrWjRJQlZ1dHdpR0ljeXE2SnBfOHRkVVlkeGZpVXV6MjByVHdDTlRzVEZGZTBqWExRM3RzbElLQ0dFWnZMMFoyWVFjdGliNUhDYlZ0SV9xLW9oVkRjc1U1SE13ZHNBTnlJLVZ4NmZFNlNTejFqWFpGU0k3RU56NDd6dw?oc=5",
+          "published_at": "Sat, 26 Dec 2026 06:18:58 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say",
           "title_ja": "フーシ派封鎖後、紅海の戦争保険コストが上昇、関係者が語る",
           "source_name": "EnergyNow.com",
@@ -611,23 +620,12 @@
         },
         {
           "title_original": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook",
-          "title_ja": "紅海攻撃でコンテナ先物相場は上昇、しかし供給過剰が依然として2027年の見通しを曇らせる",
+          "title_ja": "紅海攻撃でコンテナ先物相場は上昇、しかし供給過剰は依然2027年の見通しを曇らせる",
           "source_name": "Kuehne+Nagel",
           "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTZuOWE1ZEFaUmlqQnc5YU1uUjk5WGllR0w1NzJfbkNWSnYwbDZWMGkwRzZtNVJlQlJiV2k5RnJGWjBSNy1XWWtwQXRBLTFZSVEzZXU5S2haOFdpaGswSkJiMi1xWnRSVjVnd2dwZVNNZ1Z0MUtLY0tfUFRBRkRmMV83V1J4YnhJZGFvYXR3?oc=5",
           "published_at": "Fri, 25 Dec 2026 09:00:00 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "Houthis say Saudi attack on Yemen's Ras Isa port killed two, vessel struck off Saudi Arabia",
-          "title_ja": "フーシ派はイエメンのラス・イサ港に対するサウジの攻撃で2人死亡、船舶がサウジアラビア沖で衝突したと発表",
-          "source_name": "The Jerusalem Post",
-          "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRkVFQ051MWVhMFZqalJsVjVIQTc1ZFFYRjh4dnJrbjJlLWlJWE9NS2FjWVhoajdDdXpOSVJqelZiVDltSXpaZU5Qbml1VEh5dnpYS2lvSU5rbzRz?oc=5",
-          "published_at": "Fri, 25 Dec 2026 20:28:15 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
         }
       ]
     },
@@ -750,31 +748,31 @@
           ]
         },
         {
+          "title_original": "Panama Canal to cap ship transits due to El Nino drought",
+          "title_ja": "パナマ運河、エルニーニョ干ばつで船舶の通行を制限",
+          "source_name": "DW.com",
+          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85WjRqRFlVblNta0YzX1VBNU9zTmpud2tHSjZnZnR4VnpFM3VZUWYxTThKR0c0aGtZN01QemI2eTVKSFpoSXEyYWlpZVI2amNuaWxaX2NXNGwyM2VDbUk2Mi13MNIBY0FVX3lxTFBxWHoySjFLVTBEMzFYWTRsaF9xVlhQMG1Mc3VqTE9HX05WTTNzZWg3WU4zLXA1THB1YVk1R2F2LURnWXEzYWdubVRtM1pBOEdIN3ZqM0ItelJqZFQ1cXltRlNxMA?oc=5",
+          "published_at": "Thu, 24 Dec 2026 08:32:55 GMT",
+          "lang": "en",
+          "tags": [
+            "規制・制裁"
+          ]
+        },
+        {
+          "title_original": "Panama Canal to Name Shortlisted Bidders for Terminal Project by Year-End",
+          "title_ja": "パナマ運河、年末までにターミナルプロジェクトの最終入札者を指名",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHJhNkczemRiaXU4aXJXQlZ5aVVOOG9jNl9scW9SbkQ5aXVuaFloVmc5ZkRtNG5Ib3Zmalc5VmlTUlFVS1NjWkdyby1Gemg4U2VfX1VDcm9jeG9pZkpndzNmQmRVQXdRWTBKY29KZWtpQjlfSk5wcWMxcE9tYXlkbnlrNzJLZERBRTNEcmIweDl6YXJJZTdHMV8tMTZ3ZmRkclpvLTJlbw?oc=5",
+          "published_at": "Thu, 24 Dec 2026 15:48:40 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Caribbean Imports Face a $3.6 Billion Warning as Global Shipping Climate Talks Stretch Into 2027",
           "title_ja": "世界的な海運気候変動交渉が2027年まで延長される中、カリブ海の輸入額は36億ドルの警告に直面している",
           "source_name": "Latin Times",
           "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSd0taLXROSFJqZkhaT3JzUXZQMUFZdWxhYm9vbU9Md04wcXZsVnRLSWMxbGNscFYxT0wyQXZhYTBMM0g1czFER1ZZYjJWempGdnpvaDhoLTNyOFc3b1Y2VXFONThnSWh6bExMdUtkLWVNT1lZOExieGp4UWh5ZHc?oc=5",
           "published_at": "Fri, 25 Dec 2026 12:30:41 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
-        },
-        {
-          "title_original": "Why Panama City is emerging as a safe haven for Jews seeking a new home",
-          "title_ja": "なぜパナマシティが新たな住居を求めるユダヤ人にとって安全な避難所として浮上しているのか",
-          "source_name": "The Jerusalem Post",
-          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wV3VPNHNTQVg2cV9tSllEMTAxX3ItcmxIVkpQVUQzaDlqTE80dlFaalFKWFVkSWRNVzRUbkYwN3FJMWlOQ1Vld2ZUZWl1cmlwRkcwV2Vpd3U?oc=5",
-          "published_at": "Fri, 25 Dec 2026 19:23:27 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "How Long It Takes A Shipping Container From China To Reach New York",
-          "title_ja": "中国から輸送用コンテナがニューヨークに到着するまでにかかる時間",
-          "source_name": "WorldAtlas",
-          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2gtMlBvODN2SUV4a1I4aXFNOGtOLXU1S2NrV3ZiTF93Vlh3d2c1NmtBNWdObjRyYUpTMDF6cGwyaHBNZ1k1MmFTdmdOQzB0VjZRcS05R19vOWR6SUw5M2ZIWk1mbjJuVXVOWTg4dm9BUjZvWjFXZy0taTBjUzlxblY3bHFhMlhzazE5R0xsUk9PVnRBMmJ6ZzdkZWlVRlRhQXRtTWZ1TUZURHZGSjF4ZHU4MDRpdw?oc=5",
-          "published_at": "Thu, 24 Dec 2026 17:45:00 GMT",
           "lang": "en",
           "tags": [
             "海運"
@@ -815,11 +813,11 @@
           "tags": []
         },
         {
-          "title_original": "ウクライナ産小麦はガザやシリアに届けられたが、黒海は２０２６年最も危険な海上ルート＝国連世界食糧計画",
-          "title_ja": "ウクライナ産小麦はガザやシリアに届けられたが、黒海は２０２６年最も危険な海上ルート＝国連世界食糧計画",
-          "source_name": "ウクルインフォルム通信",
-          "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOLThjcVpKem8za2g4WWRHbkFMMVN1VXlfT1huTWRxSXEyTS1rUHl0N2pxcncxY2Y1SGZKc2ZicnpEVm9xM2JXZUZRSWE5eVFwZ2cxSW12dVRjdmhXMGlGQTFyMGJYVWdGZUpMQ3d5N0JoOWRNaTZVdjE2MG9BTGpnT2tyTlRvQ0lKeFRTcWVPQk83bm9KcmNmMjBuYmtOZjhBWVZzS045UWRwdUpYakwyM3NES1hxMkpzcUJ6UWlhdWFsM2ZRX0hzbDJrT2xqZmJ1YWxSRFE1UzZVRGxOS184Tm0xSEZNUkMzRnVaV245eE5lWkF1OG5IdkFZMTg0RzRZZUEzeXZnNnhJajRVdW1BWUo2QXPSAZoCQVVfeXFMT051LVZxZFRyVWtwREN0OUpHWko2b3U2OThhOGhmcVZROXlteXhnb2ZwSFoyRFZZc0xibHkwRVpxSTU2RDZ4c09CaFNGNy1RNGpZWURvbTRkdHh4SmQ1d05DVE95dTlTRUxEbFBCZjg4VXh5dS1tQU9ickN3SUlJd1FWdXF1SkFDZTVnMTk0Z2NaOWg4SG5FYUs5SGx0WmRhWGlaVVgwRGlOZHlpS3Z0VXFMLTIyRXFUeEFSMXF6ZVliaEZWVlBTOUp0ZTF4T3dRaWU4U2xzck9TYjB2WC1zRkRvOTlldjZMT1BDal94ckljMzNTSG1XQVlFNU42ZTc0YUp5U1JVT3RwcWFQOFV3S1daSVRUVy1WU2lB?oc=5",
-          "published_at": "Sat, 28 Nov 2026 08:00:00 GMT",
+          "title_original": "ロシア、カザフ原油の輸出をバルト海から黒海へ変更",
+          "title_ja": "ロシア、カザフ原油の輸出をバルト海から黒海へ変更",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFpXeTZSU3lnSEM1Qlp4Z1ZzZXhwMGVZUEptQ0hNM0xDM3lYQzdGdDR3bGVjQkNPcTN6TWlGcm10QlBZRlk3WVpMNV9BZUo2UnUteVRRTTZ0R3FFbW5hcFJOVU9TdldZd084Q0NMOEwyNGR4Rmc1OENKWnJ6YlpjWGJ2VjVWUQ?oc=5",
+          "published_at": "Tue, 18 Aug 2026 07:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -892,15 +890,6 @@
           "tags": []
         },
         {
-          "title_original": "Chile shuts down major copper mine amid environmental contamination crisis",
-          "title_ja": "チリ、環境汚染危機の中、主要な銅鉱山を閉鎖",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUpTaG54RjU1SmRZTzE0YWF0bUI5WWd0NlAxTTRqdVUwOFpqWmo1cVM5cFdOZmNzRkF5SkNWNTNJQzlQUllRMFBMOXNTYmp1NUE1WE1fRWRBa2hKTWgwSFd0NHJoLTh0ZVhLU1JsOUVoak1iN1hEZ0hPSmxVeDBDM0NTNUpXWnhmNVcwTGRpa3VEX3p3QkRLM2Z6MHhjelVkTjZXX0llcE92R3o4bi1IeHZENVNGZE5fT3Yw0gHAAUFVX3lxTFBuQm1fMEtpaW5VRGtGakNyeGtKYjB2VDJZbGw4Ykg1WXd1TWZxY3cwUWxHMnZmRGtuSFltV3l6eU92emZhV1hhRFFKcmNqZVB2MmRxSlRPb2NTMF9nT1h4V1dRUXZBY1FyTzNmYm1zMm1YWTg1ZGtNSVJyZWZheWl0VGhwZE12bGkyMnFSaTlfX3pwa1lyYmZOQ1lOcEdyS1VieDN4U1ZBNFpfTjFjSmFPZmtVa1h2ckdoRENUWC1aYQ?oc=5",
-          "published_at": "Wed, 23 Dec 2026 22:36:54 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues",
           "title_ja": "アングロ・アメリカン、流出事故への作業継続中チリ銅鉱山の停止を延長",
           "source_name": "WSJ",
@@ -910,11 +899,20 @@
           "tags": []
         },
         {
-          "title_original": "Copper Price Forecast: Rebound Builds as Chile Extends Mine Shutdown",
-          "title_ja": "銅価格予測：チリの鉱山閉鎖延長で反発が高まる",
-          "source_name": "FXEmpire",
-          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFYeEM3anVkQzRGZzEwN3JtODVfRDFPR25OVFZTMDEzbmVLLUwwSmRfaC1TbDhlQXVIY1BVaE5KX2FXT2VVdVZTMUhhc3FIaVdyUUU1SWZfZW9nVXEwUGxzU2E5RGZwYnVOaEtubk1zTXFGZktHMElQQjdVZ2VJWnVqRnRnSnJnajRoWVExQ1FyN3JKeWZOTlZxV0dEWjhnbi1xS0daRi1MVDFCRTl0ZDBtNUlBRlA3QVE?oc=5",
-          "published_at": "Thu, 24 Dec 2026 10:47:27 GMT",
+          "title_original": "Chile shuts down major copper mine amid environmental contamination crisis",
+          "title_ja": "チリ、環境汚染危機の中、主要な銅鉱山を閉鎖",
+          "source_name": "Al Jazeera",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUpTaG54RjU1SmRZTzE0YWF0bUI5WWd0NlAxTTRqdVUwOFpqWmo1cVM5cFdOZmNzRkF5SkNWNTNJQzlQUllRMFBMOXNTYmp1NUE1WE1fRWRBa2hKTWgwSFd0NHJoLTh0ZVhLU1JsOUVoak1iN1hEZ0hPSmxVeDBDM0NTNUpXWnhmNVcwTGRpa3VEX3p3QkRLM2Z6MHhjelVkTjZXX0llcE92R3o4bi1IeHZENVNGZE5fT3Yw0gHAAUFVX3lxTFBuQm1fMEtpaW5VRGtGakNyeGtKYjB2VDJZbGw4Ykg1WXd1TWZxY3cwUWxHMnZmRGtuSFltV3l6eU92emZhV1hhRFFKcmNqZVB2MmRxSlRPb2NTMF9nT1h4V1dRUXZBY1FyTzNmYm1zMm1YWTg1ZGtNSVJyZWZheWl0VGhwZE12bGkyMnFSaTlfX3pwa1lyYmZOQ1lOcEdyS1VieDN4U1ZBNFpfTjFjSmFPZmtVa1h2ckdoRENUWC1aYQ?oc=5",
+          "published_at": "Wed, 23 Dec 2026 22:36:54 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "British copper mine in Chile behind major toxic spill will remain closed for 3 more weeks",
+          "title_ja": "大規模な有毒物質流出の背後にあるチリの英国銅鉱山はさらに3週間閉鎖される",
+          "source_name": "Los Angeles Times",
+          "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb3dZYmQ2S1JoS19oMkZNcDFTNktnMDdkc2hieTdSa2pzYjNhbnFNRHZjMlFfUENSWThLMGFQb1A3UHc0N3VrQk54cnNETllTUGxiOFVlbWZzZXRDOHRnbjZUSWtqbF8tRzFVWFRTM1BSb2FULWJOZ3FiRERnN25Xck1vT2lWOEpYNjBkVkZ3eU9SdmVLakJlUC1WaXNEMEtoY2JuaGJ3NXB4UXNqeXd1UTVsZ0dRTDQ4d09RWW1mMFgyaDhGMWltRGd0LXpfbFlLeTl2OENRYlRBa00?oc=5",
+          "published_at": "Thu, 24 Dec 2026 19:13:41 GMT",
           "lang": "en",
           "tags": []
         }
@@ -955,13 +953,15 @@
           ]
         },
         {
-          "title_original": "対日イットリウム９８％減 中国輸出、レアアース規制",
-          "title_ja": "対日イットリウム９８％減 中国輸出、レアアース規制",
-          "source_name": "山陽新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02WHd3OW1nYUtDTkFWWGpTT1N6c2lHZGtfU1pWSTJWQW5PRHpyUWNqdk1aSjlORGVyM0p2M1N5OS0zeHUxRFZZeW8zTzRfM3FuUWdVcFVRSnA0eVdFNTc2dk0yaHZ3NkFIcTY0X1Nnbw?oc=5",
-          "published_at": "Sat, 26 Dec 2026 01:04:44 GMT",
+          "title_original": "中国、海外製半導体製造装置へのレアアース規制拡大を検討か―米国の対中輸出規制に対抗",
+          "title_ja": "中国、海外製半導体製造装置へのレアアース規制拡大を検討か―米国の対中輸出規制に対抗",
+          "source_name": "財経新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAydllNcFU4dFBtSFQxSV92WjNJdk9DZkUwcWY1OFdoZ0RmRFZ0OXRBUmlMVy04dEdoamFqS00zWXpvRGhsczRXOUJhY3VwQXpPRk95czh4cDhGUE9sLTNmLUs4TdIBaEFVX3lxTE9Nc2JwMEFkcDJ3alk2VEp2Wk5jRHh0MG1waER6U3Vydm5SazlOOF95QjlNUGJmcVQ3anFrd0NtcGI1bE1zSE4tSUZ0dUZNZ0tLS1RlUGJDdkFOMEdBWTJ1Mm5DYWxnTWVx?oc=5",
+          "published_at": "Sat, 26 Dec 2026 05:34:52 GMT",
           "lang": "ja",
-          "tags": []
+          "tags": [
+            "規制・制裁"
+          ]
         },
         {
           "title_original": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
