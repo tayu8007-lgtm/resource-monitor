@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:26:56.512566+00:00",
+  "updated_at": "2026-12-27T23:24:55.864755+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -172,12 +172,21 @@
           "tags": []
         },
         {
-          "title_original": "ウクライナ穀物の代替輸送が負担 モルドバ農相、支援継続",
-          "title_ja": "ウクライナ穀物の代替輸送が負担 モルドバ農相、支援継続",
-          "source_name": "山陽新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GVnpZWEpVOU00T3BCc0JMXzFiQkFsQVAyT2tCbVNHMFVOZ3I2SXAtOEhLT2RHMVRrRGN2eG5mdFkxR1RJQUtWXzd3ZUdza2V1MTdsUXJManJhUFNMeGgxUk9ZVENsUkhzSTduYVhyMlhjanM?oc=5",
-          "published_at": "Sat, 26 Dec 2026 21:29:10 GMT",
+          "title_original": "焦点：ウクライナ農業「最悪事態」、穀物輸出停滞で価格暴落 来春作付け急減も",
+          "title_ja": "焦点：ウクライナ農業「最悪事態」、穀物輸出停滞で価格暴落 来春作付け急減も",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWFmRkE5bU05YzhzRWxhZzhBWHFZRXZyMnZ4a0FIa1F6bmxoUF9MVTNrTmphcHhfamI4WDhSOEE1RWVIYVpIaFExcnczZldWajVOVjh0S3NGa1lobHV1U0E5c1JLZU9XMGhKVF9yUXZGZEExZTZyallpU1NzWkpLc3lTbHdYdw?oc=5",
+          "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
           "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "Ukraine War, Day 1,767: Zelensky Warns of Russia's \"Massive Attack\" Before New Year's Ceasefire",
+          "title_ja": "ウクライナ戦争1,767日目：ゼレンスキー大統領、新年の停戦前にロシアの「大規模攻撃」を警告",
+          "source_name": "EA WorldView",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkNBMktwMXQyQTA5aXlsLXREMy00MExTN1dicHhZTnhtVTBramNzcjdadnZVZGNjdW84SGE3TVpMRnMwZGU2ZnFOcnZzMG5na1hwbng2MXFLRUVtdXl2WWZmUmpHdldJSUJ6clZpVktBNndIT3FDOXhlM1NoZU5qNW9WRk9NV3YwaXFqUk5CelJOdy1BOG1DZUFaVlhFc09HXzAtaU82YjAwYkRKWjJ3cHBR?oc=5",
+          "published_at": "Sun, 27 Dec 2026 12:04:49 GMT",
+          "lang": "en",
           "tags": []
         },
         {
@@ -199,15 +208,6 @@
           "tags": [
             "インフラ"
           ]
-        },
-        {
-          "title_original": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
-          "title_ja": "ゼレンスキー大統領、ロシアをエネルギーと住宅目標への致命的な夜間攻撃で非難、「対応」に期待",
-          "source_name": "Fox News",
-          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVm1DbTc4ZVU0RV9aMDhnNnRVclZTMTVnSlFTWHhHblF6TUx6aXMtNzVwWWYwUFdiRlJKdU1DdXVlNzI3RnMzcFE0Y3huZHFiZk5kUmlBdVdXX1NvcG5FTFpfUm1zR2tDajI3OXdIbGticERNaEhpazhyUjNkOVgtSE4xazBkNG1udDVhd2pYRXdNX0tLQ21wUkpTTHpxMHBDcVlEb3R6SERFX1oyWVVTSzhWcWNtUnpEWnFsNzJn0gHDAUFVX3lxTE0zQnY2OFo2ck1aMFBJeUVxUjZ3UXdrZWNoQmhpanNoV3pHY3VOYlVzTUVUOXgtV0VCbXRnNEIyQ3J0Z1Z3WTdNNUd1ZnBnOUFMcVdmeUV6dEtLZ2xoX2k5ejNuT19QZGQtdU5TSnJmbVpJQmpHcTRtSmxscVNTT1hOM1JiYm9BODBMMklOMFgyOTFyUjNUbENRVk9QbnpoVjd5RFBGZy1tRXZveDBGNGExZTZuWk5BODdUMDgtT2JkcXBOMA?oc=5",
-          "published_at": "Sun, 27 Dec 2026 12:43:23 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -215,10 +215,10 @@
       "label": "中東・レバント周辺",
       "items": [
         {
-          "title_original": "日本の原油・ナフサの代替調達は持続する？ 安定供給を巡る2つのリスク 野村證券エコノミストが解説",
-          "title_ja": "日本の原油・ナフサの代替調達は持続する？ 安定供給を巡る2つのリスク 野村證券エコノミストが解説",
+          "title_original": "3つのシナリオで考える日本の原油輸入金額 12月に米・イラン合意したら原油価格は下がるのか？ 野村證券・髙島雄貴",
+          "title_ja": "3つのシナリオで考える日本の原油輸入金額 12月に米・イラン合意したら原油価格は下がるのか？ 野村證券・髙島雄貴",
           "source_name": "野村證券",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tb1JuLVB0dC01bjFWY2JHdWN4LW9CZGZIWEVZbWI4eFNBOXZQdlE2RDNBRFpWNVNMTERQRnJGZlVrZ09iNmVWcHEzWU9RSEM4emZGQmUzUk00aEF3cG53?oc=5",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HNWJBS0VYTXRFSGt2Rm0wLXBSaWpESzBHWXBZeXUzd2xxNkhpVkdLUlNnWm1sUWo4bGUxMFkxbFZlRUYxVVViekRRT2t5TUtGRzZLVHgzZ3NWWl9ibUJz?oc=5",
           "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
@@ -570,15 +570,6 @@
       "label": "バブ・エル・マンデブ海峡（紅海）",
       "items": [
         {
-          "title_original": "紅海の要衝、フーシ攻勢で原油輸送が急減 英仏はサウジ防衛支援",
-          "title_ja": "紅海の要衝、フーシ攻勢で原油輸送が急減 英仏はサウジ防衛支援",
-          "source_name": "日本経済新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4a0djbXFwR1Zxb1M3QzR1ZE9iWUtKXzZIc2NyNS14OGJwaFFDaE12U3M2U0FCNjlKX0VtcElBRzkwWjRIdWtQbHhRRFdzZHd4QlJZQWRGVmdraEhSU1lEcTVGNkU4Yjdfa09rOA?oc=5",
-          "published_at": "Thu, 22 Oct 2026 07:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "サウジの紅海側港湾攻撃で1人死亡・2人負傷、連合軍はフーシ派と指摘",
           "title_ja": "サウジの紅海側港湾攻撃で1人死亡・2人負傷、連合軍はフーシ派と指摘",
           "source_name": "Reuters",
@@ -602,6 +593,15 @@
           "source_name": "Yahoo!ニュース",
           "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Fc3I0NUxNNXNZUTBqTFRtaDJtUUxTQ01WbFhrZUd3N0UtWkVtVUVqMjI1M0JQMDduX1JvR3hSZGNfcHRqQ3d0c3hRSEcwc0NxMUE1VEVFMjdSUFZpenRFZnNmWXBFcEJPSl93SVp4WHRLc0V6eDVUaHIwNkR1X0E?oc=5",
           "published_at": "Mon, 21 Dec 2026 09:54:11 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "サウジ・UAEがアフリカで代理紛争 米イラン攻撃で確執、紅海火種に",
+          "title_ja": "サウジ・UAEがアフリカで代理紛争 米イラン攻撃で確執、紅海火種に",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Z0VnNU43TVRITGlLaE1tbkVZb0FPaXl0cXpaTDRvRTIyZkx4amxlakRUS0dlOUszUFdQOHdiaEt6RzllUnRQN0kxdnNvRThuZEZmeHQtUld2S2QtWGdsbGRqZzZIaHR4dWFiOQ?oc=5",
+          "published_at": "Mon, 21 Dec 2026 02:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -697,7 +697,7 @@
         },
         {
           "title_original": "Beyond Hormuz: The Chokepoints Still Holding Global Energy Hostage",
-          "title_ja": "Beyond Hormuz: The Chokepoints Still Holding Global Energy Hostage",
+          "title_ja": "ホルムズを越えて: 依然として世界のエネルギーを人質にとっている難所",
           "source_name": "NewsBreak: Local News & Alerts",
           "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdDAtZUJkN3BtaEU4S0dSdEtnT0g2emxxYnhtektzelRZbm4tb1I2VlpDWllnRTZ6dmFJOTl1ZnpOS3ZCTDdBNzdnRDFZLXI1YVRVNWJNXzhhaUMwV0RZMi16VUVMYlM0WUc3bjA4UUktTVk0T1VuME1aLTVOZ0VqVVVGVW1kSFJpZDBUeVgyWXQ1OGJFUS1SLVhZclhnT0tvMDE0OWlCUWQzelQtQWtwcmQ3OHF0THg0T2pIY1dCU01BUQ?oc=5",
           "published_at": "Fri, 25 Dec 2026 06:50:51 GMT",
@@ -721,17 +721,6 @@
           ]
         },
         {
-          "title_original": "パナマ運河が喫水制限強化、記録的な少雨受け",
-          "title_ja": "パナマ運河が喫水制限強化、記録的な少雨受け",
-          "source_name": "LOGISTICS TODAY",
-          "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11dGNpVHU5MnRvZWI4emFnYVd5UmUwdkxmZEd5aFpDQjF6eHpzQTFRWGZiekpOeVlRT21aREpQd3R6bENpSXlNRi1B?oc=5",
-          "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
-          "lang": "ja",
-          "tags": [
-            "規制・制裁"
-          ]
-        },
-        {
           "title_original": "パナマ運河の通航制限と海運への影響",
           "title_ja": "パナマ運河の通航制限と海運への影響",
           "source_name": "日本郵船株式会社",
@@ -741,6 +730,17 @@
           "tags": [
             "規制・制裁",
             "海運"
+          ]
+        },
+        {
+          "title_original": "パナマ運河が喫水制限強化、記録的な少雨受け",
+          "title_ja": "パナマ運河が喫水制限強化、記録的な少雨受け",
+          "source_name": "LOGISTICS TODAY",
+          "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11dGNpVHU5MnRvZWI4emFnYVd5UmUwdkxmZEd5aFpDQjF6eHpzQTFRWGZiekpOeVlRT21aREpQd3R6bENpSXlNRi1B?oc=5",
+          "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
+          "lang": "ja",
+          "tags": [
+            "規制・制裁"
           ]
         },
         {
@@ -969,13 +969,15 @@
           ]
         },
         {
-          "title_original": "Japan plans $2.3 billion rare earth push at remote Pacific island",
-          "title_ja": "日本は太平洋の離島で23億ドルのレアアース推進を計画",
-          "source_name": "Mining.com",
-          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOVZQTS1YWndCMTRhWUJqVzNPVDBoeDdaZ3k5eHBDaXRWbXJMNVhlcUxHNUZoUDZJZ3d0YUt6am0xRVBNeVBVZUZkWTlLQ1dPZ3ZuRDh0WEhsOURLRkY4XzFCa3VyTDB1QndGaGFxYkhZR2FoMEdvS0NPSmJuMHBxSExBYk9sT3JZYVJXd25WWS1IdldUWTlr?oc=5",
-          "published_at": "Sun, 27 Dec 2026 19:10:24 GMT",
+          "title_original": "Trump abandons pledge to sign chip bill, leaving China export curbs to take effect",
+          "title_ja": "トランプ大統領、チップ法案署名の約束を破棄し、中国への輸出制限の発動は放置",
+          "source_name": "WPDE",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWRQSE9aZmM3MmdzZkVaRjFsQzhNLVY4Y3BoWVFpYV94TjBjLXJuM1lSZmFhWGdBQjM3MVB6VmhIOWlQX1RRR2RkWHJwUDBWNDlGNlBLaFBQWG9OSkpBSm5lcEdFSkJFVURkNnR4eEgxWkdIbWhvRWNHZGFzVEYyZW9CUHAySlhVZEQ3V013R21yR2JfYk4wamtkZzNoY1BadW5GTk5nNGNOcGRHSnU2Q096R05fZEU?oc=5",
+          "published_at": "Sun, 27 Dec 2026 23:16:09 GMT",
           "lang": "en",
-          "tags": []
+          "tags": [
+            "規制・制裁"
+          ]
         },
         {
           "title_original": "China brings new rules in rare earth metals oversupply as US tightens AI chip export controls: 10 times f",
@@ -989,11 +991,11 @@
           ]
         },
         {
-          "title_original": "Beijing's \"No rare earth's for you!\" option hangs over Trump's AI chip decision",
-          "title_ja": "北京の「あなたにはレアアースはありません！」トランプ大統領のAIチップ決定にオプションが懸かる",
-          "source_name": "investingLive",
-          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnFsdGtkTE1BTWxMVTFJdEhjb2R0T0xzZGdyTVRZTk9QYmFMR0kzYjdZVkczZlUyalROUzd2UDJXaHhsZm82U1p1TDlKY3hqMGZiSm1XVEZOeGFtSDNyMHVOTTJNQ3Y3UDNJTGZHRXR0OUpGekgxcHNDN1RHdkVhazYtUmU4bFR3TXluXzE4bmozcTRUUlBKUTdDc2N6NjUzdUQwOFd0andEcmFjVVdyUnlCckNTZw?oc=5",
-          "published_at": "Sun, 27 Dec 2026 21:20:45 GMT",
+          "title_original": "Japan plans $2.3 billion rare earth push at remote Pacific island",
+          "title_ja": "日本は太平洋の離島で23億ドルのレアアース推進を計画",
+          "source_name": "Mining.com",
+          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOVZQTS1YWndCMTRhWUJqVzNPVDBoeDdaZ3k5eHBDaXRWbXJMNVhlcUxHNUZoUDZJZ3d0YUt6am0xRVBNeVBVZUZkWTlLQ1dPZ3ZuRDh0WEhsOURLRkY4XzFCa3VyTDB1QndGaGFxYkhZR2FoMEdvS0NPSmJuMHBxSExBYk9sT3JZYVJXd25WWS1IdldUWTlr?oc=5",
+          "published_at": "Sun, 27 Dec 2026 19:10:24 GMT",
           "lang": "en",
           "tags": []
         }
@@ -1039,6 +1041,15 @@
           "tags": []
         },
         {
+          "title_original": "Auditors question uranium production KPI for Kazakhstan’s Agency for Atomic Energy",
+          "title_ja": "監査役がカザフスタン原子力庁のウラン生産KPIに疑問を呈",
+          "source_name": "Kursiv Media",
+          "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNEt6ZmVhSFZpRGlXdUpJUW1tZF9GQUUzb04ycmJMUElFS0lEVWtwLU5ZQnB5ZjlwcnUweTZqdG1IU0FoN2x3bmtJU2RiN0o1YmY1SWM1WW5BSVl6SFJncmZ5U3hhUnRNQldVTG1uVUpxWEY2eG9xenJOdjJBZFBCVU9kUHFDM3Z3ODc5NThpLTgtOTY4YXBHZms1bTRfRnhacmUxMXY0QVhWVzdkNU9HT2FuNk9mUUsyTktJZWxVa3haM1pU?oc=5",
+          "published_at": "Sun, 27 Dec 2026 23:07:37 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "News Digest: Foreign Media on Kazakhstan’s Trade, Energy and International Partnerships",
           "title_ja": "ニュースダイジェスト: カザフスタンの貿易、エネルギー、国際パートナーシップに関する海外メディア",
           "source_name": "The Astana Times",
@@ -1053,15 +1064,6 @@
           "source_name": "Qazinform",
           "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzZxRTctdm9TOF9xLS1aSDZ0UXNFSnZkZWExakVhb1YwTkM1NG0xa0FXNHpmaFBmVjROMHp4MXE5TnRDSjJVeC1JNzM3TjV0aGFwX1hKMU9lR2FpdWplS2ZPMFcwWWRhdmY0cmxWZDQzOTFqdlhvUjVIMHh4QWYwZnRpdU5wTVpxanhPRTdKalhCU2RUQzdzOdIBmAFBVV95cUxOQzFqOFZoSzJOZDRQWTNCSnBIZk9vWl9JMmJWZ05QWm8tUEpyaEt2TFluZU1VUjVJMnNnOGRreVRKSHVpNjU5ZFY1NWVSanlGMHlmTW5sd0o3MXJ3SkdRUTF5NkxkR1RoNm5rMEMwalk2VVlSWlpKZjJFbjExVzIwMEQxNGlaSkpNd1l4ZHF3UVMzcVBTbG9CUQ?oc=5",
           "published_at": "Sat, 26 Dec 2026 15:40:51 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Foreign Investment in Kazakhstan Shifts Toward Manufacturing",
-          "title_ja": "カザフスタンへの外国投資は製造業にシフト",
-          "source_name": "The Times Of Central Asia",
-          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQTBHQWYzMUZfRkJ4Z1ZMNzF2YnJNNF85TTF4amtYQVJCNkNvLVRlUzZNdGczc2ZncHVVREVrdmtxaUVJV0ZCX05IMmtHNURUX0ZwYkpFTWxha19QRW5MVWRTMlZqakRiVVhmWkRuUWxiVmdDVkgwbFgzYk9PMGcyX0xWaWV5Zw?oc=5",
-          "published_at": "Fri, 25 Dec 2026 09:13:03 GMT",
           "lang": "en",
           "tags": []
         }
