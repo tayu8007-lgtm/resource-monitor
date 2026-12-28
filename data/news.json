@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:38:21.917974+00:00",
+  "updated_at": "2026-12-28T19:40:49.648892+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -36,11 +36,11 @@
           "tags": []
         },
         {
-          "title_original": "人形だって「戦争反対」/東京・浅草 腹話術愛好家ら行進 | しんぶん赤旗",
-          "title_ja": "人形だって「戦争反対」/東京・浅草 腹話術愛好家ら行進 | しんぶん赤旗",
-          "source_name": "日本共産党",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zZ3JxYkNJODlRS2k0cnRaSDE0RVNqRUtUcGpsY3loUFFFQTVueVc3WlRLV1kyMzVkaXVPVVZYRmFkUmExQXJhMkx1VVN6VDBvUDdSWF9oZWxTeTdsN2xTdjRSem5YS3FVczd0R0dkMXFRSXNz?oc=5",
-          "published_at": "Mon, 28 Dec 2026 00:36:57 GMT",
+          "title_original": "第61話「Make allies」",
+          "title_ja": "第61話「Make allies」",
+          "source_name": "TVer",
+          "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yZTlyaDMycEFoOWE2Z3RoZ1VDZ1dram1aekNmd25tTzNBY0N0cF9EUnV1OF9LUGY2MThzemE0aGVNVnNDRmdnc2FpRQ?oc=5",
+          "published_at": "Sat, 26 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -77,15 +77,6 @@
       "label": "世界の資源・供給網",
       "items": [
         {
-          "title_original": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
-          "title_ja": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
-          "source_name": "野村證券",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETTBrZU9mMkdIb0NRaS1QMjI3Z2U0cGx4X2plQ3J0UzNMc1hOY3lFM201bzM3SnNfNkpwZERiUWYtMWRUamg0YzN4U2FWR0pyRVhzLUU0cDQ5VWstbGU0?oc=5",
-          "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "LNG船の国内建造再開へ 国が支援",
           "title_ja": "LNG船の国内建造再開へ 国が支援",
           "source_name": "Yahoo!ニュース",
@@ -97,6 +88,15 @@
           ]
         },
         {
+          "title_original": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
+          "title_ja": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
+          "source_name": "野村證券",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETTBrZU9mMkdIb0NRaS1QMjI3Z2U0cGx4X2plQ3J0UzNMc1hOY3lFM201bzM3SnNfNkpwZERiUWYtMWRUamg0YzN4U2FWR0pyRVhzLUU0cDQ5VWstbGU0?oc=5",
+          "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "使用済み給湯器由来の銅を水平リサイクル：リサイクルニュース",
           "title_ja": "使用済み給湯器由来の銅を水平リサイクル：リサイクルニュース",
           "source_name": "MONOist",
@@ -106,11 +106,11 @@
           "tags": []
         },
         {
-          "title_original": "ＮＹ原油 時間外取引 ８１ドル台前半に落ち着く",
-          "title_ja": "ＮＹ原油 時間外取引 ８１ドル台前半に落ち着く",
-          "source_name": "みんかぶ FX/為替",
-          "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQ1VlLWYzYzluTFhNOV92RG12SEJhajY2NkRYUmNRTzZSZktDSmZERWQtbnpxNjJ4TkRlX3BpMUxUbjVET2xpTQ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 11:28:10 GMT",
+          "title_original": "中国レアアース対日輸出4割超減 規制強化1年、経済的威圧緩めず",
+          "title_ja": "中国レアアース対日輸出4割超減 規制強化1年、経済的威圧緩めず",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jb1JIMkZXYWdSY25TZFB3UjVGdlJfN1VtX2hzN0R0VjZBRzhHY010NGFSZDMySVNpMEJSVXpaTzVVU3loMVBjTDRCTE5Qdy1oc1Y5TFA0dF93N0hlR3M4NGVuajdES0lyZnFzOQ?oc=5",
+          "published_at": "Mon, 28 Dec 2026 02:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -215,6 +215,42 @@
       "label": "中東・レバント周辺",
       "items": [
         {
+          "title_original": "11月の原油輸入5%増、2カ月連続プラス 中東依存度76%に低下",
+          "title_ja": "11月の原油輸入5%増、2カ月連続プラス 中東依存度76%に低下",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MWJvNnUwalZMSzRSUVdtR0NxelBEeGpMYXBJM3FiczVOaGdFYWNQUU9jejIzZWh2aXJNZE9LcGNtRVNBeWo5cW9zaEowOU5GQl9FMUdrV2ZzLUhPekJpUU1mTUtPQnNPd0paeQ?oc=5",
+          "published_at": "Mon, 28 Dec 2026 06:18:46 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "石油統計速報／12月の原油輸入量5.3％増、中東依存度は76.0％",
+          "title_ja": "石油統計速報／12月の原油輸入量5.3％増、中東依存度は76.0％",
+          "source_name": "物流ニュースのLNEWS",
+          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RZ29FQThPNUlNb3hFRW5memdnUDA2aG1QN1FYQ2NvTDNOY2xBd2JWamplN0pjTlQ5X3F0Z1dkR0hpQnZ5QUxId1cyaXNDbjFFdHM2Rw?oc=5",
+          "published_at": "Mon, 28 Dec 2026 04:46:35 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
+          "title_ja": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
+          "source_name": "野村證券",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETTBrZU9mMkdIb0NRaS1QMjI3Z2U0cGx4X2plQ3J0UzNMc1hOY3lFM201bzM3SnNfNkpwZERiUWYtMWRUamg0YzN4U2FWR0pyRVhzLUU0cDQ5VWstbGU0?oc=5",
+          "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "【経済回顧2026】乱高下した原油価格、中東情勢に翻弄 27年も高止まりの見方根強く",
+          "title_ja": "【経済回顧2026】乱高下した原油価格、中東情勢に翻弄 27年も高止まりの見方根強く",
+          "source_name": "産経ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVltNmt6UUJ0RnZZREJVajZNVlJjd1IyMTQ1WHI2QTZCQzdRNjZTTFpDLUY1WmhxR2VRWktlbEVqSFlrUUZTeVU3WWpqSUF3dUM2R09hNDh4TldDUmxOODBMU21CcGJfVUdJRElGclhEWENrejY2N1R5bTZPWmlOYXdiQzNja1I5RzduLQ?oc=5",
+          "published_at": "Mon, 28 Dec 2026 11:27:48 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso",
           "title_ja": "中東原油価格戦争の先触れ、紛争後の過剰供給：ブッソ",
           "source_name": "EnergyNow.com",
@@ -301,11 +337,11 @@
           "tags": []
         },
         {
-          "title_original": "Africa forecast: States raise the price of mining access",
-          "title_ja": "アフリカの予測：各国が採掘アクセスの価格を引き上げる",
-          "source_name": "Mining.com",
-          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT1hiM1ViUV9SRHlJaXU2Z0pVQzR5dmhvdlVDM3RyNm94R0VRY0lkdzhDb0FuY0lta0JYdnU0ZHZaYkt2eFRxMk42SEs3X0ppUXBfdmhZa2xtUkxHN3RTcHN4Y3lVZGhLX0pyQ2N6bFgwUTdsVG15eWptd1M2VURBejVtNDNhdw?oc=5",
-          "published_at": "Mon, 28 Dec 2026 15:39:47 GMT",
+          "title_original": "Network condemns Terrorists attacks on Sahelian States",
+          "title_ja": "ネットワーク、サヘル諸国へのテロ攻撃を非難",
+          "source_name": "The Tanzania Times",
+          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbGtJYTJEUS1Vc2FpdDV3R1RFV2FhUUpxVFA2TVN5alNkWndzR0h5eHFaMFBzQkxZX2lkRWZwdVY3NS1jSno3bFhROFRxRWNWcXNXMzMteFNCNzVweExyNlVDNFV3NXB4cF9IUzhTdC1QVlQwZ3dGbFFtSE5adTZRaEdzbjZoS0l3?oc=5",
+          "published_at": "Mon, 28 Dec 2026 18:23:47 GMT",
           "lang": "en",
           "tags": []
         }
@@ -360,20 +396,20 @@
           "tags": []
         },
         {
+          "title_original": "Exclusive / US helped bring lender into $475M DR Congo mining deal — sources",
+          "title_ja": "独占的/米国は、4億7,500万ドルのコンゴ民主共和国鉱業契約に金融業者を引き入れるのを支援した - 情報筋",
+          "source_name": "Semafor",
+          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHdfYzhnM3VnS0ZYOFRNNlZqa3JaVE9IQzROMldLSUNOdC1udW5MZ016czVpV3c5U1lkYzhNb0lNZTl1cUJFa3pEOVRrTEdEaC1UZE1kVHNnVW1RN1UxbzQ5U285dUxTOTlVek5sUkdYV296SGpoOElzbV9UWDhNUC0xWVQyZjZ4MW0tTHVLZ3V0aHlTcVZxNktfYkhIbDFQc3FxSE85YXBTYkx6?oc=5",
+          "published_at": "Mon, 28 Dec 2026 19:19:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "From Extraction to Ownership: The Role of Critical Minerals in DR Congo’s Development",
           "title_ja": "採掘から所有まで：コンゴ民主共和国の開発における重要な鉱物の役割",
           "source_name": "orfonline.org",
           "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1FGRFJJRXF3LWlpYkIzaUkyQlRUQXFUOThaS1ZuQ0V0R2pNTmNucnFOUTRjeUluNFE3MklHNDBEQ1NvVGRIX01uRjJBYWJBdU4zWEp3ZU9ZQkhVcHhSbF9NOURQUG12MzNLMnJEdTBKc2xVb0IxYjA1dUNrb2F2dXoyNlVSMTN0Tmltb3hzbjVXQjZ1NnQ2Q1BTSFdXRFNPUEo2clhCQWYyVVNINmxOWDQwSExvNW5qX1E0?oc=5",
           "published_at": "Mon, 28 Dec 2026 03:07:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "China dominates DR Congo mining despite US drive for share of spoils",
-          "title_ja": "米国が戦利品のシェアを狙うにもかかわらず、中国がコンゴ民主共和国の鉱山を支配",
-          "source_name": "Financial Times",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaEV4SF8xY0g4UXFVM2psekFCYlVmeHF1R20ya0dhT0g4WmVXVnc4eEUxT1NIVG4wMW9fMXdDUEo5LTdycmMxdmk0Z2N2OXhNLWEtNzJ0d1lSUHdueDJqWmFFVVQ4cW5tcC05UkJHMS1wWnFVeXFNMUxQZ0JfZ2E5WFJBeWU?oc=5",
-          "published_at": "Sat, 26 Dec 2026 05:01:10 GMT",
           "lang": "en",
           "tags": []
         }
@@ -646,20 +682,20 @@
           ]
         },
         {
-          "title_original": "Russia’s Sechin Says U.S. Companies Benefit From the Closure of the Strait of Hormuz",
-          "title_ja": "ロシアのセチン氏、ホルムズ海峡閉鎖で米国企業は恩恵を受けると発言",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE42Y0FZdEtIYTdNNDM2NlFtbjZmdUllZHUta1dOZ21HYTFnY2FTZzdKUlM4V214Ui1GTk9QX1R1ZC02MXBERW9BUFA3UUZzanZpaVFtUTN4YXpvcjB3dWxmUWZHX19ZUUswS3FaendKdjhBb3ZwNVRYT252VEp6ZldyUzNTQ1gycEp6ZGZQSHJqOXQwck9EZlA3OWZSZTV2TDFhUEducHZsRXhCcUdFR0tHTQ?oc=5",
-          "published_at": "Sat, 26 Dec 2026 10:30:52 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Construction begins on second 300,000DWT VLCC in series for Taiping and Sinopec Financial Leasing",
           "title_ja": "TaipingとSinopec Financial Leasing向けにシリーズ2番目の300,000DWT VLCCの建設が始まる",
           "source_name": "Baird Maritime",
           "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLVdDaS1CaG5lcUtUU3VoZUZRdjVGYnNtd1p3SkU2T2ZUOVNnXzd0RF80UFJHQ3ZjTGE5a3ZwVENWbzg0TnJjS0tMcHhTVkxFS1pWVlN5ZXFoaV9VWnFreWV6ZnNDcWJ4TW1HN3V4MzU1ZU0tbjE1dUt5TWVHMXE2YTNQdkdXeEFkdHBJXzlR0gGbAUFVX3lxTFA0Y0NHYmhFbVpRbmRBbmFDZVRBZkRWN0twbmpON2hybUhBN1d0T2RaNU05WE1RZnVudnBnX1pVVVNmbmNETzBFYm9ZX1hBX0lEMG04eC1rN0Rwdm8zcjFxekthaW1LdWZWdE9YMGxXNXRaMWx5LVlhSWUtS1RHcUROWldfRzBqSGpRdFZGM1FPMUZzSDQ5REZGUU5z?oc=5",
           "published_at": "Mon, 28 Dec 2026 01:35:08 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "From the ANI Archives: Australian-Indonesian naval relations",
+          "title_ja": "ANI アーカイブより: オーストラリアとインドネシアの海軍関係",
+          "source_name": "The Australian Naval Institute",
+          "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObzhMTi14UGpRSHpCYmlTbjhDdGhjZ0VtZjFmUmRKWXhKZmwxdlNwSWJtTEkzOGtBR0p6d243dzNwa2FBT18zbzZlU3hvSzFfdlNlMFlleDEyNDNmWlFqLXNmcWJtWldxM2RYc2pIWUY4YjBBQXM1Vkw1N1RobWJvRGdRR1VXNGt4ZUZfd3lKMm9JVEZZ?oc=5",
+          "published_at": "Sat, 26 Dec 2026 02:06:47 GMT",
           "lang": "en",
           "tags": []
         }
@@ -714,6 +750,15 @@
           ]
         },
         {
+          "title_original": "Panama Canal to Name Shortlisted Bidders for Terminal Project by Year-End",
+          "title_ja": "パナマ運河、年末までにターミナルプロジェクトの最終入札者を指名",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHJhNkczemRiaXU4aXJXQlZ5aVVOOG9jNl9scW9SbkQ5aXVuaFloVmc5ZkRtNG5Ib3Zmalc5VmlTUlFVS1NjWkdyby1Gemg4U2VfX1VDcm9jeG9pZkpndzNmQmRVQXdRWTBKY29KZWtpQjlfSk5wcWMxcE9tYXlkbnlrNzJLZERBRTNEcmIweDl6YXJJZTdHMV8tMTZ3ZmRkclpvLTJlbw?oc=5",
+          "published_at": "Mon, 28 Dec 2026 12:09:30 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "European Buyers Hold Talks to Ship Canadian LNG via Panama Canal to Diversify Supply",
           "title_ja": "欧州のバイヤー、供給多角化のためパナマ運河経由でカナダ産LNG輸送に向け協議",
           "source_name": "EnergyNow",
@@ -730,15 +775,6 @@
           "source_name": "LatinAmerican Post",
           "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSGhFaDZhRzRWSkx1LVZNQWdyenBSMXJPejFYak9XZ2ZldEptTm5WSmlINzN3N0xVazE0czJvbzNieGV5MUxCRk1RQWJ6ZXdKSUstaUZIOW85NlpXV0tKVGFRa19Fd3VhdlFtMm1qZ3BIWGZvMV9GZVVVaXNWRUxBSnBibndaZzhEdE1hUWZnOU10TXJ5RnVlR0ZQRUFKTjZLaWwyUXhTd0dldw?oc=5",
           "published_at": "Sun, 27 Dec 2026 21:00:08 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "The US explained its strikes on Cuba – how real was the threat that Washington had declared?",
-          "title_ja": "米国はキューバ攻撃について説明したが、米国政府が宣言した脅威はどれほど現実的だったのか?",
-          "source_name": "Українські Національні Новини (УНН)",
-          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGJGZjAzX1pvQS1neC02X2hfMkFBUG1ELVNNOEZoT2p4RTBXZmhpSWFtS0thUXVLZUZxYV9YS3Y1M1RPbE5LeXFQSEpWcXFXb2duc0tHb29OLXRNdVlkMUl2YmZwTGpCMk5iSm5PYUluWmN1U2Y4cVZhVG0xMm9ZSmpvbndwOWI4YTc3ano0UHBseU1JYmNGZ1J6bU1ud1VFclcyOTBTUS0zTmt5TGIzc0hR0gGwAUFVX3lxTE5nQzNfQ19zRnJuUU1oMlNvRWlzbG5ZR29kemUtZzltR05hWkZ0VTc0U3h5bTRyekYzT2ZFRFAtNVVULU5tQ29jamg5a0Z4QVpCbGZOdGdKNWdOckhXTTM1RWQyQmZrNmR0TmdXbnZWMnZYMWdJNW5VWl9KaXVXelo5UjFoZWZDVWw5bFhuRnp6RlZEZFh1eXhja2ptbWpmWlNsU2Rybzd2WFMxbVNKNkt1?oc=5",
-          "published_at": "Mon, 28 Dec 2026 14:01:27 GMT",
           "lang": "en",
           "tags": []
         }
@@ -786,11 +822,11 @@
           "tags": []
         },
         {
-          "title_original": "Chevron CEO Says Depleted Crude Oil Buffers Could Lead to Higher Prices",
-          "title_ja": "シェブロンCEO、原油バッファーの枯渇が価格上昇につながる可能性があると発言",
+          "title_original": "Russian Oil Exports by Arctic Route Jump Amid World Freight Crisis, Data Shows",
+          "title_ja": "世界貨物危機の中で北極ルートによるロシア石油輸出が急増、データが示す",
           "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjVCYnExdHM4dnlfdTVHblFtdks1SjJ5Y2p0d0c5V2lXbzdIaGJkbm5kVnFWY2dSYl9IVEJtVU1fZEVyc0FYbi1CT1NZOEpNS3pVT3kwRTJOS1I5dFNmVUNVQnRHM25ORWtxek9hLWRCSnRTR1VsS3JhLW5YMlBESGxrdkp0dklaT2xJNkYxNEdrcjEtVE5LcDdhMm9OYWJFRjZfVw?oc=5",
-          "published_at": "Mon, 28 Dec 2026 15:20:50 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGliTEFnUU5XbE1MOFk1blQ4QjUwQW9WcVdtUWQwN1dSTkNZMVdkYklLYTNYakUxdFk5OVdfeDFLMkh3eWJtaHQ1U1o2RXUyQkdDTHp5dE1DMV9NcGFwNUVxUEFZc2pVYnZsMzVoaXJCNHdLWVZ1N2ktRl9EanUxbFlSZ09lbXBRRTJFWHRCZHdlbGs1VXo3Y0dfSGlPWkJsQ1F0MUNpakRUdS1Y?oc=5",
+          "published_at": "Mon, 28 Dec 2026 15:36:31 GMT",
           "lang": "en",
           "tags": []
         },
