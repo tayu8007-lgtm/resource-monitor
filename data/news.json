@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:56:01.869830+00:00",
+  "updated_at": "2026-12-28T14:47:06.955284+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -18,6 +18,15 @@
           "tags": []
         },
         {
+          "title_original": "「戦争はもう十分」…トランプ氏の「キューバ攻撃」の動きにＭＡＧＡ内部からも反発（ハンギョレ新聞）",
+          "title_ja": "「戦争はもう十分」…トランプ氏の「キューバ攻撃」の動きにＭＡＧＡ内部からも反発（ハンギョレ新聞）",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzam02eFd2WHB1RFRzOTByazE5M3h5Tk1UQlVSV3NwMWlyR0MydHY4MzFkaVYyWEZhNmltWktCN05FUkc1VDBYcEFDLUIwQVFiSGIyMV9KU21jNmZGTGgyLUF2d0ctZm14OExfWXNYNm5CblJjcS1feFlEYzU5SE0?oc=5",
+          "published_at": "Mon, 28 Dec 2026 04:44:22 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "米・イラン停戦合意に至らずも、一喜一憂せず時間分散で投資を続けるのが得策な理由 野村證券ストラテジストが解説",
           "title_ja": "米・イラン停戦合意に至らずも、一喜一憂せず時間分散で投資を続けるのが得策な理由 野村證券ストラテジストが解説",
           "source_name": "野村證券",
@@ -32,15 +41,6 @@
           "source_name": "BBC",
           "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWQ0JYZVQxRVhwWmpUTkEyZ3RQbk83dE1TRkFrd2VTZEV4aUplWVNzcWl3c0hOUGlwdERRSHVQamM1QWo4MzVyOTJ5dDhjcWl2Vl9iYVJvMDRfcnFKVTQxNdIBZkFVX3lxTE5CYzdpcW52V21NYmJSdndqalJVQzhzUlFKc2JreUFNMnh1WXNWSEhjMFFON3paU3hNYkFCendLN29jNTBYU0puQmRlLXQ3QUF2TVpYal9kOVRLZFZ5QTg5eV9lbjA3UQ?oc=5",
           "published_at": "Sat, 26 Dec 2026 02:58:57 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "第61話「Make allies」",
-          "title_ja": "第61話「Make allies」",
-          "source_name": "TVer",
-          "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yZTlyaDMycEFoOWE2Z3RoZ1VDZ1dram1aekNmd25tTzNBY0N0cF9EUnV1OF9LUGY2MThzemE0aGVNVnNDRmdnc2FpRQ?oc=5",
-          "published_at": "Sat, 26 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -67,7 +67,7 @@
           "title_ja": "戦争に疲れたアメリカ人は、起こり得る中国の攻撃から台湾を守る意欲が薄れている",
           "source_name": "NPR",
           "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUZKN0o1ckY2TEIwNVV2V2FUZFBFWHVWZnd3SG1Ob2NGQXNzWFVEZ2NnRG5zWXFXR2p6a3VGSmQ2UllucHdYNGFyNHZnMGNpVWdCMnVOMTBjTzF0VTFSQjFoSUYxQnl0a0o5aEI3TDdOVmVmY2tkbERXZnlNMmx1VWZZRTRYQXVJd2hHd0laLThDX1A4RF9iMUtCOEFmTW5lV3hlMXVCc1ROZTNGaUdsaHo0bzN3VlowWUlaQmhaUi1Gdw?oc=5",
-          "published_at": "Mon, 28 Dec 2026 13:43:50 GMT",
+          "published_at": "Mon, 28 Dec 2026 09:49:18 GMT",
           "lang": "en",
           "tags": []
         }
@@ -76,6 +76,15 @@
     "global_resources": {
       "label": "世界の資源・供給網",
       "items": [
+        {
+          "title_original": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
+          "title_ja": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
+          "source_name": "野村證券",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETTBrZU9mMkdIb0NRaS1QMjI3Z2U0cGx4X2plQ3J0UzNMc1hOY3lFM201bzM3SnNfNkpwZERiUWYtMWRUamg0YzN4U2FWR0pyRVhzLUU0cDQ5VWstbGU0?oc=5",
+          "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
         {
           "title_original": "LNG船の国内建造再開へ 国が支援",
           "title_ja": "LNG船の国内建造再開へ 国が支援",
@@ -88,15 +97,6 @@
           ]
         },
         {
-          "title_original": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
-          "title_ja": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
-          "source_name": "野村證券",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETTBrZU9mMkdIb0NRaS1QMjI3Z2U0cGx4X2plQ3J0UzNMc1hOY3lFM201bzM3SnNfNkpwZERiUWYtMWRUamg0YzN4U2FWR0pyRVhzLUU0cDQ5VWstbGU0?oc=5",
-          "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "使用済み給湯器由来の銅を水平リサイクル：リサイクルニュース",
           "title_ja": "使用済み給湯器由来の銅を水平リサイクル：リサイクルニュース",
           "source_name": "MONOist",
@@ -106,12 +106,30 @@
           "tags": []
         },
         {
-          "title_original": "中国レアアース対日輸出4割超減 規制強化1年、経済的威圧緩めず",
-          "title_ja": "中国レアアース対日輸出4割超減 規制強化1年、経済的威圧緩めず",
-          "source_name": "日本経済新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jb1JIMkZXYWdSY25TZFB3UjVGdlJfN1VtX2hzN0R0VjZBRzhHY010NGFSZDMySVNpMEJSVXpaTzVVU3loMVBjTDRCTE5Qdy1oc1Y5TFA0dF93N0hlR3M4NGVuajdES0lyZnFzOQ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 02:00:00 GMT",
+          "title_original": "ＮＹ原油 時間外取引 ８１ドル台前半に落ち着く",
+          "title_ja": "ＮＹ原油 時間外取引 ８１ドル台前半に落ち着く",
+          "source_name": "みんかぶ FX/為替",
+          "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQ1VlLWYzYzluTFhNOV92RG12SEJhajY2NkRYUmNRTzZSZktDSmZERWQtbnpxNjJ4TkRlX3BpMUxUbjVET2xpTQ?oc=5",
+          "published_at": "Mon, 28 Dec 2026 11:28:10 GMT",
           "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "The Rare Earth You’ve Never Heard Of Is Up 900% This Year",
+          "title_ja": "聞いたこともないレアアースが今年900%上昇",
+          "source_name": "Brownstone Research",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWF8wLWloTkdyYzZwVXpBS1ktWTlHaVlqNm9zOF8tZzB3eVJZMjBONjhMQmN0UUFCNC1ZQnhhUkVMaHVxdDFEeEZzUnZsZXRQRm5meEhQS3o5aXVHdjJUdzdSWmN6UlhLaUthY0phTXpjdTVhc3FmTTdsSGxZbmlFNXlZOTdiZURxM281dzdjc3JDWVNYdHRYTmkzbWxtdVZtQ1BIWEJjUQ?oc=5",
+          "published_at": "Mon, 28 Dec 2026 14:08:04 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Liberty Star Uranium & Metals Corp. Enters into a Securities Purchase Agreement and Issues a Convertible Promissory Note",
+          "title_ja": "リバティ・スター・ウラン・アンド・メタルズ社が有価証券売買契約を締結し、転換社債を発行",
+          "source_name": "Nasdaq",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGZ0TE1hZ2R3cHVXMkk0ZGFNcG9sSEkydWpjSlVjLU5SSlptVEdEcmM0ZWx6WDYwc2c3RklKTEFMRUtFQXdUcDdIWVN4dDNVWWsyYUYtelprUzA1MG13dllWeFlaaHNQTjMtVUp3YmRPeDRlUldDMmhQNTk2b2F6NExxT3Z2VmFSVU82TUFkUWZLLU5KMDQ5NmR2RDBILUJGa1JlN0JMUl9YdzY0QXlOMjd3?oc=5",
+          "published_at": "Mon, 28 Dec 2026 11:48:00 GMT",
+          "lang": "en",
           "tags": []
         },
         {
@@ -120,24 +138,6 @@
           "source_name": "InvestorNews",
           "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SWlJkMVZfRDZsZHk3bDRHd2xMaENCSkg5Nl9OUW9HaTMzSTZYcGhOb2VfdE9TeUdCNWE3Nzd5am93dnhOdHpqRVRuckprTnowMlZZV0x5RlRwZzdUUXhmUmIzcHhZbDFBaGRHMTFDekZJVXZ5Z1E?oc=5",
           "published_at": "Mon, 28 Dec 2026 00:52:41 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Why a Copper Crunch Could Hit Harder Than the 1970s Oil Shocks",
-          "title_ja": "銅危機が1970年代のオイルショックよりも深刻な打撃を与える可能性がある理由",
-          "source_name": "Crude Oil Prices Today | OilPrice.com",
-          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWJ0YVlQTmVpLW1zVWRraDdOSjd0MUN1QlJoYXFrNTdRbGJNeE9nMmpMUTNYZUtyQzRfaFNab2M1Mm9teVZVcXNGZ1dZLTlHeDRIVmRPRGJUYXhrZUo4cGlCZ25HRFdVV1AxdG0yNEpsakxiMVRUOWFiM1FmR1RPbWkxQ3g4TWx2OU1WZVdPVkZWMzlEd1o0QmQ2dTI4Uld0dEpIYWo4bVNhMUHSAbABQVVfeXFMTzV2TjhRNkhsZnVLRVpZT0plb3FtWDQ2VWJTWnFqcEJyUHFvTGZoZXktUVZhZGkxZ1ZwalNQblZvaUFDaklvbmpLSEpmWDkzWjlBUHc5c3RiSm1YaVBqSElEaEFpbm96aGZfVkhaWHhsamc2Z0FOQkxYcXhhbFdSYWhkNlVYMHFZN1h5WkVxbmduUGVrbmxpaVpwQWlwbEltcG5ZZ2JtalVoeGlDSktQM0M?oc=5",
-          "published_at": "Sun, 27 Dec 2026 18:00:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Japan plans $2.3 billion rare earth push at remote Pacific island",
-          "title_ja": "日本は太平洋の離島で23億ドルのレアアース推進を計画",
-          "source_name": "Mining.com",
-          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOVZQTS1YWndCMTRhWUJqVzNPVDBoeDdaZ3k5eHBDaXRWbXJMNVhlcUxHNUZoUDZJZ3d0YUt6am0xRVBNeVBVZUZkWTlLQ1dPZ3ZuRDh0WEhsOURLRkY4XzFCa3VyTDB1QndGaGFxYkhZR2FoMEdvS0NPSmJuMHBxSExBYk9sT3JZYVJXd25WWS1IdldUWTlr?oc=5",
-          "published_at": "Sun, 27 Dec 2026 19:10:24 GMT",
           "lang": "en",
           "tags": []
         }
@@ -174,42 +174,13 @@
           "tags": []
         },
         {
-          "title_original": "ウクライナ穀物の代替輸送が負担 モルドバ農相、支援継続",
-          "title_ja": "ウクライナ穀物の代替輸送が負担 モルドバ農相、支援継続",
-          "source_name": "山陽新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GVnpZWEpVOU00T3BCc0JMXzFiQkFsQVAyT2tCbVNHMFVOZ3I2SXAtOEhLT2RHMVRrRGN2eG5mdFkxR1RJQUtWXzd3ZUdza2V1MTdsUXJManJhUFNMeGgxUk9ZVENsUkhzSTduYVhyMlhjanM?oc=5",
-          "published_at": "Sat, 26 Dec 2026 21:29:10 GMT",
+          "title_original": "焦点：ウクライナ農業「最悪事態」、穀物輸出停滞で価格暴落 来春作付け急減も",
+          "title_ja": "焦点：ウクライナ農業「最悪事態」、穀物輸出停滞で価格暴落 来春作付け急減も",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWFmRkE5bU05YzhzRWxhZzhBWHFZRXZyMnZ4a0FIa1F6bmxoUF9MVTNrTmphcHhfamI4WDhSOEE1RWVIYVpIaFExcnczZldWajVOVjh0S3NGa1lobHV1U0E5c1JLZU9XMGhKVF9yUXZGZEExZTZyallpU1NzWkpLc3lTbHdYdw?oc=5",
+          "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
-        },
-        {
-          "title_original": "Putin, Fico discuss Ukraine war, Cuba crisis, energy cooperation in Moscow",
-          "title_ja": "プーチン大統領とフィコ大統領、モスクワでウクライナ戦争、キューバ危機、エネルギー協力について語る",
-          "source_name": "A News",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3hjZjFhSmRlWTdSRDhnOWNIRjdYMWhDQVRmX3hFUm9BNmRXbGRaWnN2cXo0c3d4TzVrejhQbURtaXZteE9yalNIYWxjSV9hZnhOUXpRcFhJTzZjNmNnV3lCWHp2cjYyQmIwbHFHbHRFTFJtaVBLOG5TM3Mxam1JQjFlQVI4X2JfSlBLc1M1eTJTVjdQbXJiNHRrY2xhQ2ZyMkVmLV9VWF9OcEEwQ3FpZlNBUdIBuAFBVV95cUxOOU9XcW5aSS1WZnJFcFVjN3lublFHWnlHLTVlY2pTdUpCd21IeUhFZ3A5enhMbnNIVV9VTkZ4X0JNSUZxODlWZDVMVmpISl9BSjVlWk0zTEYwUlBNUW5KT2cza2Zfc0U0ZDRhUnZVdjZ4ajgxNE1FMEU5TU1UV0ZERnN5VGpNWXlOdUZicWhnUVBDOFFBZ05zbzRBbHhRdkJ4eFd6c3RrQnVnY3pxS0RfQ0RBa0RRMWF2?oc=5",
-          "published_at": "Mon, 28 Dec 2026 11:25:43 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Slovakia’s Fico Holds Talks with Putin on Ukraine Conflict and Energy Ties",
-          "title_ja": "スロバキアのフィコ首相、ウクライナ紛争とエネルギー関係についてプーチン大統領と会談",
-          "source_name": "PUKmedia",
-          "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQR044cUMtUUlkc0VXRkRBQzVmM3dhS3JYTjZ3MnZqd3RENlU2Z3Y0NUlNN04wdlB3Y2NHTk9JOFpHZXJKbkhoR3JOMlJ2ZkJHSFBn?oc=5",
-          "published_at": "Mon, 28 Dec 2026 10:37:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Russia’s Kaliningrad Energy Lifeline Under Threat as Partisans Blow Up Major Gas Pipeline",
-          "title_ja": "パルチザンが主要ガスパイプラインを爆破し、ロシアのカリーニングラードのエネルギーライフラインが脅威にさらされる",
-          "source_name": "UNITED24 Media",
-          "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWlBBZ0p2X3pjdFNidUthWC1rOXdpek9GbXcwMGMzbVlKd1pfWjZYVXY1MjFubGxEbEMzVHVPcldlTlVtUUYwWFpGQWdETjRIS3p4V2hMYmhnaFdVTEpCQVF6bWx5SHQ5ZUtqeFZSYUVKTG5EWjRyLWE0ZlhXY1Qtam90ZWdEYnZabEVDSzBzRk9FVnlxSy1vc0I4TXVxT2xEelNaOUZDSXFHVnowWHhTeVB1LVoyeF9ibnpWZTZMWHhqRG54MHd2RVVJZGxQQjVP?oc=5",
-          "published_at": "Mon, 28 Dec 2026 13:49:23 GMT",
-          "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
         }
       ]
     },
@@ -248,8 +219,17 @@
           "title_ja": "【経済回顧2026】乱高下した原油価格、中東情勢に翻弄 27年も高止まりの見方根強く",
           "source_name": "産経ニュース",
           "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVltNmt6UUJ0RnZZREJVajZNVlJjd1IyMTQ1WHI2QTZCQzdRNjZTTFpDLUY1WmhxR2VRWktlbEVqSFlrUUZTeVU3WWpqSUF3dUM2R09hNDh4TldDUmxOODBMU21CcGJfVUdJRElGclhEWENrejY2N1R5bTZPWmlOYXdiQzNja1I5RzduLQ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 12:44:45 GMT",
+          "published_at": "Mon, 28 Dec 2026 11:27:48 GMT",
           "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "Global Oil Supply to Plunge Below Demand This Year Due to Iran War, IEA says",
+          "title_ja": "イラン戦争の影響で今年の世界の石油供給は需要を下回るとIEAが発表",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaVBlWG5DSkFCVzhjMTZxbjlfMkxvZXZwdmJrUlZEUkx2Nm8xRnJRZC0zZFhna0p6VHJ3WTFpSEpCbjN4UHBOQ25lTVNaTFh3RmtRNXl4cWpFZzVLNXJhQ0d3MHg4RHNqSWN6V1g0Q2Nhem16ZkhubU1oVjJyME1hakxRUF8xRVJuZHNGQU5NYk0zeWgzNkt4ZlFnR2hoVEVSV0VabXBNcmdBZw?oc=5",
+          "published_at": "Mon, 28 Dec 2026 12:07:08 GMT",
+          "lang": "en",
           "tags": []
         },
         {
@@ -262,66 +242,19 @@
           "tags": []
         },
         {
-          "title_original": "DIESEL SHORTAGE PERSISTS – Oil’s Iran War Recovery Masks a Stubborn Diesel Shortage: Bousso",
-          "title_ja": "ディーゼル不足は続く – 石油会社のイラン戦争復興が頑固なディーゼル不足を覆い隠している：ブッソ氏",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMnBOTlhVV3hFR0xjbEZhVVpMZjZTUGhpaE1hX3k1c0hsamxWWFNpT0JsSjlubk04QnlGMnZpVUpzdnAwZWdrMmN3Q00wdS1hVTlUNUtkZUVYZ0YzZDhpdUpHWDNsNGc3TjFOYWZMWXdDU2w1cjJxWVp3Vk5FUHFNTkpuT2l1TWE5eHFtbjlHakVIcS1xSlM4Vg?oc=5",
-          "published_at": "Mon, 28 Dec 2026 12:09:22 GMT",
+          "title_original": "Oil prices steady, shaking off US strike on Cuba",
+          "title_ja": "原油価格は安定、米国の対キューバ攻撃を振り切る",
+          "source_name": "Yahoo Finance",
+          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSms0ZHpFQWRtOEFYbE1HZUwtb3g1WERtaUxQNWd1TWNneGZmMDlYLXZobTI3WjJSZ3NaU29MTkU1MGMzTzBMVzgwSkdzaDIwckhTSHRyd0ZLUllqZGFYZ2FQZUF1T3FGNkxOQWxMaUVfdXlMSXh4YmN3d3M5SlBoRk1Xb1p6RFVE?oc=5",
+          "published_at": "Mon, 28 Dec 2026 14:27:10 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus",
-          "title_ja": "ホルムズ川の流れとタンカー攻撃が焦点となり、原油エッジが低下",
-          "source_name": "Bloomberg.com",
-          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 13:07:48 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
         }
       ]
     },
     "c3": {
       "label": "サヘル地域（マリ・ニジェール等）",
       "items": [
-        {
-          "title_original": "マリで反乱勢力が共同攻撃、国防相殺害 北部都市「完全」に掌握か",
-          "title_ja": "マリで反乱勢力が共同攻撃、国防相殺害 北部都市「完全」に掌握か",
-          "source_name": "AFPBB News",
-          "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04MV9PNkNKWmNoOG9TUGJjbGZ0SmdLY1VJUk5hQ25QZTd1RlpNRDY4aC1JTFBqY0tUS1FTc1FZcGZZbURqNXdRcGNzNXhnLXVpUnfSAVRBVV95cUxNdG1wRzNSWDZRcXpPMFhKMEhmeWxSRVFSVmhncnRjSkhmaDZfYnpYVmZDek0zX09zREVHYXR2S2NDLUJXSnZ6UnRibjNBVlNGTEoyS0s?oc=5",
-          "published_at": "Mon, 27 Apr 2026 07:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "ウクライナ危機下で存在感を示すフランスの原子力産業 ――欧米とのエネルギー協力とニジェール産ウラン調達の行方",
-          "title_ja": "ウクライナ危機下で存在感を示すフランスの原子力産業 ――欧米とのエネルギー協力とニジェール産ウラン調達の行方",
-          "source_name": "笹川平和財団",
-          "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12TGlOb0JTZl9KUXp3NHNqZ0MxMUtjUTEzN0p4SE9IckdFck91MVV5bzNWUUMwSWZNTDUtblRqUWh2ZEVSN0J6V25PcVdCak1QMnFIbHNhUTNRdktRekFuVA?oc=5",
-          "published_at": "Thu, 05 Dec 2024 08:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "ニジェールのクーデター巡るECOWASの対応 | 地域・分析レポート - 海外ビジネス情報",
-          "title_ja": "ニジェールのクーデター巡るECOWASの対応 | 地域・分析レポート - 海外ビジネス情報",
-          "source_name": "ジェトロ（日本貿易振興機構）",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ob2xxWGptaFpJeUVnWHJIckpVVmo2U2dUblZxRmpzVXA0TGo1dHJNMTk0dUZqdVI1aGNLR0x5eU1MYWhVQlVuTlRFYlozd2NNWkgzYXN1ZmpNSXdmYnlMOWVvOEtNX09xMHBnNmNsaE5SNGdD?oc=5",
-          "published_at": "Tue, 19 Sep 2023 07:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "仏、ニジェールから自国民退避へ 紛争激化の恐れ",
-          "title_ja": "仏、ニジェールから自国民退避へ 紛争激化の恐れ",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oQ2ZsRjZLVktmT0ZCQjBfQTV1eXd1eXpMNkxfTUZJYkVvVkVTQjRXam1aR3JmTFppX1JxaENGS0pFQzZqUmI5OW0wNFlURUkyQzE1N1NHWEFFUllHTzhzLTBYbw?oc=5",
-          "published_at": "Tue, 01 Aug 2023 07:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
         {
           "title_original": "After France, who will shape the Sahel?",
           "title_ja": "フランスの次は誰がサヘルを形成するのでしょうか？",
@@ -463,7 +396,7 @@
           "title_ja": "キューバ 台湾 質問: トランプ大統領は中国と世界を二分しているのか?",
           "source_name": "Diplomacy and Law",
           "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PVUt0UDdTdTZlRXJpTGwzSDlXeUxvazRxTTdLYVR2ZUFhSkptLUhVQTVRa19tR3lFSDJ1NXA4eHJQQUxCdjlxQjlPUmgtMWRISFMwc183SjdJSEQ1?oc=5",
-          "published_at": "Mon, 28 Dec 2026 11:38:15 GMT",
+          "published_at": "Mon, 28 Dec 2026 09:58:24 GMT",
           "lang": "en",
           "tags": []
         },
@@ -765,6 +698,15 @@
           "tags": []
         },
         {
+          "title_original": "The US explained its strikes on Cuba – how real was the threat that Washington had declared?",
+          "title_ja": "米国はキューバ攻撃について説明したが、米国政府が宣言した脅威はどれほど現実的だったのか?",
+          "source_name": "Українські Національні Новини (УНН)",
+          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGJGZjAzX1pvQS1neC02X2hfMkFBUG1ELVNNOEZoT2p4RTBXZmhpSWFtS0thUXVLZUZxYV9YS3Y1M1RPbE5LeXFQSEpWcXFXb2duc0tHb29OLXRNdVlkMUl2YmZwTGpCMk5iSm5PYUluWmN1U2Y4cVZhVG0xMm9ZSmpvbndwOWI4YTc3ano0UHBseU1JYmNGZ1J6bU1ud1VFclcyOTBTUS0zTmt5TGIzc0hR0gGwAUFVX3lxTE5nQzNfQ19zRnJuUU1oMlNvRWlzbG5ZR29kemUtZzltR05hWkZ0VTc0U3h5bTRyekYzT2ZFRFAtNVVULU5tQ29jamg5a0Z4QVpCbGZOdGdKNWdOckhXTTM1RWQyQmZrNmR0TmdXbnZWMnZYMWdJNW5VWl9KaXVXelo5UjFoZWZDVWw5bFhuRnp6RlZEZFh1eXhja2ptbWpmWlNsU2Rybzd2WFMxbVNKNkt1?oc=5",
+          "published_at": "Mon, 28 Dec 2026 14:01:27 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "How Long It Takes A Ship To Get Through The Suez Canal",
           "title_ja": "船がスエズ運河を通過するのにかかる時間",
           "source_name": "WorldAtlas",
@@ -772,17 +714,6 @@
           "published_at": "Mon, 28 Dec 2026 13:15:00 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "European Buyers Hold Talks to Ship Canadian LNG via Panama Canal to Diversify Supply",
-          "title_ja": "欧州のバイヤー、供給多角化のためパナマ運河経由でカナダ産LNG輸送に向け協議",
-          "source_name": "EnergyNow",
-          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkZGaVNycjBQQ2F5T0ZhaWJIbDZaOUJiTTdubV8zSWpUbTBRdG54dkxSXzR4S2ttVWtnRzRYcUdxMTFqbThwazhpZGdaVHBGNUpocnlBNE1BQmFFUXlITUJ3dXljbkdHc3pDcHBrMUlFMjZIbGplUl81WnROT1l5eGVjT2YyZS1FQUdraFhGQVEwOFpyVVlBZ0JXTGFoRVYtLXlPYmF6azdmOGoxWGI3VE5ZWDM?oc=5",
-          "published_at": "Sun, 27 Dec 2026 18:06:09 GMT",
-          "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
         }
       ]
     },
@@ -916,11 +847,11 @@
           "tags": []
         },
         {
-          "title_original": "Anglo to keep mine shut until works meet with Chile’s approval",
-          "title_ja": "アングロ、チリの承認を得て工事が完了するまで鉱山を閉鎖する",
-          "source_name": "Mining.com",
-          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3ZNSm5CZGlKODNKYmNlQ1RtMjBCV2xxZUYxUUtJM3pfc1I2amdUSW05WFV5UzJkcTU2VGhrY3RXVFBKOU5hU1hVdTdrQnNoTHc2bWZieGJ0UXFUZGRrOHNyR2RfQTdtZVNWUEQ3OTNWUVMxMkZxVS1FaC1xdi1OTUVNc2NmdF9JWHlXYkNkOHAtNjQ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 13:04:56 GMT",
+          "title_original": "Chilean court orders extension of shutdown at Anglo American's copper mine",
+          "title_ja": "チリ裁判所、アングロ・アメリカンの銅鉱山閉鎖延長命令",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
+          "published_at": "Sat, 26 Dec 2026 22:52:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -948,15 +879,6 @@
           "tags": []
         },
         {
-          "title_original": "中国、レアアース規制強化検討 米半導体規制に報復（ロイター）",
-          "title_ja": "中国、レアアース規制強化検討 米半導体規制に報復（ロイター）",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04Q2VNZ0t5YzdXSEJzdjNuQjBkejgwTkRpa21YYjhJdnFXMWQxWUlINW4zUm5HUHIyQlVjb1VpRlV1eHB3bWxOM2NVR2x4c3lYQjJsUGhWYnFNTlYwcG9xVkxUZGVrSW1jV0o4R0xlMEpfQXBXUkdYdnBzbHNtbVU?oc=5",
-          "published_at": "Wed, 23 Dec 2026 08:47:52 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "中国、レアアース輸出規制強化検討 米半導体規制に対抗―報道：時事ドットコム",
           "title_ja": "中国、レアアース輸出規制強化検討 米半導体規制に対抗―報道：時事ドットコム",
           "source_name": "時事ドットコム",
@@ -968,6 +890,37 @@
           ]
         },
         {
+          "title_original": "【速報】中国がレアアース輸出規制検討とロイター",
+          "title_ja": "【速報】中国がレアアース輸出規制検討とロイター",
+          "source_name": "47NEWS",
+          "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrSkM0QVJNcTJhZTZheGZwMjExSll1cXNHYXdtcVhjTmk0dUl6RDF5SWVWYk9aclhPUUNOTFh0bTJyOGNVUXBwa1dQcw?oc=5",
+          "published_at": "Wed, 23 Dec 2026 09:13:07 GMT",
+          "lang": "ja",
+          "tags": [
+            "規制・制裁"
+          ]
+        },
+        {
+          "title_original": "MP Materials Stock Climbs as China Weighs Rare Earth Export Ban",
+          "title_ja": "中国がレアアースの輸出禁止を検討中、MPマテリアルの株価が上昇",
+          "source_name": "Benzinga",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSk1nTE1UZTVhdFFhZ3FYdHMyZ194RWQ4MjVQU29tTHZHU1FUZ2s5cDdoNVJqZnAzdzRlT0lqd2ZHaUZCNHNVa0xxczhiMnhvempaODlXc3N4d19CRmNJdVhLdjVadlFFZldabGlzNWQ0S3FQMkZDZHhiQVZOZlJCZG9yYklZRnlZU3FtUFJibmdibXJsbkF1QWl6dHktNVlkcExCWFZkZ3N5MFh5Zm9oak9qazBjMU0tdUxUV3VoeG5jUQ?oc=5",
+          "published_at": "Mon, 28 Dec 2026 14:19:53 GMT",
+          "lang": "en",
+          "tags": [
+            "規制・制裁"
+          ]
+        },
+        {
+          "title_original": "MP Materials Climbs 4% and USA Rare Earth Jumps 8% After Trump Says He'll Let the China Chip Export Bill Become Law Without His Signature",
+          "title_ja": "トランプ大統領が署名なしで中国チップ輸出法案を成立させると発言後、MPマテリアルズは4%上昇、米国レアアースは8%上昇",
+          "source_name": "24/7 Wall St.",
+          "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTWRvcHNHTzlEeWhlR2hOTlROakZjbkFfbkhtdUNXZFlIcGowTU01Z0NFYkxQS1BkX1RWZFR5M2RLSFpLRUhEM3lRZmdraGU2bHZMakw1TnM4TUQtZkpZcE5hQ0J0ZDRTNGlUNlFrWlZVNU5kckNfZDUyQVlQWnJwWUZ2N0x4T0VxSmhuWUZOVFowWThQb0hvT3JTRk1nTHdBNm1DeVRXMGxsdk0tMGliY0VJUDBvZ3RqSm5JaEE2ek1nSncyQmszWHJRRE51MjNHZWZiMjhzdEVHYW15WEtYZ2lkZjhUMkU1MUlGazlqZE5heWdWeGNzLUVielNYdjFqS0pRd0VVSHdyRlE?oc=5",
+          "published_at": "Mon, 28 Dec 2026 14:13:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "MP Materials and These Rare-Earth Stocks May Win Big From U.S.-China Trade Tensions",
           "title_ja": "MPマテリアルとこれらのレアアース株は米中貿易摩擦で大きな利益を得る可能性がある",
           "source_name": "Barron's",
@@ -975,28 +928,6 @@
           "published_at": "Mon, 28 Dec 2026 13:24:00 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "What to know about how new US chip export curbs would impact China and the world - ABC News",
-          "title_ja": "米国の新たなチップ輸出規制が中国と世界に与える影響について知っておくべきこと - ABCニュース",
-          "source_name": "ABC News - Breaking News, Latest News and Videos",
-          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUkRfSWZoZE45SmpVNW5NTUNWTUZQYW1JNW9HcFROM2JfT3RSNUR1Q3pMUXBPTTRMNkxKUmZXU2RKRTAwaC1HcW1URXhodnozREhUb1N5aWhMN1NSa0VBcVA2aDlvVGx1LWhWeU1JMnpqUjlNMTZXYTNfdXplbndfdHVyZHFZTm95WWd0NmhDYzVZbHp1Zlp6UHdubzBrZ9IBowFBVV95cUxNTG1qUmQ3SUJpVnRtX0R5elRBN09MeHpXWFZUYmZ5cHY5Y09fa3NpQjdUaURuTC1KZDVpbDdUM2MyMkFWck12Tl8tQ1FELW5IUFdCMG5iVUxpaW5Sd1puQ1BYRnFMOFdVNWhSN1NpRzBSZ0lTTjVrOFNKV1NGQVZNM0dkcDhBTWF4bUFFRnNjaEhyeEZPUWxUOFpjVDdjVGk3Rk5Z?oc=5",
-          "published_at": "Mon, 28 Dec 2026 11:11:02 GMT",
-          "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
-        },
-        {
-          "title_original": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
-          "title_ja": "トランプ大統領が米国の包括的な輸出規制法案を署名なしで成立させたため、アジアの半導体株は下落",
-          "source_name": "Fortune",
-          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMTFmeFRxeVd1V01yU3NFbFFBQ2FQREgzeTlvOEtSbnRWUEFKdm5xTDg3R0FMYkRLZ0lnMEVkeHU4WmV1dVc0WjBCT2R6VDhDc0hMMTZEaURfTjNCYk1FeW1qaGJUcHVWbU9YQXlaN1RXS2U5cnBfZ19QY3lIRE5QaWg3ZTUteTMx?oc=5",
-          "published_at": "Mon, 28 Dec 2026 09:48:00 GMT",
-          "lang": "en",
-          "tags": [
-            "規制・制裁"
-          ]
         }
       ]
     },
