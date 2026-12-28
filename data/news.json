@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:56:39.980167+00:00",
+  "updated_at": "2026-12-28T07:10:38.842057+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -36,11 +36,11 @@
           "tags": []
         },
         {
-          "title_original": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で",
-          "title_ja": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で",
-          "source_name": "CNN.co.jp",
-          "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xRlhWOTVJZzFjYWVlLVNCVXhlYzV4UmV2THQxNG8zQy1sYjRKX1M0dFdNQ2JGTVNoVjJmQzdmcXIxMUxrOXVhQXVXVG9SUkFtd2lV?oc=5",
-          "published_at": "Sat, 26 Dec 2026 04:52:00 GMT",
+          "title_original": "イラン戦争の「小康状態」米国の再攻撃はあり得るのか",
+          "title_ja": "イラン戦争の「小康状態」米国の再攻撃はあり得るのか",
+          "source_name": "毎日新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YUFE3M3FSbjE1STJYaGVoekZZWm9wWnVpQkxsTmwwdGg1LW1kazJ5b0NLVjV1cURTVnZYX1h0MkF0U2otMGk2UE5RMzNYM0VuRGw1Q01LdlUtZWdScWFtMXV1QWMwNlN6UU5feEJqbWNMYVlhTWhRMU1lenJnajA?oc=5",
+          "published_at": "Sun, 27 Dec 2026 21:30:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -79,47 +79,11 @@
       "label": "世界の資源・供給網",
       "items": [
         {
-          "title_original": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
-          "title_ja": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
-          "source_name": "野村證券",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETTBrZU9mMkdIb0NRaS1QMjI3Z2U0cGx4X2plQ3J0UzNMc1hOY3lFM201bzM3SnNfNkpwZERiUWYtMWRUamg0YzN4U2FWR0pyRVhzLUU0cDQ5VWstbGU0?oc=5",
-          "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "使用済み給湯器由来の銅を水平リサイクル：リサイクルニュース",
-          "title_ja": "使用済み給湯器由来の銅を水平リサイクル：リサイクルニュース",
-          "source_name": "MONOist",
-          "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iM2p5T185aDBOTXRhc2F4YUt6VnB1SmxqVU9xUXl5b2NBZFAyejhNVl9nMGNjNF9tMG9GU2MySkVyQno0UF81dDJMSEZNeUdOcFpMWEFyN2NJN0NFZEp1QmNkMWtxcmE0QS1OR3AzTQ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 04:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "原油先物が下落、米イラン直接協議への動きで緊張緩和期待",
-          "title_ja": "原油先物が下落、米イラン直接協議への動きで緊張緩和期待",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUTZWS0Z1WEVUTWlyMUdoemRVWWU5WnRGSjNmWlVYSXlYTFBUMTJTbmhBcHRmWlBEQnBqbm5XVFJYcTFYelBGWW9DWWZxVVRldEFnalRmNHBqcHNpZS1MWGY3bmc2MGlZMkdra014eDJVWEVVRUk5X0VidDdVWi02cXUxSQ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 02:47:36 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "石油統計速報／12月の原油輸入量5.3％増、中東依存度は76.0％",
-          "title_ja": "石油統計速報／12月の原油輸入量5.3％増、中東依存度は76.0％",
-          "source_name": "物流ニュースのLNEWS",
-          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RZ29FQThPNUlNb3hFRW5memdnUDA2aG1QN1FYQ2NvTDNOY2xBd2JWamplN0pjTlQ5X3F0Z1dkR0hpQnZ5QUxId1cyaXNDbjFFdHM2Rw?oc=5",
-          "published_at": "Mon, 28 Dec 2026 04:46:35 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "Decoupled and Scalable: Rethinking How We Screen Heavy Rare Earth Projects",
           "title_ja": "分離とスケーラブル: 重レアアースプロジェクトのスクリーニング方法を再考する",
           "source_name": "InvestorNews",
-          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnRaSWFqR1BLNUFsWHM1MzQ1WG1scWwtNEZMS0dxRHRIampGVGk0enJLTzhGeDJfNFIxT3ZDMVp1eDR0WnpaSlpTOFBnV25tQzNJOEgxMnRIUmVpZDNsSzNIU3R1MmxnZWsxX1RGNlZtd2lGVzkwd3NQUGJjOHcyWm8zdWFVRXp1ZE5RMXYtRmlOem9XeS1zdV9wQVNpcDZsbEI1eG9GNHpaN2UzV0pINl9wX0FXWi0xbnFPWEp4Q2IwdnZjeUFwNQ?oc=5",
-          "published_at": "Sun, 27 Dec 2026 21:20:59 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SWlJkMVZfRDZsZHk3bDRHd2xMaENCSkg5Nl9OUW9HaTMzSTZYcGhOb2VfdE9TeUdCNWE3Nzd5am93dnhOdHpqRVRuckprTnowMlZZV0x5RlRwZzdUUXhmUmIzcHhZbDFBaGRHMTFDekZJVXZ5Z1E?oc=5",
+          "published_at": "Mon, 28 Dec 2026 00:52:41 GMT",
           "lang": "en",
           "tags": []
         },
@@ -151,7 +115,7 @@
           "title_ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月28日の動き）",
           "source_name": "NHKニュース",
           "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03UkxwSzNfV3J5dDJTZmJXT1NKTHNrRUlGZEkxV3BNaFExM1lNT3pSY1F6am13WDdhbWFfS0JoNGQtQmRFVWRVV2Q5UW5QeGtqSkgzZTBOdGpaeFdSbWtV?oc=5",
-          "published_at": "Mon, 28 Dec 2026 05:02:23 GMT",
+          "published_at": "Mon, 28 Dec 2026 05:02:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -183,15 +147,6 @@
           "tags": []
         },
         {
-          "title_original": "Ukraine War, Day 1,767: Zelensky Warns of Russia's \"Massive Attack\" Before New Year's Ceasefire",
-          "title_ja": "ウクライナ戦争1,767日目：ゼレンスキー大統領、新年の停戦前にロシアの「大規模攻撃」を警告",
-          "source_name": "EA WorldView",
-          "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkNBMktwMXQyQTA5aXlsLXREMy00MExTN1dicHhZTnhtVTBramNzcjdadnZVZGNjdW84SGE3TVpMRnMwZGU2ZnFOcnZzMG5na1hwbng2MXFLRUVtdXl2WWZmUmpHdldJSUJ6clZpVktBNndIT3FDOXhlM1NoZU5qNW9WRk9NV3YwaXFqUk5CelJOdy1BOG1DZUFaVlhFc09HXzAtaU82YjAwYkRKWjJ3cHBR?oc=5",
-          "published_at": "Sun, 27 Dec 2026 12:04:49 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Russia-Ukraine war: 154 clashes reported as strikes target key infrastructure",
           "title_ja": "ロシア・ウクライナ戦争：主要インフラを標的とした攻撃で154件の衝突が報告",
           "source_name": "سانا",
@@ -208,6 +163,17 @@
           "published_at": "Sun, 27 Dec 2026 20:03:11 GMT",
           "lang": "en",
           "tags": []
+        },
+        {
+          "title_original": "Russia Launches 229 Drones as Strikes Kill Civilians, Leave Ukrainian Cities Without Power",
+          "title_ja": "ロシア、空爆で民間人死亡、ウクライナの都市が停電のため229機のドローンを発射",
+          "source_name": "Kyiv Post",
+          "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCSGNuVXhhYlRDcEg1UUJ3blZ3MG40NlZzaUhNWnRrNFNiOWNxaG5yTnVVVkVLdXFsQlR4UnNMR3FOUkoxdHBwR0lqZw?oc=5",
+          "published_at": "Sun, 27 Dec 2026 12:18:02 GMT",
+          "lang": "en",
+          "tags": [
+            "インフラ"
+          ]
         }
       ]
     },
@@ -220,6 +186,15 @@
           "source_name": "物流ニュースのLNEWS",
           "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RZ29FQThPNUlNb3hFRW5memdnUDA2aG1QN1FYQ2NvTDNOY2xBd2JWamplN0pjTlQ5X3F0Z1dkR0hpQnZ5QUxId1cyaXNDbjFFdHM2Rw?oc=5",
           "published_at": "Mon, 28 Dec 2026 04:46:35 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "11月の原油輸入5%増、2カ月連続プラス 中東依存度76%に低下",
+          "title_ja": "11月の原油輸入5%増、2カ月連続プラス 中東依存度76%に低下",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MWJvNnUwalZMSzRSUVdtR0NxelBEeGpMYXBJM3FiczVOaGdFYWNQUU9jejIzZWh2aXJNZE9LcGNtRVNBeWo5cW9zaEowOU5GQl9FMUdrV2ZzLUhPekJpUU1mTUtPQnNPd0paeQ?oc=5",
+          "published_at": "Mon, 28 Dec 2026 06:18:46 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -242,15 +217,13 @@
           "tags": []
         },
         {
-          "title_original": "中東エネ供給の目詰まり緩和 LNG輸送5割まで回復、原油在庫上向く",
-          "title_ja": "中東エネ供給の目詰まり緩和 LNG輸送5割まで回復、原油在庫上向く",
-          "source_name": "日本経済新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QcFJneXBURV9IVE95NkR1TkprSDhSYTJpMllvZ2t3cWZwM3loeFcyY0FKUlJ2YWlwbWx3azNubDVnbS1ITHU2TXlEMVJ0TERJdkZfMi00c2VpaThRZVpFdi1nRDFLTEJwbkN5QQ?oc=5",
-          "published_at": "Sat, 26 Dec 2026 17:00:00 GMT",
-          "lang": "ja",
-          "tags": [
-            "インフラ"
-          ]
+          "title_original": "Wood Mackenzie: Oil and Gas Gains $1 Trillion as Middle East Conflict Rewrites the Energy Security Playbook",
+          "title_ja": "ウッド・マッケンジー：中東紛争でエネルギー安全保障戦略が書き換えられ、石油とガスが1兆ドル利益",
+          "source_name": "JPT Homepage",
+          "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZHU1N0FzVjFtRURhcXJVOEREbWZ2aEZvdTB0X01zWlRDcXZZUWUtLWJ4ZUZYYTZFMXdHbDdDeGhzcmRIbmtfOUF6X0ZZSWdNM0NEaUhsbnlCSUY4QmI2endPT3hFY05KYnd5bVZVdHc1UW5QeUFhUklnemVsamJ3Qy1ZaF9OSk9zQm9kVG5LSk9jN3E0d2g0RGdBSlZCVUFCZENadkZ6VTJ1VnpETV9ZSU5TQm9ONEY3TFZodGkzSEhQY2c?oc=5",
+          "published_at": "Mon, 28 Dec 2026 06:01:31 GMT",
+          "lang": "en",
+          "tags": []
         },
         {
           "title_original": "Here’s a List of Gulf Energy Infrastructure Damaged in Iran War",
@@ -267,15 +240,6 @@
           "source_name": "The Times of India",
           "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZGs1MDFaMlVHcUhmWS1uaVZmd2hPel9wNzJLQklKZWo2TUNBSU5sSm9QZlQyUjZtcWJJNFdtdUt4bFZYNWRiTDctdXRjaHphTnNLUjMxMjBLb1YzTUZERW9naEJZbHBMMmY0dlFJR2dHejhEY1Y5X3VWZDJ5MGNVVV9UTFNOMG9uRnBaZEdXcE1KSjEwVk0wRE9FcV9VX2NPU0o5eGJnXzl6RjhTZHd6eWNtZWpyUUg2cVdyZUluYS1RWDI4cGdZQnVzbXNsdHppTVEyWUZoemN1aGJ2N2pTT25CY3hxczIyR3hMbG9RNWhHR3FTaVHSAfsBQVVfeXFMUFdEd0NkN2c2TmZRcDhjcGxKSzh0QkRrTVdadkVHNlNCSE83VXlIdll3ODB2UGkxaWVuQ05XRVFMQVUxVTU1RW5UY1dzMlEtcllKQUJ3RExTTDY5RFA2Vk5lVVhpeVpTRldrM3B0aGlBRFdXXzVVUnZjQ0YtS0JKOFZNSGFlWHZjSWY0ZUJWUk1WOS1RdnYtdGktZU5BcTVMd3B3Z3QzMUduMHhPTktPQTdTQWhVSmdNdGVKVTMzTGZLTTdIQ1hDN0MzYnFkUUdpLTVwQmVVclk5S3lQbVhCZURmVE5GM0dzamp6Qm5TdVMtT2Y1U0ZvNVhhR00?oc=5",
           "published_at": "Mon, 28 Dec 2026 02:32:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Oil Falls Despite Rising Middle East Tensions; Brent Drops Below $90",
-          "title_ja": "中東の緊張高まるにもかかわらず原油下落。ブレントが90ドル以下に下落",
-          "source_name": "bloomingbit",
-          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBweFFlU0NVNUl0MTVwQi1XVmlDNkExa18xLUFOdHNYaVQ0UkRLRGlocUowV2QtWWVjQW9yeGJYTzJDX3k3SXZ6ZXlEUmNjX1F3eDg4bw?oc=5",
-          "published_at": "Mon, 28 Dec 2026 01:15:17 GMT",
           "lang": "en",
           "tags": []
         }
@@ -318,33 +282,6 @@
           "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oQ2ZsRjZLVktmT0ZCQjBfQTV1eXd1eXpMNkxfTUZJYkVvVkVTQjRXam1aR3JmTFppX1JxaENGS0pFQzZqUmI5OW0wNFlURUkyQzE1N1NHWEFFUllHTzhzLTBYbw?oc=5",
           "published_at": "Tue, 01 Aug 2023 07:00:00 GMT",
           "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "After France, who will shape the Sahel?",
-          "title_ja": "フランスの次は誰がサヘルを形成するのでしょうか?",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMTNORUlEOGVmMnl0cXJJLWF5M2FCRmxEb0ZmQnRqaUZGNmxiRHZldGU0a3pOSUoyc212RzlkdUUyemxYWDdzOUVkZXMzV3hxUnkyVUliRWRxb3p5M2FGY3dnSE5sTmpfXzJpX0FVV3pvT25OSmVQOWcwcGdQS2J0TzA0NEdyd9IBiwFBVV95cUxQMjBVZ29JVGVpZkFUQnY3RE90WTZnTy1BeG1FbEEyVmk0RVFyTzRINXNNakdhNlUxVEdBeGF3Sld2XzFRaWUzdHk3TFFuVmR5SFBOMEt6bnJyNGtOTHkxLVJEaVBEWE9Oc2hxWjBjNkJzVlVFVExrbjhkZUZTcVV5WWIwS0l4SXhUVXZJ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 00:41:01 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "title_ja": "ボコ・ハラム、ニジェール国境付近でチャド兵士56人を殺害、軍発表",
-          "source_name": "BBC",
-          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMTIzRzl3b25HM3NNQU5ET1NzSU1rc0ZnTmFoZW9IVnB0WXZZTElPZE1UTTFNVEF6NnFQc1NXSUEwbTUwYXI3R2Fic0IyYW50YzlSeVVvMk1KY0U?oc=5",
-          "published_at": "Sat, 26 Dec 2026 15:19:58 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Chad Names New Commander to Fight Boko Haram After Deadly Lake Chad Attack",
-          "title_ja": "チャド湖襲撃でチャドがボコ・ハラムと戦う新司令官を任命",
-          "source_name": "Modern Ghana",
-          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlFLS0tZRjZqZmFrdkpRRXhLVDJ5Rkswa0R4Mk9oZGR2bTNMUUkxRDFXMWRSdzFpYnBIT013NE13R0ZFWG9NdVItNW5KV1R5S2JKY3B6dFJjR0YzY256TUdoZnk2NzJJX3NUck1uQU1PVEhHbEJEcjRPSm10bERZdWJyWnExbWpvcmZ4bExGZ09FR3ZGQXlXNG9fVnHSAZsBQVVfeXFMTVFhNTVjSWRDY3hLWFo4aV9lY05yaHpUTVJlUXVZUFFTWGRXbEx1YktmRDEzUlJpNWNYQldNOGdXc2ozNG5iV0pxNTRqd2hYX2t4Y0NNUkwyWXNwQkk1UFVaLVJkd3NlUHFkZkplNGZNYlJYVmtRTHppRHRkZjNTSllTMFNob1M0X3g3Nk1uY3A4TlJPbkNaTU9sS1E?oc=5",
-          "published_at": "Sun, 27 Dec 2026 21:48:00 GMT",
-          "lang": "en",
           "tags": []
         }
       ]
@@ -454,33 +391,6 @@
           "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yZ1p2YThUdUtBVFFzSFA1eGdqdG5IXzlQLUsyb0tROTFWSTlXY1g1R21IMi1DMl9aeENaQ0lhVlpNdFRKRkdkOGMxOG5ScHVwSGhHMVZQT3pZVEFubGc?oc=5",
           "published_at": "Fri, 24 Jul 2026 08:14:03 GMT",
           "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "China Sheds US Treasuries, Builds Gold Buffer as Taiwan Strait Tensions Mount",
-          "title_ja": "台湾海峡の緊張が高まる中、中国は米国債を削減し金バッファを構築",
-          "source_name": "BigGo Finance",
-          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LUERUNkZ5eTJfSWRwcGNpWXdFMFVNak9tMlpyaHI3U1NsUWl1QnRPZEl4ZDdMNk9Bd204bG9BcjhGM2N6TEt2VTBOOXFnMDk1T3UzUl96LV9EMkZSZWJ4NGdRUWE3dDhobWFoeVNaM1pLbXhHV2c?oc=5",
-          "published_at": "Mon, 28 Dec 2026 02:06:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Taiwan Coast Guard Finds Suspected Chinese Underwater Drone on Penghu Shore",
-          "title_ja": "台湾海警局、澎湖海岸で中国製の疑いのある水中ドローンを発見",
-          "source_name": "The SOFX Report",
-          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQjNsTTdqWkw0TE45LUN1ajZpQnhvbG5wTzN3YlpxMmV0M1BtUERIdTNDcEx2dThXMTkwM2JSemU0S1VpejRnLXR6TGIwVkRGRl9saEt2ZUJnU1p6aGFnMDVGV0lxN3VpeDZGVjY5aDJMQjc2eURYMnRHZjBLbnJCVXh6WnpOVEF5NmpxanN2NUd0SENxUXBnRWJGQlpndw?oc=5",
-          "published_at": "Mon, 28 Dec 2026 04:41:15 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Taiwan Finds Suspected Chinese Underwater Drone on Penghu Shore, Alerts Military",
-          "title_ja": "台湾、澎湖海岸で中国製水中ドローンとみられるものを発見、軍に警告",
-          "source_name": "The Defense Post",
-          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHEtTnJwSzRJQzVxSF9oelRmSVhxUWljLUQ0ZWo2cVZLbmhqOWtoNkVXSVBuUzFKQVh4X0gyQWlITUJIaDVCRFlMWG5GNjFRVGtRZWxhTXlSME1wRVVvenlSMmpZdlRaS05yeEZDdkFTU1pUb0U1UEt6YlBIZ0VLcDlXSFdjc2duZl9mcHFCTm5SVDNyZ1NFdFdCSENyajFxeXFHQnRDa0d3eWJObWhRdGkycFVjSjhpeHc?oc=5",
-          "published_at": "Sun, 27 Dec 2026 14:32:02 GMT",
-          "lang": "en",
           "tags": []
         }
       ]
@@ -621,11 +531,11 @@
           ]
         },
         {
-          "title_original": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
-          "title_ja": "サウジ主導連合、フーシ派への物資供給容疑でさらに4隻を標的に",
-          "source_name": "gCaptain",
-          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVjVRQzRTb2RUVlB0SGhKemcwTmNIN2NYRkZyS2loYW1LazVuU1RNWFpLSm1nOWd0M0dxQmxOVThlSVpEeHJZb1h6T1MwWS1RbGJHd1NKRng3ZV94ZnZQTFh3dmZLVmh6UDRiWVA5QmF5ZjVsOXVueFpNTnh0MnFid3hsYUZtVEJPTGdHaEpiVTdkZm1CV19SeElR?oc=5",
-          "published_at": "Sun, 27 Dec 2026 18:21:24 GMT",
+          "title_original": "Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say",
+          "title_ja": "フーシ派封鎖後、紅海の戦争保険コストが上昇、関係者が語る",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5",
+          "published_at": "Sun, 27 Dec 2026 19:17:24 GMT",
           "lang": "en",
           "tags": []
         }
@@ -671,15 +581,13 @@
           "tags": []
         },
         {
-          "title_original": "South Korea holds 84% of spare 2030 LNG shipbuilding capacity",
-          "title_ja": "韓国は2030年のLNG造船余力の84%を保有",
-          "source_name": "upi",
-          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjdfQ0NtX0Z4NXNLOUx1VGV2UzVfVGN1WVF3d2xSR2hEdkFjT1ZoQTFocU5nM2YyMk9SYm5RN3pLc0xyZWtGWWxpVmNfWjRzRGxNVHVlS21MMGxOdlRBR05UNGtUWDhRamdpT2hEeGQ3UXZFRzdpOF9vTjl6Yld6elVpeXQxMHczUWtqOWZCeFM1SkRWbFHSAZsBQVVfeXFMUHhDc3RaNGtIekwtQU1mODhzNVkxc1kwWjFHMDl1bjRqMTFtWl9kNVUwbUVzMjlNbDk2Y2hJdHF0Yld4aTFUR0NkRE5SSU1wWUk1cjNqcGJLb0p3YjZQUXNmSmsyQUJtMUo5elFHb3l6THZDZ0x2R295SVJKSU02cVZQbTItM0hzQ1R3U2tlN3p5TUkxVElweFpYeEU?oc=5",
-          "published_at": "Sun, 27 Dec 2026 23:00:13 GMT",
+          "title_original": "Russia’s Sechin Says U.S. Companies Benefit From the Closure of the Strait of Hormuz",
+          "title_ja": "ロシアのセチン氏、ホルムズ海峡閉鎖で米国企業は恩恵を受けると発言",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE42Y0FZdEtIYTdNNDM2NlFtbjZmdUllZHUta1dOZ21HYTFnY2FTZzdKUlM4V214Ui1GTk9QX1R1ZC02MXBERW9BUFA3UUZzanZpaVFtUTN4YXpvcjB3dWxmUWZHX19ZUUswS3FaendKdjhBb3ZwNVRYT252VEp6ZldyUzNTQ1gycEp6ZGZQSHJqOXQwck9EZlA3OWZSZTV2TDFhUEducHZsRXhCcUdFR0tHTQ?oc=5",
+          "published_at": "Fri, 25 Dec 2026 18:34:02 GMT",
           "lang": "en",
-          "tags": [
-            "インフラ"
-          ]
+          "tags": []
         },
         {
           "title_original": "Construction begins on second 300,000DWT VLCC in series for Taiping and Sinopec Financial Leasing",
@@ -840,11 +748,11 @@
           "tags": []
         },
         {
-          "title_original": "Russia To Increase Wheat Exports & Diversify Supply Chain Routes To Egypt As Part Of BRICS Grain Security Platform",
-          "title_ja": "ロシア、BRICS穀物安全保障プラットフォームの一環としてエジプトへの小麦輸出を拡大しサプライチェーンルートを多様化へ",
-          "source_name": "russia's pivot to asia",
-          "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbjF4UGQtbnEta1B1SkVqMGhzcWdGSGhqdmZXWlN5U1VlZm8zdzY0cnFnZlMyTVdYVVBTOGt4SHZ3dVpsRm1FVUZVU1FXLUJMWW5ONjU3M2xfYndZcWJpbHJhSmszMUIyRWxXNzFFMGNXU2NnMnozQWxNWlBFdUU1NFhGUUQ1XzBiVDhxcjNOWWYyaVBvOEJxeWxkTXJvc0RSN0ljb1k0VU5xUFVjd2JnU2hwelR4Q0xvQ2owMnFlelEtZzgwYVhJUUZuZHhiWElDcFNBN1dmOENJRS1t?oc=5",
-          "published_at": "Sun, 27 Dec 2026 14:24:41 GMT",
+          "title_original": "Russia can restart 80% of Black Sea grain export terminals if attacks stop",
+          "title_ja": "ロシアは攻撃が止まれば黒海の穀物輸出基地の80％を再開できる",
+          "source_name": "DD News",
+          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTHB1TDJzQmdtRWJadnlaSXZOM2toRUtaYWo2Ui0yT0tzcE5Gd0RzTW83RGdSS3V1VEV6bUZEc01UZGRCOFhyUjI4b29NcXZ0QU00UUJvX1NUYUFhYlAtZEhLUm9wYlRRZXF1NUNmSGJocDQ2UTJMeUM5dVpxdVFGbkI0SkpEMk9mWFhtbHA2WVAtQ05hTWhRb0NTQ2EwZlRq?oc=5",
+          "published_at": "Sat, 26 Dec 2026 20:35:27 GMT",
           "lang": "en",
           "tags": []
         }
@@ -853,42 +761,6 @@
     "m1": {
       "label": "チリ北部・アタカマ",
       "items": [
-        {
-          "title_original": "チリ、アングロとコデルコの銅鉱山統合計画を見直しへ－河川汚染受け",
-          "title_ja": "チリ、アングロとコデルコの銅鉱山統合計画を見直しへ－河川汚染受け",
-          "source_name": "Bloomberg.com",
-          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Bdkx1VFdQMGZERHptUGFYN0IzWUZhT2pYYXhGWTJQRHRPZVYwUXZMNjFVNVNWZ1BKYVh3YktTTldWYjFvaHpCQ3JHVlVfNy0zaWJ0SllYTXRSQUpqbVpZV0xmVmtYV2ZYdklfRTY5Z2JNRmdBUU1V?oc=5",
-          "published_at": "Mon, 28 Dec 2026 00:49:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "カナダ・Tintina Minesへの出資を通じチリDos Amigos銅・金鉱山プロジェクトへ参画 | 住友商事",
-          "title_ja": "カナダ・Tintina Minesへの出資を通じチリDos Amigos銅・金鉱山プロジェクトへ参画 | 住友商事",
-          "source_name": "Sumitomo Corporation",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81Y2xpNlB6VXppUzE2Yk1Vd3BHNUo2eDhKemt1dFdGeUNhREs3UHJ6LU50c1h4Qkpic05CbUJuNi1fTVNJb3hEeUNVdGVxTmVKNFlhTTRoUm5idmsxSjQtUlNUOXJBeVcyNEdTME8ybm9OYnJS?oc=5",
-          "published_at": "Fri, 28 Aug 2026 07:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "AIブームで銅不足の見通し…チリ鉱山、採掘拡大",
-          "title_ja": "AIブームで銅不足の見通し…チリ鉱山、採掘拡大",
-          "source_name": "조선일보",
-          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcHhYTXlWRkFpOW5DWmlCTHNGMGcxZ2VfQmNZczZnWWZERjcySGpPMXJYcEltaVowRFhKallMeW1yblhEa19JR3pYZDUzNmg4eUlSR1VzZjJmNTdtZDFLLUlCcHBIWk05ekNWOGVOeTNjMjBDc1hMSDZHR19ycjZaVg?oc=5",
-          "published_at": "Wed, 23 Dec 2026 04:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "首相、鉱物資源の調達多角化でペルー・チリと首脳会談 銅やリチウム",
-          "title_ja": "首相、鉱物資源の調達多角化でペルー・チリと首脳会談 銅やリチウム",
-          "source_name": "日本経済新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWWXNiVXpaYnAzWThuTHZWTENtWkkxV3B2dWt2OVRRckNsMGpDQnlqT252dkZmclFsNEpEX0J5RjdiMkJjSUlTZktoY3RIUHgzb3FDZjN3SDl5cjdSbjk1R2FDTEhhXzhvaTRDUQ?oc=5",
-          "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
         {
           "title_original": "Chile to Review Anglo-Codelco Copper Deal After Mine Spills",
           "title_ja": "チリ、鉱山流出を受けてアングロ・コデルコの銅取引を見直しへ",
@@ -951,15 +823,13 @@
           ]
         },
         {
-          "title_original": "米国の半導体輸出規制「自動発効」間近…レアアース株が一斉急騰、Union Materialsはストップ高",
-          "title_ja": "米国の半導体輸出規制「自動発効」間近…レアアース株が一斉急騰、Union Materialsはストップ高",
-          "source_name": "BigGo ファイナンス",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5bDM3V3pwUDFiUEFWYzNBeUlvUzlLUmFQRnJLV2lpa21rbUFabmpEZElsWDI0V05ZYS1jaGZFYnRTVE45NGhlOUlqemxxeVBnYmNCQndBUkVnNUV1bWFiZ2xEU1VjbGJtdF9TZk1XZ29FWTJP?oc=5",
-          "published_at": "Mon, 28 Dec 2026 01:35:00 GMT",
+          "title_original": "【中国レアアース規制】経済的威圧で譲歩迫る 供給網の「脱中国」加速",
+          "title_ja": "【中国レアアース規制】経済的威圧で譲歩迫る 供給網の「脱中国」加速",
+          "source_name": "山陽新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wWFNucGpuRHg2T3VERXlJaUZxdEd0VkdmNWFCaVJCRTJOWGVLaUNFS1Rua0x1Uzl3THI1X1JWNGw3aTZmQmdLN3ZWektNWUxwZFE?oc=5",
+          "published_at": "Sat, 26 Dec 2026 09:15:51 GMT",
           "lang": "ja",
-          "tags": [
-            "規制・制裁"
-          ]
+          "tags": []
         },
         {
           "title_original": "Korean rare earth stocks soar on China export fears",
