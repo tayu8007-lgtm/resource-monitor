@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:40:49.648892+00:00",
+  "updated_at": "2026-12-28T20:30:07.832410+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -88,11 +88,11 @@
           ]
         },
         {
-          "title_original": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
-          "title_ja": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
-          "source_name": "野村證券",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETTBrZU9mMkdIb0NRaS1QMjI3Z2U0cGx4X2plQ3J0UzNMc1hOY3lFM201bzM3SnNfNkpwZERiUWYtMWRUamg0YzN4U2FWR0pyRVhzLUU0cDQ5VWstbGU0?oc=5",
-          "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
+          "title_original": "廃液から銅めっき、電気不要 ＪＳＥＣ２０２６",
+          "title_ja": "廃液から銅めっき、電気不要 ＪＳＥＣ２０２６",
+          "source_name": "朝日新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91WTJPOEJ1ck1XQzNOZ1c0QzlTUUxHeEhOcDZnX0Y3YTZyY3hHNlNqX21RS3lqeHR2ZVc2WjV5a0hMbjNvNDBldjF5WVN3MG96WGduNndEWU1JMnIz?oc=5",
+          "published_at": "Mon, 28 Dec 2026 20:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -106,11 +106,11 @@
           "tags": []
         },
         {
-          "title_original": "中国レアアース対日輸出4割超減 規制強化1年、経済的威圧緩めず",
-          "title_ja": "中国レアアース対日輸出4割超減 規制強化1年、経済的威圧緩めず",
-          "source_name": "日本経済新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jb1JIMkZXYWdSY25TZFB3UjVGdlJfN1VtX2hzN0R0VjZBRzhHY010NGFSZDMySVNpMEJSVXpaTzVVU3loMVBjTDRCTE5Qdy1oc1Y5TFA0dF93N0hlR3M4NGVuajdES0lyZnFzOQ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 02:00:00 GMT",
+          "title_original": "原油は１．２９％安＝ＮＹ原油終値",
+          "title_ja": "原油は１．２９％安＝ＮＹ原油終値",
+          "source_name": "みんかぶ FX/為替",
+          "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlU0ltNWttT3dhdHN2bHNoVUhJUU9RUkpTWmJUbndqZTAzT3ZJdHFIaXlmMzBicDMySE5rS21xSF9RcklPN01qNA?oc=5",
+          "published_at": "Mon, 28 Dec 2026 19:34:11 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -119,7 +119,7 @@
           "title_ja": "聞いたこともないレアアースが今年900%上昇",
           "source_name": "Brownstone Research",
           "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWF8wLWloTkdyYzZwVXpBS1ktWTlHaVlqNm9zOF8tZzB3eVJZMjBONjhMQmN0UUFCNC1ZQnhhUkVMaHVxdDFEeEZzUnZsZXRQRm5meEhQS3o5aXVHdjJUdzdSWmN6UlhLaUthY0phTXpjdTVhc3FmTTdsSGxZbmlFNXlZOTdiZURxM281dzdjc3JDWVNYdHRYTmkzbWxtdVZtQ1BIWEJjUQ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 14:08:04 GMT",
+          "published_at": "Mon, 28 Dec 2026 14:17:12 GMT",
           "lang": "en",
           "tags": []
         },
@@ -215,15 +215,6 @@
       "label": "中東・レバント周辺",
       "items": [
         {
-          "title_original": "11月の原油輸入5%増、2カ月連続プラス 中東依存度76%に低下",
-          "title_ja": "11月の原油輸入5%増、2カ月連続プラス 中東依存度76%に低下",
-          "source_name": "日本経済新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MWJvNnUwalZMSzRSUVdtR0NxelBEeGpMYXBJM3FiczVOaGdFYWNQUU9jejIzZWh2aXJNZE9LcGNtRVNBeWo5cW9zaEowOU5GQl9FMUdrV2ZzLUhPekJpUU1mTUtPQnNPd0paeQ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 06:18:46 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "石油統計速報／12月の原油輸入量5.3％増、中東依存度は76.0％",
           "title_ja": "石油統計速報／12月の原油輸入量5.3％増、中東依存度は76.0％",
           "source_name": "物流ニュースのLNEWS",
@@ -238,6 +229,15 @@
           "source_name": "野村證券",
           "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETTBrZU9mMkdIb0NRaS1QMjI3Z2U0cGx4X2plQ3J0UzNMc1hOY3lFM201bzM3SnNfNkpwZERiUWYtMWRUamg0YzN4U2FWR0pyRVhzLUU0cDQ5VWstbGU0?oc=5",
           "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "11月の原油輸入5%増、2カ月連続プラス 中東依存度76%に低下",
+          "title_ja": "11月の原油輸入5%増、2カ月連続プラス 中東依存度76%に低下",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MWJvNnUwalZMSzRSUVdtR0NxelBEeGpMYXBJM3FiczVOaGdFYWNQUU9jejIzZWh2aXJNZE9LcGNtRVNBeWo5cW9zaEowOU5GQl9FMUdrV2ZzLUhPekJpUU1mTUtPQnNPd0paeQ?oc=5",
+          "published_at": "Mon, 28 Dec 2026 06:18:46 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -455,20 +455,11 @@
           "tags": []
         },
         {
-          "title_original": "World leaders weighed in after the U.S. military strike at the Port of Havana on Monday.",
-          "title_ja": "月曜日のハバナ港への米軍攻撃を受けて、各国首脳らが意見を交わした。",
-          "source_name": "Facebook",
-          "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdm92dG44UkRBM3lHSTYxR2xFN1FqNjRRRlBhTDBxUnFyQ21xY25wYUtGcEVxMHRZQnhrVVh2SGxZSjdqN01JVUtZQWg1VDhCMXN1TEhibDJVYlI2ejdGbXp1Z1R2alhTNkNsM3o4UFdnbjNIcmhUbmJ3NFJfODNVRW9CMFpTYVJPTDRZaUgyTnpWODlRX29JVzlUeFhjZ1p6M2dQQU9fUWs1eHR6N2VfbG5VT0dSZ3pQTTl2MzQ4b0xJaEkzRmgtWkppc2k3cU45a2RtUFNxVlR4Zw?oc=5",
-          "published_at": "Mon, 28 Dec 2026 13:26:04 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Cuba Taiwan Question: Is Trump Dividing the World With China?",
           "title_ja": "キューバ 台湾 質問: トランプ大統領は中国と世界を二分しているのか?",
           "source_name": "Diplomacy and Law",
           "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PVUt0UDdTdTZlRXJpTGwzSDlXeUxvazRxTTdLYVR2ZUFhSkptLUhVQTVRa19tR3lFSDJ1NXA4eHJQQUxCdjlxQjlPUmgtMWRISFMwc183SjdJSEQ1?oc=5",
-          "published_at": "Mon, 28 Dec 2026 10:08:32 GMT",
+          "published_at": "Mon, 28 Dec 2026 10:00:35 GMT",
           "lang": "en",
           "tags": []
         },
@@ -478,6 +469,15 @@
           "source_name": "BigGo Finance",
           "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LUERUNkZ5eTJfSWRwcGNpWXdFMFVNak9tMlpyaHI3U1NsUWl1QnRPZEl4ZDdMNk9Bd204bG9BcjhGM2N6TEt2VTBOOXFnMDk1T3UzUl96LV9EMkZSZWJ4NGdRUWE3dDhobWFoeVNaM1pLbXhHV2c?oc=5",
           "published_at": "Mon, 28 Dec 2026 02:06:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Taiwan Coast Guard Finds Suspected Chinese Underwater Drone on Penghu Shore",
+          "title_ja": "台湾海警局、澎湖海岸で中国製の疑いのある水中ドローンを発見",
+          "source_name": "The SOFX Report",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQjNsTTdqWkw0TE45LUN1ajZpQnhvbG5wTzN3YlpxMmV0M1BtUERIdTNDcEx2dThXMTkwM2JSemU0S1VpejRnLXR6TGIwVkRGRl9saEt2ZUJnU1p6aGFnMDVGV0lxN3VpeDZGVjY5aDJMQjc2eURYMnRHZjBLbnJCVXh6WnpOVEF5NmpxanN2NUd0SENxUXBnRWJGQlpndw?oc=5",
+          "published_at": "Mon, 28 Dec 2026 04:47:54 GMT",
           "lang": "en",
           "tags": []
         }
@@ -498,15 +498,6 @@
           ]
         },
         {
-          "title_original": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
-          "title_ja": "2027年の原油価格見通し 米・イラン協議進展でどこまで下がる？２つの下値目途を解説 野村證券・髙島雄貴",
-          "source_name": "野村證券",
-          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETTBrZU9mMkdIb0NRaS1QMjI3Z2U0cGx4X2plQ3J0UzNMc1hOY3lFM201bzM3SnNfNkpwZERiUWYtMWRUamg0YzN4U2FWR0pyRVhzLUU0cDQ5VWstbGU0?oc=5",
-          "published_at": "Fri, 25 Dec 2026 08:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "原油100ドル超も 2027年ホルムズ危機「三つのシナリオ」",
           "title_ja": "原油100ドル超も 2027年ホルムズ危機「三つのシナリオ」",
           "source_name": "毎日新聞",
@@ -521,6 +512,15 @@
           "source_name": "Bloomberg.com",
           "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CbE5FWm9RazRrczR4SGFkQW83TE1fcVFLSlZDUzdFaVVJTGlITXJ4cENlVllWbnJHUW1PQWxzZkpmQy1WMWE1cElaM2dzWEFya3hzZlRWZFFPajNET0QxNzQ5eTdsZ1dzVXFKVzVCZlFkR3JFYzJZ?oc=5",
           "published_at": "Thu, 24 Dec 2026 10:10:40 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "【原油高はいつまで】ホルムズ海峡封鎖から「経験を積んだ」…原油調達の最前線／今後推進すべき「石油備蓄」戦略／「脱中東」の一長一短／中国が“第2のホルムズ海峡”に？脱炭素の盲点／ガス・石炭の価格見通し",
+          "title_ja": "【原油高はいつまで】ホルムズ海峡封鎖から「経験を積んだ」…原油調達の最前線／今後推進すべき「石油備蓄」戦略／「脱中東」の一長一短／中国が“第2のホルムズ海峡”に？脱炭素の盲点／ガス・石炭の価格見通し",
+          "source_name": "東洋経済オンライン",
+          "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55X3ZZVjN0Y2xvYldSOVN4clFvdG04X3pMWDhLY3UxZlh5OHMySXd4ZV8yVml4N3A3N0FMM2txazROLVhPeW1EZUlHMlA3M21LNFBoSTRHdUVaOEV3T0Uw?oc=5",
+          "published_at": "Fri, 25 Dec 2026 10:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -759,6 +759,17 @@
           "tags": []
         },
         {
+          "title_original": "Trump cites major shipping lanes around Cuba in justification for strike on Havana",
+          "title_ja": "トランプ大統領、ハバナ攻撃の正当化にキューバ周辺の主要航路を引用",
+          "source_name": "Yahoo Finance",
+          "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmczLTY5NlJjdnVPb1RvaDdLeUdTekZCaXJELWpsMWhlSHNjbmh4azFQbFNRS0tuZjVBZ21DSTBldl9iMWJrWEUtd2xYbFZ2OUJaekVxY2FSWElPSlR5Ym8xOThwR0dBd3hVUElpN29pTWNMUDluSnFrenZGTHFsSmZPWDkxX2VzSDRWYm44bjZDUGpqVjJ6ZWJVbXRTWlptWnN6ZU5hb216dDc0ZERiWW1JU3JKUUVITnhKbEpGTmo2dmsyMjc5RngxR0UydGxxR0xnNDR3?oc=5",
+          "published_at": "Mon, 28 Dec 2026 16:45:23 GMT",
+          "lang": "en",
+          "tags": [
+            "海運"
+          ]
+        },
+        {
           "title_original": "European Buyers Hold Talks to Ship Canadian LNG via Panama Canal to Diversify Supply",
           "title_ja": "欧州のバイヤー、供給多角化のためパナマ運河経由でカナダ産LNG輸送に向け協議",
           "source_name": "EnergyNow",
@@ -768,15 +779,6 @@
           "tags": [
             "インフラ"
           ]
-        },
-        {
-          "title_original": "The Panama Canal Cuts Ship Drafts. Who Pays When Ships Carry Less?",
-          "title_ja": "パナマ運河で船の喫水が減少。船舶の輸送量が減った場合、誰がお金を払うのでしょうか?",
-          "source_name": "LatinAmerican Post",
-          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSGhFaDZhRzRWSkx1LVZNQWdyenBSMXJPejFYak9XZ2ZldEptTm5WSmlINzN3N0xVazE0czJvbzNieGV5MUxCRk1RQWJ6ZXdKSUstaUZIOW85NlpXV0tKVGFRa19Fd3VhdlFtMm1qZ3BIWGZvMV9GZVVVaXNWRUxBSnBibndaZzhEdE1hUWZnOU10TXJ5RnVlR0ZQRUFKTjZLaWwyUXhTd0dldw?oc=5",
-          "published_at": "Sun, 27 Dec 2026 21:00:08 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -822,6 +824,15 @@
           "tags": []
         },
         {
+          "title_original": "Argentine grain exports rise 18%, supporting dry bulk charter rates in 2026",
+          "title_ja": "アルゼンチンの穀物輸出は18%増加し、2026年のドライバルクチャーター料金を下支え",
+          "source_name": "DatamarNews",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc1FFQVREXzhtcEJqVUx2WW5tdU9iV2x5LXA2UUwtZC0zMlpDbFRLbENJTHMxOE5RQ2dUNVNCb0p1OFpWekdmV25yMUE1VUI1aEF1YkRFckxveW1acE9TcFpxbzg5WlZjNFBvbmJGNW9mQk9EQkRiS1ZfNXhmMF9zVElmQXRldlA3bmE5dmh4U0lXaFhQUnQ1Z1pXaW0xNGIwSnhEMF9TbS1vaHc?oc=5",
+          "published_at": "Mon, 28 Dec 2026 20:08:11 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Russian Oil Exports by Arctic Route Jump Amid World Freight Crisis, Data Shows",
           "title_ja": "世界貨物危機の中で北極ルートによるロシア石油輸出が急増、データが示す",
           "source_name": "EnergyNow.com",
@@ -838,17 +849,6 @@
           "published_at": "Mon, 28 Dec 2026 14:47:19 GMT",
           "lang": "en",
           "tags": []
-        },
-        {
-          "title_original": "Turkey's Giresunport cuts 45 jobs amid Black Sea shipping downturn",
-          "title_ja": "黒海の海運不況でトルコのギレスンポートが45人を削減",
-          "source_name": "Baird Maritime",
-          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kbEQ2cUxfdEJhY2xCQUM1WDNKTHVuZXFxczlLMVZRVEpYdlVReTkzd3YtVE5QWXhVX2lCYTdXQ1A0WjVaTGd0b3RMaFQzbGp2UWlrZWFEWE95TzVpSlF1RGtqaXpWOElieHhMV2IyNWNHMncwYy1NRjR30gGHAUFVX3lxTE1zdWFKRmVlTmNQY29udEJhWEVnajA0QnJDS2NDalRINTUyNkFPTi1aejA1YUVxLWtFS2JkbFpFd3BzUWxMLTB2b3U5Z1JvM3hGTE10MVhpODN0QzBhS05PYTJZZDR2VGp2UU8xbU5qLVZOYWVqa01sZjRpbVdaR0FvLWJTSlp3TQ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 05:55:19 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
         }
       ]
     },
@@ -905,7 +905,7 @@
           "title_ja": "チリが世界に銅を販売。下流のトマトの代金は誰が支払うのでしょうか?",
           "source_name": "LatinAmerican Post",
           "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdm9HSVBqQnNESGhvNkJfX202dDE1UHN5YTJzR2pWajBtVjdzQ2VBY0tub0lzaFZTQmhra08wZVBaMVY4cjJMT25qd3NIV1l2WVc3NHQ5bTRXV0tUbjlTQ2FrVkN0MDQyNzltSTJFLU40YWdtdlB4R21FcFRQMGxHQVk3VE5JMS1YQWI2akl2aWg4dGIxa2hCZXYzVjZNWjl3UDVxQjY2bmJjeFhDV3RZ?oc=5",
-          "published_at": "Mon, 28 Dec 2026 17:08:27 GMT",
+          "published_at": "Mon, 28 Dec 2026 18:29:16 GMT",
           "lang": "en",
           "tags": []
         },
