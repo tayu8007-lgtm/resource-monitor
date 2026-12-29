@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:43:30.974462+00:00",
+  "updated_at": "2026-12-29T07:04:57.033486+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -77,6 +77,26 @@
       "label": "世界の資源・供給網",
       "items": [
         {
+          "title_original": "中国当局がレアアース輸出の摘発を強化 1000万円以上の罰金を科された日本企業も（2026年12月28日掲載）",
+          "title_ja": "中国当局がレアアース輸出の摘発を強化 1000万円以上の罰金を科された日本企業も（2026年12月28日掲載）",
+          "source_name": "日テレNEWS NNN",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlY1RXZVUm14bXZ6TlBDM2tqMWZvNVRFOG1SbzBydGV5eEpsRnA2WU9jZ0RVWHBVaXdCU0VOWUV5Mll6ZjQ0dWEwWFY3MUxBX3hHLVhnTmNLMzJnemt3ZmluS1RJdm1TZ2EtbWpudmdKeFNtVE1ydmpBRXYtQzRsa0gwcjE?oc=5",
+          "published_at": "Tue, 29 Dec 2026 06:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "LNG船の国内建造再開へ 国が支援",
+          "title_ja": "LNG船の国内建造再開へ 国が支援",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUeUJoQ1NCMUZwcUp4M1V1Z1F0R0c4SEltUTRneWZsOWVRTmhVdU9UQ2tLSWdqUmJMMU9LQlJFRThEOVk4YmlmUmZJd0pZVWVm?oc=5",
+          "published_at": "Mon, 28 Dec 2026 06:18:35 GMT",
+          "lang": "ja",
+          "tags": [
+            "インフラ"
+          ]
+        },
+        {
           "title_original": "核兵器のウランが日本の原発にも？ 「世紀の取引」を動画でたどる",
           "title_ja": "核兵器のウランが日本の原発にも？ 「世紀の取引」を動画でたどる",
           "source_name": "朝日新聞",
@@ -91,26 +111,6 @@
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLMEplNkJNbHFMMExHcllwb3VHVE4xVVBub0NnQ2dMcWN3RzN2R0cxY2NPNU05dzFWbzZJdWt0UU02VXpEODFScnpIUVVINWgyVlBPWjdZZTN0LUJRZlBYTWw3OWhLWGEwQ1JHWWltd3BYb016U2czYjdUZ0szN0U?oc=5",
           "published_at": "Tue, 29 Dec 2026 02:16:32 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "ベトナム中部に年300万トンのLNG拠点",
-          "title_ja": "ベトナム中部に年300万トンのLNG拠点",
-          "source_name": "LOGISTICS TODAY",
-          "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96dXQwYnFYWWNJSzl1MlkyY1o0QjZ2VkV1cHo3cUtONVpUS19ZM1NwZG0wRWVOT1h1S0JrWmtaa3lpRy03LVotenh3?oc=5",
-          "published_at": "Mon, 28 Dec 2026 22:28:54 GMT",
-          "lang": "ja",
-          "tags": [
-            "インフラ"
-          ]
-        },
-        {
-          "title_original": "ＮＹ原油 時間外取引 安値から反発",
-          "title_ja": "ＮＹ原油 時間外取引 安値から反発",
-          "source_name": "みんかぶ FX/為替",
-          "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55Zm5paWFpSUo1MC1rX2RZUldodmQ0b1EyRURhNldqSlBVaUtpNE1jMVNIN055MW9XNVZzZi1wWmhEWGZKNW5qXw?oc=5",
-          "published_at": "Tue, 29 Dec 2026 01:27:11 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -192,20 +192,20 @@
           "tags": []
         },
         {
+          "title_original": "Ukraine on track to connect most renewable energy in almost five years",
+          "title_ja": "ウクライナ、ほぼ5年以内にほとんどの再生可能エネルギーを接続する軌道に乗る",
+          "source_name": "The Guardian",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXFtR1lUaVQ0UDEwd1dYMWYwTURZcHhjNV9QeGtwUjYzQ2tZT3JkNmFfSGJtV0JTVGM3YlNlTVhpNERZLWEtYlVWbHhxYmZmS3IwNGtxRFdLd1N6cGQySFVTU3ZZVzFSMlVLX0pyUlBjcmQ5Z2VOZUU4SVRYdmZHMG1JZWNvQnFocjFsZU5LQWpQdlltX3I2ZQ?oc=5",
+          "published_at": "Tue, 29 Dec 2026 06:00:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Slovak PM Fico meets Putin in Kremlin, calls for more ceasefires in Ukraine",
           "title_ja": "スロバキアのフィコ首相、クレムリンでプーチン大統領と会談、ウクライナでのさらなる停戦を呼びかけ",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHl5djVkeGpkSG44ZjA5aE5pTDNEczBYd3ZORk1LZm1wZlppZy1OS090VUh1YmtPMmhNaXpvSEwyV0RzOU5VUXR0b2J3bldzejEzeENmUXc4ajJzclpYV200d01ocXdFYTdsa3BSWHFQQVJJa3ozTXFaLTFjWXlxTGpuM1J5a0pQOUJab2tXS2lxY1gzdGVlSGk2Rk9rRnJfcG5qNnNtVmFfdU9nalNYdmhfVnFrQXRK?oc=5",
           "published_at": "Mon, 28 Dec 2026 17:11:21 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Ukraine crisis: Facts, FAQs, and how to help",
-          "title_ja": "ウクライナ危機: 事実、よくある質問、そして支援方法",
-          "source_name": "World Vision",
-          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUUUwakV0d2xuanpTVlI1SE93RC1neXo4dGtMMWpPRUVaaDBVS1pDNzVBdkFYUkZwVlFsTHp4U0NxMnpPQTZzeTEtTGRWLUVMYzRkemlYLTMtTHZrTmIxTGw3eTZ6OFc2c2I3cDdtX3g4WGFSRnlDcm5zbXRzYkFvY2g5NkJNYkYzd0wyRzBrX3FvaVQxM2xXQjdreWUyYVE?oc=5",
-          "published_at": "Sun, 27 Dec 2026 08:00:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -220,6 +220,15 @@
           "source_name": "日テレNEWS NNN",
           "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hY2xSaXQ2aFNDX0FRbkowbFBjbXBTN3NQSk9LbjNFODhKeHVYRktxU3dVMzJrakFaSzRCUW9fcnlicHpIWmwzN2RpMDZuVG80NDR4eFFHcVQzNE9OSGszbF91aW5QNUdwdTl2VUJTdy1WLWFMSm53RTVFeXk?oc=5",
           "published_at": "Tue, 29 Dec 2026 02:40:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "複雑化する中東情勢は原油供給の下振れリスクを示唆～原油価格に一定の上振れリスクも米国景気の下振れリスクに留意",
+          "title_ja": "複雑化する中東情勢は原油供給の下振れリスクを示唆～原油価格に一定の上振れリスクも米国景気の下振れリスクに留意",
+          "source_name": "三井住友DSアセットマネジメント",
+          "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45RUZZaWhFczhmQmE4alJpeHRvUWo4NTZDbW5FOS1mQ0haWkxBZy1rUVdXMHUzbnVhclpWajAwVkliYTJ1Y0w4clBGRUoyeTlvYjZmTVlQZnQzVDJEak1kVERoR2s3QUtCMzVrUjhIdTdXQQ?oc=5",
+          "published_at": "Wed, 23 Dec 2026 07:50:08 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -240,17 +249,6 @@
           "published_at": "Mon, 28 Dec 2026 04:46:35 GMT",
           "lang": "ja",
           "tags": []
-        },
-        {
-          "title_original": "中東エネ供給の目詰まり緩和 LNG輸送5割まで回復、原油在庫上向く",
-          "title_ja": "中東エネ供給の目詰まり緩和 LNG輸送5割まで回復、原油在庫上向く",
-          "source_name": "日本経済新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QcFJneXBURV9IVE95NkR1TkprSDhSYTJpMllvZ2t3cWZwM3loeFcyY0FKUlJ2YWlwbWx3azNubDVnbS1ITHU2TXlEMVJ0TERJdkZfMi00c2VpaThRZVpFdi1nRDFLTEJwbkN5QQ?oc=5",
-          "published_at": "Sat, 26 Dec 2026 17:00:00 GMT",
-          "lang": "ja",
-          "tags": [
-            "インフラ"
-          ]
         },
         {
           "title_original": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso",
@@ -339,11 +337,11 @@
           "tags": []
         },
         {
-          "title_original": "Network condemns Terrorists attacks on Sahelian States",
-          "title_ja": "ネットワーク、サヘル諸国へのテロ攻撃を非難",
-          "source_name": "The Tanzania Times",
-          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbGtJYTJEUS1Vc2FpdDV3R1RFV2FhUUpxVFA2TVN5alNkWndzR0h5eHFaMFBzQkxZX2lkRWZwdVY3NS1jSno3bFhROFRxRWNWcXNXMzMteFNCNzVweExyNlVDNFV3NXB4cF9IUzhTdC1QVlQwZ3dGbFFtSE5adTZRaEdzbjZoS0l3?oc=5",
-          "published_at": "Mon, 28 Dec 2026 18:23:47 GMT",
+          "title_original": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "title_ja": "ボコ・ハラム、ニジェール国境付近でチャド兵士56人を殺害、軍発表",
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMTIzRzl3b25HM3NNQU5ET1NzSU1rc0ZnTmFoZW9IVnB0WXZZTElPZE1UTTFNVEF6NnFQc1NXSUEwbTUwYXI3R2Fic0IyYW50YzlSeVVvMk1KY0U?oc=5",
+          "published_at": "Sat, 26 Dec 2026 15:19:58 GMT",
           "lang": "en",
           "tags": []
         }
@@ -466,22 +464,20 @@
           "tags": []
         },
         {
-          "title_original": "Taiwan detects 7 sorties of Chinese military aircraft, 6 naval vessels around island",
-          "title_ja": "台湾、島周辺で7回の出撃の中国軍機と6隻の海軍艦艇を発見",
-          "source_name": "ANI News",
-          "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWDJRTDA0dktGczdiX3BhNnUxSncyVjNkUERkU0RObnJySUJsTFI0VXJJVl9tMFU2NkxhM2c2bFh1U25mSkc4RFpOR18yVGNmMXVhY2RxNFRTa3RYOWVxdXpULWtCYXgxYzBFX1ZSVTRXc1lHanh0d0NhRWY1WjdDd0RHWmRzTG5UdC16QUNscXZwbm42YmFkTFJjX3BzYVJyWU9COXFqZnNSczhfVi1EYkdXUi1Qa2RrdmlfM3FKcWM4cHNTZElkbVhVa0NFYTZEM2t3?oc=5",
-          "published_at": "Tue, 29 Dec 2026 05:13:00 GMT",
+          "title_original": "Taiwan tracks 7 Chinese military aircraft, 6 naval ships",
+          "title_ja": "台湾、中国軍機7機、海軍艦艇6機を追跡",
+          "source_name": "Taiwan News",
+          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XZEdLa251RnI4bDJRVG9hVlJLRF9DakhqNzRuczNvdUIwbUpsQmN6czk4bW5fejNsWWJvcWdlMjk3M01yS3VYTUJNWVBwQndXbTZkbA?oc=5",
+          "published_at": "Tue, 29 Dec 2026 05:45:45 GMT",
           "lang": "en",
-          "tags": [
-            "海運"
-          ]
+          "tags": []
         },
         {
-          "title_original": "Taiwan's chip industry faces hollowing-out risks",
-          "title_ja": "台湾のチップ産業は空洞化のリスクに直面している",
-          "source_name": "China Daily",
-          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95cEhZUjc0YjVoQjRTN29DeE5jSGQwc2dqMWtxS1lTbDk4TlRaYlozYU9SUXBLbkRqb1VMYzdtX3l5bk4wQVgyWXZYWkVuQWRhaFp1X19qZmhhSWFLSUpMQkVNcTVLWExTYUpFVEJ0U3NmSGl5VWJVODF5R2xJdw?oc=5",
-          "published_at": "Tue, 29 Dec 2026 01:03:16 GMT",
+          "title_original": "Do the US military strikes on Cuba count as 'changing the status quo by force'? Takaichi gets cold feet",
+          "title_ja": "キューバに対する米軍の攻撃は「武力による現状変更」に当たるのか？高市さんは足が冷える",
+          "source_name": "Global Times",
+          "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yMVp5VGx5UEx6YVpJTlowdUJFc2NzblhYbnlDd0RldHlBOWNGZ1FycWpEUC1RcXVBczVhZlpnOF8zUm1LdzQ0dVV3VGo2dFMycFY5LVctOWd5MEtoSkpkS3l3?oc=5",
+          "published_at": "Tue, 29 Dec 2026 03:15:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -490,6 +486,15 @@
     "k1": {
       "label": "ホルムズ海峡",
       "items": [
+        {
+          "title_original": "【解説】ホルムズ海峡に続き原油調達に懸念 サウジアラビアを攻撃するフーシ派の狙い（2026年12月28日掲載）",
+          "title_ja": "【解説】ホルムズ海峡に続き原油調達に懸念 サウジアラビアを攻撃するフーシ派の狙い（2026年12月28日掲載）",
+          "source_name": "日テレNEWS NNN",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWVhdTAzWDc3THMwM3hEZHMzRThwNEd3Ty1PcjMwbWtuV0l3dENWQTJLcXBxQ0NIaDhpbTJWN0lEMGdfYm1TSjRBWHFySjBKSFRNWDNHRGVPdEh4X1BXZHAzNmFCUWtfX0ZPNlVhTGZxa1RKRXZ4N1FUVTB3YVowTDRqeS0?oc=5",
+          "published_at": "Tue, 29 Dec 2026 05:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
         {
           "title_original": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念",
           "title_ja": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念",
@@ -500,29 +505,20 @@
           "tags": []
         },
         {
-          "title_original": "【解説】ホルムズ海峡に続き原油調達に懸念 サウジアラビアを攻撃するフーシ派の狙い（日テレNEWS NNN）",
-          "title_ja": "【解説】ホルムズ海峡に続き原油調達に懸念 サウジアラビアを攻撃するフーシ派の狙い（日テレNEWS NNN）",
+          "title_original": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念（ロイター）",
+          "title_ja": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念（ロイター）",
           "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QQ2c2aUo5Q0NydmRrMGtlVnNQcjdyRi1XWUdtd2llS0I1aVE2Y1kyTHhFdGZpXzEwRmRadnhYU3plZkNVXy1ZSmZUY21sZGFsZTFyTXF6MkFpRkxNY29VaE5KNk9kTXNhVjd2UkFMeGI2R1VxU0hzbTY2RU5uZ2c?oc=5",
-          "published_at": "Tue, 29 Dec 2026 05:00:00 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tMlpJS1ZIbGlmemU1VXRwc3JwOVUxM0wwSTFKWTRuUVpIZEFmenotb0ZYeWxVUkpCV0ZrZk1Bb3hVZU5STlZybUh1R0NQZi10RmF4SGdJY2RPVnMySzRmRHlubTVVTkt3SDFnVm5vLUFkanJJOU5xLWw4VnduU2s?oc=5",
+          "published_at": "Tue, 29 Dec 2026 02:16:21 GMT",
           "lang": "ja",
           "tags": []
         },
         {
-          "title_original": "ホルムズ海峡攻撃とイラン協議停滞で供給リスク続く、原油は90ドル近辺で推移",
-          "title_ja": "ホルムズ海峡攻撃とイラン協議停滞で供給リスク続く、原油は90ドル近辺で推移",
+          "title_original": "米国がキューバを攻撃、ホルムズ海峡リスクも継続で原油上昇―米戦略石油備蓄は過去最低に",
+          "title_ja": "米国がキューバを攻撃、ホルムズ海峡リスクも継続で原油上昇―米戦略石油備蓄は過去最低に",
           "source_name": "BigGo ファイナンス",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00b2RQbjRmTVYtekNmUHR3aXBYWF9fVmRFdkhaa0pTa0lLXzhzYnNDZkV0ZEl0cEpOcDhEckhqTHAwS1ZDdU9CSmg4TE9uQ0NBS3RJZ0JGLXR3V000YVdEbFhfMWRtdHlReGcxUW5RUndnQkJT?oc=5",
-          "published_at": "Tue, 29 Dec 2026 02:05:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念",
-          "title_ja": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念",
-          "source_name": "ニューズウィーク日本版",
-          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxbGVqMzk5clp2aXljSF94NVlOUEpLZU9DN2lueGc1TEt1MGZLc1J5NGczOXVtdHJFTVRCbTV3MU5EVVMwU1VOMGhnNE15eVJZWnJicG1sYU02Zw?oc=5",
-          "published_at": "Tue, 29 Dec 2026 02:16:00 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwcVB3cWdQUzE1R0JoZmcyUFU4ZTJOOVQwVE9nQU9LNUdydEVZWGR5cGNLeW9QOGRMdUlUX3h6OWhHUWJYT0hoSVU3a0xLelJzY3U2TGhfYmpQdVhXTFNZU1pDUUd0Qzl3Y1JjNTA5eWNoRXNs?oc=5",
+          "published_at": "Tue, 29 Dec 2026 06:05:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -536,22 +532,26 @@
           "tags": []
         },
         {
-          "title_original": "Oil edges up as Hormuz attacks stoke supply concern",
-          "title_ja": "ホルムズ攻撃で供給懸念が高まる中、原油価格が上昇",
+          "title_original": "Oil prices rise as Hormuz tanker attacks revive supply concern",
+          "title_ja": "ホルムズのタンカー攻撃で供給懸念が再燃し、原油価格が上昇",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-          "published_at": "Tue, 29 Dec 2026 01:44:51 GMT",
+          "published_at": "Tue, 29 Dec 2026 05:32:16 GMT",
           "lang": "en",
-          "tags": []
+          "tags": [
+            "海運"
+          ]
         },
         {
-          "title_original": "Oil prices rise as attacks in Strait of Hormuz fuel supply concerns",
-          "title_ja": "ホルムズ海峡攻撃で燃料供給懸念で原油価格上昇",
-          "source_name": "Iran International",
-          "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00MW8zbmR3XzdXY2dwZm1NcmoySFJFbmhnSmR6bGRNQno1UUNkeGpxemNZU21mQ2ZCUk5LMzQ5OXRuajhNZXIxdkgxd25hMGw3RVE?oc=5",
-          "published_at": "Tue, 29 Dec 2026 02:21:31 GMT",
+          "title_original": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+          "title_ja": "ホルムズ海峡を揺るがす新造タンカー攻撃で原油価格が上昇",
+          "source_name": "Crude Oil Prices Today | OilPrice.com",
+          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM19iT2Q5akVsd0JTaHZYYVB4dEFSejJiQnNUcEdPZE9mMlBra1lIWlVsOTR6T3NCNHhsUzJESklFVEkyX2hJaU9MajFRM3BiVDVQYWJLMV9LeEtHSW1XQUk0X0M2RWM1NFNoeFRiaEp0cWxyUzI5RGZ1LWNYY2phSUxhSWt6SnpKT00tNE9YUFBlN0Q2QWFWbGxobXNrVjR6T2FpSHZYcHNjS2x6V05DQnMzVVA2QTA1T1ROc1l30gHDAUFVX3lxTFA1WUhkZ1k5b0g4WjlhVGgxX2hqYi1iMEJKc0RvcWxqRDEybmtxb3RjaGVHN3ByaGIxSU9sQTBXWDI2UXFITXBFZy1FSDVkR2FMbUpULURaanFzZGc4Y2tqRUFrcHVTc1RHOExJOGNWR0FTVFBNSzhJREhDeVFjNV9NcjJqNENfNHBjR1pLYmd0Nk1KbERqLTFYSmZ1b1RmWVJNaTBsNDFyc1BHY09aa1dYaHNha2lyVjNob2lyUzJYN2RDZw?oc=5",
+          "published_at": "Tue, 29 Dec 2026 06:30:00 GMT",
           "lang": "en",
-          "tags": []
+          "tags": [
+            "海運"
+          ]
         }
       ]
     },
@@ -685,7 +685,7 @@
         },
         {
           "title_original": "\"Modern era of global turbulence began not in Havana or Tehran\": retired general sees four arcs of instability ahead, from Arctic to Strait of Malacca",
-          "title_ja": "「現代の世界的混乱の時代はハバナやテヘランで始まったわけではない」：退役将軍は北極からマラッカ海峡に至る4つの不安定な弧がこの先にあると見ている",
+          "title_ja": "「現代の世界的混乱の時代はハバナやテヘランで始まったわけではない」：退役将軍は北極からマラッカ海峡まで、今後4つの不安定な弧が待ち受けていると見ている",
           "source_name": "Euromaidan Press",
           "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQnNmZ29iMWpIQU5OMkgyTnZOUjRXcDhBMDR0QzJoUnlabTZoWHJGdE96bXczQXNMYjdLSkFEaGhrb3NlR29WZWx4WFV5TDVuMUJ0VVpFczZXN3NpUW1zOFkxbXdhdXlyX1JjSlQtRGdseUxYRk1qcktzdkFEY0ZUeE40Rm1JM1J6NHVwYkVnM1JGRG1KTHI5dnhiOGpob1hheFRRSEdCeEd3c0NBeXpVeHRNenl5MDBJTTFIc3RVaF9qMWZfaDVCQmJMbVAycVppZ2hfb1NvTzhQS05IbmFYaGhaVXM2M2JYeTBOYU9Jc1pIQmxZM1NBYWkyZHotcTByaHFEc1kwdjZyaGFpREFja2tId3g?oc=5",
           "published_at": "Mon, 28 Dec 2026 19:06:33 GMT",
@@ -753,11 +753,11 @@
           ]
         },
         {
-          "title_original": "Panama Canal to Name Shortlisted Bidders for Terminal Project by Year-End",
-          "title_ja": "パナマ運河、年末までにターミナルプロジェクトの最終入札者を指名",
+          "title_original": "US Crude Heads to Asia via Panama Canal as Iran Crisis Redraws Trade Flows",
+          "title_ja": "イラン危機で貿易の流れが引き戻される中、米国原油はパナマ運河経由でアジアへ向かう",
           "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHJhNkczemRiaXU4aXJXQlZ5aVVOOG9jNl9scW9SbkQ5aXVuaFloVmc5ZkRtNG5Ib3Zmalc5VmlTUlFVS1NjWkdyby1Gemg4U2VfX1VDcm9jeG9pZkpndzNmQmRVQXdRWTBKY29KZWtpQjlfSk5wcWMxcE9tYXlkbnlrNzJLZERBRTNEcmIweDl6YXJJZTdHMV8tMTZ3ZmRkclpvLTJlbw?oc=5",
-          "published_at": "Mon, 28 Dec 2026 12:09:30 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVjlfRUtvV1JEUHdQTDlrWEdnenhSQXdlN3RjXy1VdGswVVBRTWtFYVU0TzNMRmw4VGFXSVZsMkJTaU43NnMxcEpsN2NwcUpCamowVXA3ZXZDTHJYZEYzeEp5UU9VNWdBbVZyelFFUUQxVS1BWmJRV1JoNnFXNFZMU191M3pEbUJOOVRUck93Ukw4QlFkdEE4NjQ4dHlIWUEtTnBqc0wtbkg?oc=5",
+          "published_at": "Mon, 28 Dec 2026 23:12:54 GMT",
           "lang": "en",
           "tags": []
         },
@@ -837,7 +837,7 @@
         },
         {
           "title_original": "Russian Oil Exports by Arctic Route Jump Amid World Freight Crisis, Data Shows",
-          "title_ja": "データによると、世界貨物危機の中で北極ルートによるロシアの石油輸出が急増",
+          "title_ja": "世界貨物危機の中で北極ルートによるロシア石油輸出が急増、データが示す",
           "source_name": "EnergyNow.com",
           "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGliTEFnUU5XbE1MOFk1blQ4QjUwQW9WcVdtUWQwN1dSTkNZMVdkYklLYTNYakUxdFk5OVdfeDFLMkh3eWJtaHQ1U1o2RXUyQkdDTHp5dE1DMV9NcGFwNUVxUEFZc2pVYnZsMzVoaXJCNHdLWVZ1N2ktRl9EanUxbFlSZ09lbXBRRTJFWHRCZHdlbGs1VXo3Y0dfSGlPWkJsQ1F0MUNpakRUdS1Y?oc=5",
           "published_at": "Mon, 28 Dec 2026 15:36:31 GMT",
@@ -913,11 +913,11 @@
           "tags": []
         },
         {
-          "title_original": "Thousands protest river pollution from Chile copper mine",
-          "title_ja": "チリ銅鉱山による河川汚染に数千人が抗議",
-          "source_name": "KMVU FOX 26 Medford",
-          "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUG53ZVI4a1MtejNMNDg0dEZidUQyZUF1UE9oTlhWcGRUNjU4c2lPN0lHcHU3VGJ6SnNPZUVLd3gzNEhZQUpkQjE1eWlJWERSTlN1ZDcxdnRjVkRVNDZDYlZGamc1RnFidU11akhoN3J4bk9lX3MwNUlicUtkbWMzVEg3cEpJLXd5Q0JscEpaTDJ6ZkdOR0VPVWMyYlh3UHhraUxoVXRxZHJ6MGt1TFF6U1NON0p3eG9aUkNBc1U1Ui02Z25TT3hqYjZBWFlIM3ZOSTY2aG9RVWlvQVF2VUxUT0o1OA?oc=5",
-          "published_at": "Tue, 29 Dec 2026 02:19:41 GMT",
+          "title_original": "Antofagasta Minerals seeks to explore for copper at US$250mn Volcanes project in Chile",
+          "title_ja": "アントファガスタ・ミネラルズ、チリの2億5,000万米ドル規模の火山プロジェクトで銅の探査を目指す",
+          "source_name": "BNamericas",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGpPNDJ3cTlpQWM2eUg1OUU5d0pycVdWYlhhS0ZHdFhrc3NnbGZJb3BNeWpnekJCV0RLRVhHQUc4UHZZWVJSUXBQMnFKeGIzNmUxd1MyM2xvQjVnTHF6T0hhaW9tVW50aTdYNTVqTGw3cHYycy1zWE42TjhDaUdCVk40dEZMOEF1bnV1dWZTOFVyOW53RnRMSUJrSXNKYjUxVE45bGUzWU8zc1AwQnFacXo4TDgzVVl1MUVsbQ?oc=5",
+          "published_at": "Mon, 28 Dec 2026 21:52:36 GMT",
           "lang": "en",
           "tags": []
         }
@@ -926,6 +926,15 @@
     "m3": {
       "label": "中国・内モンゴル",
       "items": [
+        {
+          "title_original": "中国当局がレアアース輸出の摘発を強化 1000万円以上の罰金を科された日本企業も（2026年12月28日掲載）",
+          "title_ja": "中国当局がレアアース輸出の摘発を強化 1000万円以上の罰金を科された日本企業も（2026年12月28日掲載）",
+          "source_name": "日テレNEWS NNN",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlY1RXZVUm14bXZ6TlBDM2tqMWZvNVRFOG1SbzBydGV5eEpsRnA2WU9jZ0RVWHBVaXdCU0VOWUV5Mll6ZjQ0dWEwWFY3MUxBX3hHLVhnTmNLMzJnemt3ZmluS1RJdm1TZ2EtbWpudmdKeFNtVE1ydmpBRXYtQzRsa0gwcjE?oc=5",
+          "published_at": "Tue, 29 Dec 2026 06:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
         {
           "title_original": "中国、レアアース規制強化検討 米半導体規制に報復 | ロイター",
           "title_ja": "中国、レアアース規制強化検討 米半導体規制に報復 | ロイター",
@@ -950,15 +959,6 @@
           "source_name": "日本経済新聞",
           "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jb1JIMkZXYWdSY25TZFB3UjVGdlJfN1VtX2hzN0R0VjZBRzhHY010NGFSZDMySVNpMEJSVXpaTzVVU3loMVBjTDRCTE5Qdy1oc1Y5TFA0dF93N0hlR3M4NGVuajdES0lyZnFzOQ?oc=5",
           "published_at": "Mon, 28 Dec 2026 02:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "米国のAI半導体規制に中国のレアアース報復懸念…ニューヨーク株式市場でレアアース株が19%急騰",
-          "title_ja": "米国のAI半導体規制に中国のレアアース報復懸念…ニューヨーク株式市場でレアアース株が19%急騰",
-          "source_name": "BigGo ファイナンス",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16Rnd0aUk0NzN5ay11dEM4Rm1RNDhYWXVOV3FFVjFNbWd0VEFPdHJrcmdEM0Jxd0lheEZaS3QtOVQxOEplTFJ4REYxRVZtY0drVm1LR3hrenZ3V2dEcFJrWWdXeVI1Ym9iM2txbzUzelhQd1Ro?oc=5",
-          "published_at": "Tue, 29 Dec 2026 02:05:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -1057,7 +1057,7 @@
           "title_ja": "カザフスタンのフランスへの原油輸出は1-10月に23.5％増加",
           "source_name": "Trend News Agency",
           "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CTEhscU1HTW5kZVFJb19RamZzMXBHdWRSZjBjX1VvYlRFbUduMHRUaTRubnVPZXUzWGo2cVhjV1gxVkxQYW84dHRWeWZOdTFKcG1ueFZrZ055cHgxbnJB?oc=5",
-          "published_at": "Mon, 28 Dec 2026 23:52:00 GMT",
+          "published_at": "Mon, 28 Dec 2026 23:54:00 GMT",
           "lang": "en",
           "tags": []
         }
