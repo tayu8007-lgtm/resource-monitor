@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:27:58.550038+00:00",
+  "updated_at": "2026-12-29T23:26:59.510189+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -54,20 +54,20 @@
           "tags": []
         },
         {
-          "title_original": "Gaza death toll passes 75,000, Health Ministry says",
-          "title_ja": "ガザの死者数が7万5000人を超えると保健省が発表",
-          "source_name": "The Washington Post",
-          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdC1kdU5qcXFYMlluQWV1a29NTXhiaGZaTmRuZ214bDRnRENUQnhuTWdrUnFTX2dCcEhFTGplcVJiRXFpeXpVVnF0ckRyanFHaUUtc0hhV043cWZKRGh2Y3Z3MUhwSlluVGVETm1jdC14SGVaZW1TY1dqVjlQMHNMRzQteTYxc2hNNnRaM1VOd0xFck93b092c1k4N3N2OVk?oc=5",
-          "published_at": "Tue, 29 Dec 2026 21:24:24 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "UN Envoy Urges Stronger Protection For Children Caught in Armed Conflict",
           "title_ja": "国連特使、武力紛争に巻き込まれた子どもたちの保護強化を要請",
           "source_name": "Caribbean Today",
           "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcnQtT0ZNeXM5cUM4a25SMmJvUXFZb3pjbWpmTkZlWXdGZV9BeVlhRHdEWGJ6a2VpRzVxWXFlaUdUdVJ1NTdGU0pUZ1BXOTNsY0E5VXFxSXFzWnJnZU0xZ1pJak9ndGRscnAzY0hQc3lGWWJFRERGYmFIMVJxendtRExFYlh4bWNEYXdxejIzejBjYWlac29QWmlERFNsaDk4MmV2azVCaHlvZUxKeEFQazZWTE50ZUw2WEItWkppY21rUQ?oc=5",
           "published_at": "Tue, 29 Dec 2026 14:20:04 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Gaza death toll passes 75,000, Health Ministry says",
+          "title_ja": "ガザの死者数が7万5000人を超えると保健省が発表",
+          "source_name": "The Washington Post",
+          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdC1kdU5qcXFYMlluQWV1a29NTXhiaGZaTmRuZ214bDRnRENUQnhuTWdrUnFTX2dCcEhFTGplcVJiRXFpeXpVVnF0ckRyanFHaUUtc0hhV043cWZKRGh2Y3Z3MUhwSlluVGVETm1jdC14SGVaZW1TY1dqVjlQMHNMRzQteTYxc2hNNnRaM1VOd0xFck93b092c1k4N3N2OVk?oc=5",
+          "published_at": "Tue, 29 Dec 2026 22:31:22 GMT",
           "lang": "en",
           "tags": []
         }
@@ -76,15 +76,6 @@
     "global_resources": {
       "label": "世界の資源・供給網",
       "items": [
-        {
-          "title_original": "原油は１．２０％安＝ＮＹ原油終値",
-          "title_ja": "原油は１．２０％安＝ＮＹ原油終値",
-          "source_name": "みんかぶ FX/為替",
-          "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PMnU2QldzdmRKNXhmWXlya3BrOFZYS0cyZ1cxU1FmU2VDVE5TbFVnb2M1dnZsNVVJYm85Y0R6NXhRZFI0U3NQbg?oc=5",
-          "published_at": "Tue, 29 Dec 2026 19:37:10 GMT",
-          "lang": "ja",
-          "tags": []
-        },
         {
           "title_original": "レアアース株に明暗 日米は急騰、中国大手は「輸出できない」懸念で売り",
           "title_ja": "レアアース株に明暗 日米は急騰、中国大手は「輸出できない」懸念で売り",
@@ -106,11 +97,20 @@
           ]
         },
         {
-          "title_original": "中国当局がレアアース輸出の摘発を強化 1000万円以上の罰金を科された日本企業も",
-          "title_ja": "中国当局がレアアース輸出の摘発を強化 1000万円以上の罰金を科された日本企業も",
-          "source_name": "日テレNEWS NNN",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlY1RXZVUm14bXZ6TlBDM2tqMWZvNVRFOG1SbzBydGV5eEpsRnA2WU9jZ0RVWHBVaXdCU0VOWUV5Mll6ZjQ0dWEwWFY3MUxBX3hHLVhnTmNLMzJnemt3ZmluS1RJdm1TZ2EtbWpudmdKeFNtVE1ydmpBRXYtQzRsa0gwcjE?oc=5",
-          "published_at": "Tue, 29 Dec 2026 06:00:00 GMT",
+          "title_original": "原油は１．２０％安＝ＮＹ原油終値",
+          "title_ja": "原油は１．２０％安＝ＮＹ原油終値",
+          "source_name": "みんかぶ FX/為替",
+          "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PMnU2QldzdmRKNXhmWXlya3BrOFZYS0cyZ1cxU1FmU2VDVE5TbFVnb2M1dnZsNVVJYm85Y0R6NXhRZFI0U3NQbg?oc=5",
+          "published_at": "Tue, 29 Dec 2026 19:37:10 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "NY原油続落、終値78ドル台 原油輸出継続に安心感",
+          "title_ja": "NY原油続落、終値78ドル台 原油輸出継続に安心感",
+          "source_name": "47NEWS",
+          "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLTC1uaFJwSHBDR2hsNFZRZUJpTHJuVjdWN19NQkJoZ19hSkNNTnBaUTR0bWt3X1VUcFlTY1p4ckJpd1NuRDlYZlpwZw?oc=5",
+          "published_at": "Tue, 29 Dec 2026 21:56:49 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -153,7 +153,7 @@
           "title_ja": "ロシア、年末停戦前に攻勢 ウクライナのエネルギー施設被害",
           "source_name": "47NEWS",
           "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tRms0aDJ5c2tHQWdJSVpqMllyVUtMVzdFbkhjMEVaeFJuNUZRWkF1cVhWZlFoM3UzOWNPZDBuNGd1Sl85VGl3U0pMQQ?oc=5",
-          "published_at": "Tue, 29 Dec 2026 20:21:51 GMT",
+          "published_at": "Tue, 29 Dec 2026 22:23:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -167,20 +167,20 @@
           "tags": []
         },
         {
-          "title_original": "ロシア、年末停戦前に攻勢 ウクライナのエネルギー施設被害",
-          "title_ja": "ロシア、年末停戦前に攻勢 ウクライナのエネルギー施設被害",
-          "source_name": "北海道新聞デジタル",
-          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ONWpUWEU2VFZCRmk1Wk5FM2tsZEdUMUgxLTRNN3BCYkw4N1hqendaUzMwR2w3MEl3aDVxd3dhV1pVV0VkNllzMHd5SDlfU01QQ0taa2tTcFQ2UQ?oc=5",
-          "published_at": "Tue, 29 Dec 2026 20:28:15 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "ウクライナの戦果を「国家機密」に...プーチンがロシア国民にどうしても知られたくない「戦争の現実」（ニューズウィーク日本版）",
           "title_ja": "ウクライナの戦果を「国家機密」に...プーチンがロシア国民にどうしても知られたくない「戦争の現実」（ニューズウィーク日本版）",
           "source_name": "Yahoo!ニュース",
           "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TVU4tWjNzcEdFRE9YTmY5aGV4OGhrN093M3NvNEVOUHRtVFFWU0tkTFF5Y2psb19aQVpDYlI1MVVTUjg4dXBKVEVlMFFaOUNteFo4N19SZnFSbmVSMHpTWWxkVnhpTE9sVTdoa1JEQnVmbkc2WGVjWDVqTWExTWc?oc=5",
           "published_at": "Mon, 28 Dec 2026 07:16:37 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "ロシア、年末停戦前に攻勢 ウクライナのエネルギー施設被害",
+          "title_ja": "ロシア、年末停戦前に攻勢 ウクライナのエネルギー施設被害",
+          "source_name": "北海道新聞デジタル",
+          "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ONWpUWEU2VFZCRmk1Wk5FM2tsZEdUMUgxLTRNN3BCYkw4N1hqendaUzMwR2w3MEl3aDVxd3dhV1pVV0VkNllzMHd5SDlfU01QQ0taa2tTcFQ2UQ?oc=5",
+          "published_at": "Tue, 29 Dec 2026 20:28:15 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -217,6 +217,15 @@
       "label": "中東・レバント周辺",
       "items": [
         {
+          "title_original": "WTI原油が4営業日続落 終値78ドル台、中東情勢の不透明感も下支え",
+          "title_ja": "WTI原油が4営業日続落 終値78ドル台、中東情勢の不透明感も下支え",
+          "source_name": "BigGo ファイナンス",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wU3BuVXdjXzRpd2RHVGg4TXNoVXdUMHBhXzlwbktBNzVLangxMTN5S0lTcWV0M1ZBTjFmMnZkM1lSZTZwQVVydWxvN0hESGxuM19nSWxVVC1BOFV5WU8yWW1wcDk1eVpQbDJKNTVvZ3dHQ1BD?oc=5",
+          "published_at": "Tue, 29 Dec 2026 22:25:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "石油統計速報／12月の原油輸入量5.3％増、中東依存度は76.0％",
           "title_ja": "石油統計速報／12月の原油輸入量5.3％増、中東依存度は76.0％",
           "source_name": "物流ニュースのLNEWS",
@@ -242,15 +251,6 @@
           "source_name": "産経ニュース",
           "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVltNmt6UUJ0RnZZREJVajZNVlJjd1IyMTQ1WHI2QTZCQzdRNjZTTFpDLUY1WmhxR2VRWktlbEVqSFlrUUZTeVU3WWpqSUF3dUM2R09hNDh4TldDUmxOODBMU21CcGJfVUdJRElGclhEWENrejY2N1R5bTZPWmlOYXdiQzNja1I5RzduLQ?oc=5",
           "published_at": "Mon, 28 Dec 2026 11:27:48 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "〔JPXエネルギー〕ドバイ原油、WTI高眺め3日続伸＝中東警戒や円安（29日）(時事通信)",
-          "title_ja": "〔JPXエネルギー〕ドバイ原油、WTI高眺め3日続伸＝中東警戒や円安（29日）(時事通信)",
-          "source_name": "Yahoo! JAPAN",
-          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcVZmYkFILVpDUzlLZXpPYllPb29lMEFwUEtIbEdYVTdtQWExY3htNWxkajlHQ0tYdHpVclpyalVuQVVub1pXcWxkang2dVBHb3h5LVVMcmQtRUFIanIzb1BmTWloMk1vR0ZwaVJtWkdTQjFuc0k0Q05HTWR2T1pSUFlvVGk5eE0?oc=5",
-          "published_at": "Tue, 29 Dec 2026 07:05:43 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -468,11 +468,11 @@
           "tags": []
         },
         {
-          "title_original": "See How China’s Navy Is Advancing in the Pacific",
-          "title_ja": "中国海軍が太平洋でどのように前進しているかをご覧ください",
-          "source_name": "WSJ",
-          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDNWUXNSSVRMWFQ1V1phNVEwRHJqcy1UVnZtVE5ldEQ1WE9PbmRqcEZ6UUEycHlaLUR0d0FRcjZoeDRsU2dqSU90eWRjb1pVRmtCSE1lYzctSGVZQmlTUlhpbnZlcDhVUlV2NVFKalNXTGlLc3Q3V3JpbjZoT0F3cmRUV1pxSm42UVUwejljMko?oc=5",
-          "published_at": "Tue, 29 Dec 2026 22:05:11 GMT",
+          "title_original": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
+          "title_ja": "台湾はトランプ大統領の同島が中国の一部であるとの繰り返しの示唆に反発",
+          "source_name": "The Miami Times",
+          "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWFpvOTJ1ZFJ5bmhxUEVBTUVlTkRncE9WT0MxREIyOHJEYkZGVE1WRkFETWxKSXZxZEVxY1k0RmFDcFFodXl5bG5nZkY5UU1KaDZ0eGtCdWhncVo1c0tqcnM2dFBmZkRWYTR2bHlsQm9DTXlrWkgxekthOEh3TU5YeGJkUS1fbV9LU3RhYVYzUDR5b0I0WmNqM3Q3elZnajNwMmxHeUJ3OU5UUGVUSVVFV3BRZ3UwSGRQZVp0OTFGTHAyWjY5VlhxaUt4b09Icy1mSkpYajBLMkdYZGVhWlpqXzZtY2phMG0ybTh2S256dm5fekF4OEhRSnJFTDBjWW9VeUl2bHk5VUZycnhmU01TdkR2Z0HSAZoCQVVfeXFMTWpkTmd2UnBSWmo5dXk5alBEaDJ2UV8zR2hHdkQ3T1pVN2thaVJQRVdXYjBvMHlPTGFPdHpCSTZmdUN4MWNadkEtSVBBU3AwMHRuWjFqa1hvc1d6c0l5THNZNTFRTVFkakh0dnlXMnJqa2NSZy1aWFpVLUJEN0tUUG1pMTR4b29BbkxWeTlyX2tZVGZOQzgzeldfQWJ6dlhZbWU3SmRrSUZiU2NMaE5yX01xdzBwb3NpZ1dWQ3dEcjN2YWczZTFFeXBQeTU1d21UalF6Q0hGQUFxSE05bjJxOFR4bEx1UkdRSnJwbTZkNG1ISjBGN3BmX0ZucDFpcFFMUFhsMnJobFk2M2FJNU5MZXRfM1ZJQzhZM3dn?oc=5",
+          "published_at": "Tue, 29 Dec 2026 18:55:00 GMT",
           "lang": "en",
           "tags": []
         },
@@ -533,7 +533,7 @@
           "title_ja": "湾岸タンカー攻撃にもかかわらず原油価格は下落",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-          "published_at": "Tue, 29 Dec 2026 19:54:37 GMT",
+          "published_at": "Tue, 29 Dec 2026 22:33:19 GMT",
           "lang": "en",
           "tags": [
             "海運"
@@ -607,6 +607,15 @@
           ]
         },
         {
+          "title_original": "Yemen's Houthis call for evacuation of all Saudi Red Sea ports",
+          "title_ja": "イエメンのフーシ派、サウジアラビアの紅海のすべての港からの避難を呼びかけ",
+          "source_name": "The Jerusalem Post",
+          "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zanh3YmxhRy1mdmI0blFMTERIZ1gyTm5ZeElpOHpyUkVBbU43c2ctUlduX0c0VDlYY0hkZW5KS0FBZDRyWnh2S2ZmakswcE0wSGRaX2xOb1p6Z05P?oc=5",
+          "published_at": "Tue, 29 Dec 2026 22:42:46 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "More Ships Change Course in the Red Sea After Houthi Threats, Shipping Data Shows",
           "title_ja": "フーシ派の脅威を受けて紅海で航路を変える船舶が増加、船舶データが示す",
           "source_name": "EnergyNow.com",
@@ -623,15 +632,6 @@
           "source_name": "The New York Times",
           "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYm1WQlBHZDNDVklFTzhtVkhOTzk5N2VBU1pkSXF3VmVMekZsdEstM0xlTDJob1I0bm5GVFdDYTl2bGJVN1d2d3VZYWdtdXlldXdkTk5YREllWEcxdWVCYksxUUctUFpwTFNacmxuODZzQ0U1OHBxdjFnc21lcDdWSEhGcU00MXpTREQ3SkI2VzVJbFFO?oc=5",
           "published_at": "Tue, 29 Dec 2026 16:47:42 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Examining the Boundaries of Djibouti’s Neutrality as Houthi Links Draw Scrutiny",
-          "title_ja": "フーシ派のつながりに厳しい目が向けられる中、ジブチの中立の境界を検討する",
-          "source_name": "horn review",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXZYOVBybGd6MHFnd2NibWRSaTg0YlhFUVJVc29RZVptTlRqcTZuOVI4YXBNOFNPSVhPMHgtSW5WR21USF8wMHdNcnpzNTFBTkF0eWE4TmlhalpxOExwWk9wWnVRLU14X2FPZDlEZFJyR2dMWm9xOUFLU01MN3BJQks4clBOV040SlFyZWNlbEpFTEwwSEQ2dndZTkQ4ZVlpOWkxdGpMWWxzMkNYLWIyV0Fhdw?oc=5",
-          "published_at": "Tue, 29 Dec 2026 12:17:44 GMT",
           "lang": "en",
           "tags": []
         }
@@ -699,7 +699,7 @@
           "title_ja": "米国の長年の制裁でもこの男のイラン支援は止まらなかった",
           "source_name": "tovima.com",
           "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeEMzcXpwdkV4ZkVTM1lWLWk4bWc2Z25sbmV1cE9jRFpBYWJzcHBiNGdMUV92UDZJTmRzYUpSUEZpWWZRY1hkTXNNeDlvWGtyZTNkYmwyZ2pyb2gwd1ZJQWRQRTZ3Y3ctc1VWLXlDa1BnTkNQdFFmSDlkUjdIaUlmR2lnaktWR05IWXdvM3k3d0toUQ?oc=5",
-          "published_at": "Tue, 29 Dec 2026 20:42:15 GMT",
+          "published_at": "Tue, 29 Dec 2026 20:46:47 GMT",
           "lang": "en",
           "tags": [
             "規制・制裁"
@@ -780,8 +780,8 @@
           "published_at": "Tue, 29 Dec 2026 17:09:00 GMT",
           "lang": "en",
           "tags": [
-            "インフラ",
-            "海運"
+            "海運",
+            "インフラ"
           ]
         }
       ]
@@ -869,20 +869,20 @@
           "tags": []
         },
         {
-          "title_original": "チリ、アングロとコデルコの銅鉱山統合計画を見直しへ－河川汚染受け",
-          "title_ja": "チリ、アングロとコデルコの銅鉱山統合計画を見直しへ－河川汚染受け",
-          "source_name": "Bloomberg.com",
-          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Bdkx1VFdQMGZERHptUGFYN0IzWUZhT2pYYXhGWTJQRHRPZVYwUXZMNjFVNVNWZ1BKYVh3YktTTldWYjFvaHpCQ3JHVlVfNy0zaWJ0SllYTXRSQUpqbVpZV0xmVmtYV2ZYdklfRTY5Z2JNRmdBUU1V?oc=5",
-          "published_at": "Mon, 28 Dec 2026 00:49:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "首相、鉱物資源の調達多角化でペルー・チリと首脳会談 銅やリチウム",
           "title_ja": "首相、鉱物資源の調達多角化でペルー・チリと首脳会談 銅やリチウム",
           "source_name": "日本経済新聞",
           "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWWXNiVXpaYnAzWThuTHZWTENtWkkxV3B2dWt2OVRRckNsMGpDQnlqT252dkZmclFsNEpEX0J5RjdiMkJjSUlTZktoY3RIUHgzb3FDZjN3SDl5cjdSbjk1R2FDTEhhXzhvaTRDUQ?oc=5",
           "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "チリ、アングロとコデルコの銅鉱山統合計画を見直しへ－河川汚染受け",
+          "title_ja": "チリ、アングロとコデルコの銅鉱山統合計画を見直しへ－河川汚染受け",
+          "source_name": "Bloomberg.com",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Bdkx1VFdQMGZERHptUGFYN0IzWUZhT2pYYXhGWTJQRHRPZVYwUXZMNjFVNVNWZ1BKYVh3YktTTldWYjFvaHpCQ3JHVlVfNy0zaWJ0SllYTXRSQUpqbVpZV0xmVmtYV2ZYdklfRTY5Z2JNRmdBUU1V?oc=5",
+          "published_at": "Mon, 28 Dec 2026 00:49:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -928,20 +928,20 @@
       "label": "中国・内モンゴル",
       "items": [
         {
-          "title_original": "中国当局がレアアース輸出の摘発を強化 1000万円以上の罰金を科された日本企業も",
-          "title_ja": "中国当局がレアアース輸出の摘発を強化 1000万円以上の罰金を科された日本企業も",
-          "source_name": "日テレNEWS NNN",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlY1RXZVUm14bXZ6TlBDM2tqMWZvNVRFOG1SbzBydGV5eEpsRnA2WU9jZ0RVWHBVaXdCU0VOWUV5Mll6ZjQ0dWEwWFY3MUxBX3hHLVhnTmNLMzJnemt3ZmluS1RJdm1TZ2EtbWpudmdKeFNtVE1ydmpBRXYtQzRsa0gwcjE?oc=5",
-          "published_at": "Tue, 29 Dec 2026 06:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "レアアース株に明暗 日米は急騰、中国大手は「輸出できない」懸念で売り",
           "title_ja": "レアアース株に明暗 日米は急騰、中国大手は「輸出できない」懸念で売り",
           "source_name": "日本経済新聞",
           "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wUXE5UzdmbVNLVzhuUFhteWpGelhEVlhycloyUmRqMVJYdWZSMl96Wk95b0RpWW5TNHFCbV9IVm9RVWlQNDVPNWx4czJ3MWtfNmpTaklka1p1Z3ctejM2MGFHbWxNNjRQcF9CNQ?oc=5",
           "published_at": "Tue, 29 Dec 2026 19:30:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "中国当局がレアアース輸出の摘発を強化 1000万円以上の罰金を科された日本企業も",
+          "title_ja": "中国当局がレアアース輸出の摘発を強化 1000万円以上の罰金を科された日本企業も",
+          "source_name": "日テレNEWS NNN",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlY1RXZVUm14bXZ6TlBDM2tqMWZvNVRFOG1SbzBydGV5eEpsRnA2WU9jZ0RVWHBVaXdCU0VOWUV5Mll6ZjQ0dWEwWFY3MUxBX3hHLVhnTmNLMzJnemt3ZmluS1RJdm1TZ2EtbWpudmdKeFNtVE1ydmpBRXYtQzRsa0gwcjE?oc=5",
+          "published_at": "Tue, 29 Dec 2026 06:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -964,15 +964,6 @@
           "tags": []
         },
         {
-          "title_original": "USA Rare Earth Is Up 7% Today and 43% in a Week on China Export Fears. What Will It Take to Get USAR Stock Back to $12?",
-          "title_ja": "米国のレアアースは今日7%上昇し、中国の輸出懸念により1週間で43%上昇した。 USAR株を12ドルに戻すには何が必要でしょうか?",
-          "source_name": "24/7 Wall St.",
-          "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLUFJS09tLWJ5aXhZWUNkT1RGUGptYW5aa3BxVEwtVDlkaDJWSkJTbW1YWnZ1OG9YUy1uZGwta2pTZ1RKclpTLThqRUtWOXgzX2JPQUhySm5Pd29vbEZNdVF6N09iMnJVU2lVMjVxSURZTmcyNEZHb1ozcW9pN2NIYldIdjVaaTJLMnZMNXdoMGJnZE0tR3Y2Nms5SzcwTDJrM2hjX0pxeU1GeVlFcXNkZ29lMzNXMGpicU5iU2FyU1hqQk1ic1Y5TGFXVjYtRU5RSWRva2JyMGFYcG5XX25SUnBMZnpIa0tJNE5uOGtmNA?oc=5",
-          "published_at": "Tue, 29 Dec 2026 14:51:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
           "title_ja": "中国の輸出禁止の脅しを受けてレアアース株が急騰している。歴史には2027年の警告がある。",
           "source_name": "Yahoo Finance",
@@ -984,11 +975,22 @@
           ]
         },
         {
-          "title_original": "USA Rare Earth stock rises as investors weigh Chinese rare-earth export curbs",
-          "title_ja": "投資家が中国のレアアース輸出抑制を検討する中、米国のレアアース株が上昇",
-          "source_name": "PrimeXBT",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZkRQbWlDNmw1NmlHWmlUYUFfeTBhVGlLQk5qdWZxc2gtLUp0X2w2cmdELTNwV042T0lSWG9vOEZkdnpVaTZIeWFrZnVTZjVtWmMtMDRneV82eHJiQWV4by1ud1hwYlE4RmZBbHJUM0syLV9sMEFVdGg4QVJkNkVIeE9IeWRxTC1XUVhEYTNhQkxKSE0yS1M5dHFJTTdTcXBHWEJMRkh6TQ?oc=5",
-          "published_at": "Tue, 29 Dec 2026 21:02:32 GMT",
+          "title_original": "Exclusive | ‘More powerful than rare earths’: China has plenty of ways to hit back at the US",
+          "title_ja": "独占 | 「レアアースより強力」：中国には米国に反撃する方法がたくさんある",
+          "source_name": "South China Morning Post",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWktVbkR5QW9oc0gzUUJmVjZFWGxBenppRzhVbV9wSW51MGJRbXZjZlRvWHFHYmhscDc4Y1lRQW1BZzloXzlPcXRxVzl6RTRnVVlHTmNzakYtTzZHdG5aVDZxZ3NXQUJyUmVscW41MzI1QklCOFJnUG1BdzBPcW1vYS1qb0o1VGd3cXRqVVhHZUFpTV9FTTg0ckFTTU9VLUotdk1ESGE3QjVYcXNXT1FzVkpJUW1PbDlu0gG4AUFVX3lxTFAycVY4MWZRMnpZTnJGSnpRRjdvcTh6VnQ0MEpQeWJXT0VYRVdmdzJLUk9lNDJxOUtZZ2d2U05QbWhHUkxYNFNCRzhBUHc5NUZTc2FKbHE1UDZYd2I5b2lWWkNIZTF0N2k1Y0lOazAtZnVaWktOZFk1WHFCZnhiTG5MdmNLLVhHdmVUVEprSEtjN0ZjN0Nmblk4WGZ3dzVtRERib2V5UTJJLWRHOFNFSHZhdUJ6Z2Q1U0E?oc=5",
+          "published_at": "Tue, 29 Dec 2026 13:00:08 GMT",
+          "lang": "en",
+          "tags": [
+            "インフラ"
+          ]
+        },
+        {
+          "title_original": "USA Rare Earth Is Up 7% Today and 43% in a Week on China Export Fears. What Will It Take to Get USAR Stock Back to $12?",
+          "title_ja": "米国のレアアースは今日7%上昇し、中国の輸出懸念により1週間で43%上昇した。 USAR株を12ドルに戻すには何が必要でしょうか?",
+          "source_name": "24/7 Wall St.",
+          "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLUFJS09tLWJ5aXhZWUNkT1RGUGptYW5aa3BxVEwtVDlkaDJWSkJTbW1YWnZ1OG9YUy1uZGwta2pTZ1RKclpTLThqRUtWOXgzX2JPQUhySm5Pd29vbEZNdVF6N09iMnJVU2lVMjVxSURZTmcyNEZHb1ozcW9pN2NIYldIdjVaaTJLMnZMNXdoMGJnZE0tR3Y2Nms5SzcwTDJrM2hjX0pxeU1GeVlFcXNkZ29lMzNXMGpicU5iU2FyU1hqQk1ic1Y5TGFXVjYtRU5RSWRva2JyMGFYcG5XX25SUnBMZnpIa0tJNE5uOGtmNA?oc=5",
+          "published_at": "Tue, 29 Dec 2026 14:51:00 GMT",
           "lang": "en",
           "tags": []
         }
