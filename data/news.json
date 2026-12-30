@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:36:03.014781+00:00",
+  "updated_at": "2026-12-30T18:38:44.372738+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -8,6 +8,15 @@
     "global_conflict": {
       "label": "世界の戦争・紛争",
       "items": [
+        {
+          "title_original": "年末年始の停戦直前 攻撃激化 インフラ標的か ウクライナで42万世帯停電",
+          "title_ja": "年末年始の停戦直前 攻撃激化 インフラ標的か ウクライナで42万世帯停電",
+          "source_name": "テレ朝NEWS",
+          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsVDBuNjNiTjQ1V0p5MlF2MFFyVFFMOEg0bGFsQ3dKbTZxM1hXMDhRb2NwZ2lHOGdtSHl0MkNTaWctdjlKYkZ4cEN4eTY5YXJuT3dRZkVwRUo4cy1FUG5Yb0Z3a1NLd1NqeGpRd3hwTW9mVWl5NGhEUVpn?oc=5",
+          "published_at": "Wed, 30 Dec 2026 16:34:51 GMT",
+          "lang": "ja",
+          "tags": []
+        },
         {
           "title_original": "紛争下でも守るべきルールとは？中高生が「国際人道法」を学びました",
           "title_ja": "紛争下でも守るべきルールとは？中高生が「国際人道法」を学びました",
@@ -18,11 +27,11 @@
           "tags": []
         },
         {
-          "title_original": "年末年始の停戦直前 攻撃激化 インフラ標的か ウクライナで42万世帯停電",
-          "title_ja": "年末年始の停戦直前 攻撃激化 インフラ標的か ウクライナで42万世帯停電",
-          "source_name": "テレ朝NEWS",
-          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsVDBuNjNiTjQ1V0p5MlF2MFFyVFFMOEg0bGFsQ3dKbTZxM1hXMDhRb2NwZ2lHOGdtSHl0MkNTaWctdjlKYkZ4cEN4eTY5YXJuT3dRZkVwRUo4cy1FUG5Yb0Z3a1NLd1NqeGpRd3hwTW9mVWl5NGhEUVpn?oc=5",
-          "published_at": "Wed, 30 Dec 2026 16:34:51 GMT",
+          "title_original": "トランプ大統領 ウクライナ情勢めぐりプーチン大統領と電話協議「戦争を終わらせたがっている」",
+          "title_ja": "トランプ大統領 ウクライナ情勢めぐりプーチン大統領と電話協議「戦争を終わらせたがっている」",
+          "source_name": "TBS NEWS DIG",
+          "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6S2Z5SmRBWnZWRUZ4ZnlLeFJER3lvTjBxd2I5MWVhSlh1TlpYSXYyVkZXbXItOENxenA5QWxZLVpqZjJOaW9LbFFtRXdjM3FhbldzbUtnUQ?oc=5",
+          "published_at": "Wed, 30 Dec 2026 16:58:21 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -36,12 +45,30 @@
           "tags": []
         },
         {
-          "title_original": "トランプ大統領 ウクライナ情勢めぐりプーチン大統領と電話協議「戦争を終わらせたがっている」",
-          "title_ja": "トランプ大統領 ウクライナ情勢めぐりプーチン大統領と電話協議「戦争を終わらせたがっている」",
-          "source_name": "TBS NEWS DIG",
-          "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6S2Z5SmRBWnZWRUZ4ZnlLeFJER3lvTjBxd2I5MWVhSlh1TlpYSXYyVkZXbXItOENxenA5QWxZLVpqZjJOaW9LbFFtRXdjM3FhbldzbUtnUQ?oc=5",
-          "published_at": "Wed, 30 Dec 2026 16:58:21 GMT",
-          "lang": "ja",
+          "title_original": "UN official calls for stronger protections for children in armed conflict zones",
+          "title_ja": "国連当局者、武力紛争地域の子どもたちへの保護強化を呼びかけ",
+          "source_name": "Jurist.org",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRHpJUE9Dc0pzLWhFTFh3WFNMTWJLbWdzZW1kWF9IUU1YTmt3U2hFMDdRUHJaYldDZGNqWmpMa2lKdnN1OGYyMkJpVUQ3UzZaX2Z3NzN6YlBlOE9uQ2ZtOE05enEwZ2hYd3c5bHJTeUpqYmxaU0lPdDhPaWFBZndwcEJJVFM4N1ZnaUg0RVJIdWdiNVhSYkxqemlJZ0RDanNMV0JvbVR0amd0WG9CTDNrT0RScUd0VjQ?oc=5",
+          "published_at": "Wed, 30 Dec 2026 08:43:26 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Ukraine war briefing: Russian airstrikes hit Kyiv ahead of New Year ceasefire",
+          "title_ja": "ウクライナ戦争説明会：新年の停戦を前にロシアがキエフを空爆",
+          "source_name": "The Guardian",
+          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5",
+          "published_at": "Wed, 30 Dec 2026 12:23:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Ukraine War, Day 1,770: Russia Attacks Civilians Just Before New Year’s Ceasefire",
+          "title_ja": "ウクライナ戦争1,770日目：新年の停戦直前にロシアが民間人を攻撃",
+          "source_name": "EA WorldView",
+          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0VHajFFTU1pTHpkTUl1TU9kRnRPY2IyM3BQQjdQYTl4NkJMQkp4d29McUJmLUpBamlRM1J5N1JXRFdSR0pOazJncHgwYm5oNU9NbWthRnRNMVpxX1Y5Qzk2RUwwZWVMeDRPdXQtbl9MSDB0SmJWWEFZWTN5SGVzMjdmMk52ZEx5?oc=5",
+          "published_at": "Wed, 30 Dec 2026 17:11:19 GMT",
+          "lang": "en",
           "tags": []
         }
       ]
@@ -86,6 +113,35 @@
           "published_at": "Wed, 30 Dec 2026 13:24:12 GMT",
           "lang": "ja",
           "tags": []
+        },
+        {
+          "title_original": "How Rare Earths Turbocharge the Sky-High Drone Industry",
+          "title_ja": "レアアースが空のドローン産業をどのように活性化するか",
+          "source_name": "ETF Database",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2x5Smt6MWlHdERuZkpDcHRJNFdwZUFiN0tNdVV2RC16bjNOcXJYVUdhOWRHY05lUmZmdlFoY2QtU09CaDVHbFFkNGtJdkVjNHdzcV9ZQlN2VWZOaHU5N2tlQXk4R2xIdEFmdkVGeWduMDllaWU1ZUd4UmJZMVBsUEpxUGFUeWJpcF9Ibm1USV9fTlZ1UFNDdmRhQUpfeEJEM0E?oc=5",
+          "published_at": "Wed, 30 Dec 2026 18:09:25 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Anfield Energy bets on US uranium revival as global competition for nuclear fuel intensifies",
+          "title_ja": "核燃料の世界的な競争が激化する中、アンフィールド・エナジーは米国のウラン復活に賭ける",
+          "source_name": "Mining.com",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRXd2djVwbGhOVEItVnZYREVIZjdBZ0hzaUFnWm9meUZHQzkyeUo1UmJWWFB5NHRUcG9ENnhocERWM3NUc1dZRC1CY01HdHpkUVo1aEJEbHUtSXBrTXFsMjZUakpTZXRIS2F1Mm9NdVhwbVR3cGh4eWZPX3RtdGhtQXJBOUM3VWZlTURKTGk4eTdEVDROVjhuWXp4dkxMbU96U0ZlM0U2WXNMRDN5bGN5cXlPenRKams?oc=5",
+          "published_at": "Wed, 30 Dec 2026 15:59:01 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power",
+          "title_ja": "中国、米国、そして重要な鉱物を巡る戦い: 戦略的管理、サプライチェーン、地政学的権力",
+          "source_name": "www.inss.org.il",
+          "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd1VBREF5ZkRjUFRqZldmZTBuWTB6M015WlpoQ3AyZzNhNFA3dGdpb1h0X0dzOXI1aTlzUEJCaDVzY2RvWDhLanNpekxVbmJSbnd6S25qRjA4cEE0bjBwSTRQRjc?oc=5",
+          "published_at": "Wed, 30 Dec 2026 02:39:43 GMT",
+          "lang": "en",
+          "tags": [
+            "インフラ"
+          ]
         }
       ]
     },
@@ -129,11 +185,20 @@
           "tags": []
         },
         {
-          "title_original": "Ukraine - ABC News",
-          "title_ja": "ウクライナ - ABCニュース",
+          "title_original": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+          "title_ja": "ロシアとウクライナ、相互攻撃にも関わらず短期間の停戦開始前にさらに多くの捕虜を交換",
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+          "published_at": "Wed, 30 Dec 2026 17:55:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Russia and Ukraine begin final stage of their largest prisoner of war swap, Russian media say - ABC News",
+          "title_ja": "ロシアとウクライナ、最大規模の捕虜交換の最終段階を開始、ロシアメディアが報道 - ABCニュース",
           "source_name": "ABC News - Breaking News, Latest News and Videos",
-          "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hbGpUQk9QR0hLUktWVHpaTE9CUkxBbUhkM1UzTHh2MGlWUC04VlcxTmhkQko0U01RZWVWNTFMWG5LVkJpTkc1OWVR?oc=5",
-          "published_at": "Wed, 30 Dec 2026 13:21:09 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSGFTNzMzVFpBVHpPVmItZWMydlk3eDZqcV94LTZQY3hPOTNZWDVYZFV4cVFGWmFQYU10TWpKNHRZaEZNR05hREhLa01GVEdqYk1uQ0VKZ0FEOUIzbEw1T3d4dVRNZXZITVFxekFqUUhnVW9lcVJlSkhMYW93a25mUGZGZmJkNzFOMG4xb3lBOEtRZ3VnWHRPUU9zeFJzZXczZ1VsLVFVc3c1eEnSAbABQVVfeXFMUFFHUG9ybzZBUjdEdm12d2hYeG11SUhBaUVNZEQwSWZhR0kzeXJmUUdobjFBbTJjX1pqZnRpajZwSlMzLTV1QmY1U2c3MUkwQVpRTGc2TzNKdXpvbkRUMXNjY1hVVlRjY1J3ZUtFOGhWTXpCR29idVo0OXA4TDl6bEdLb19YS3FaUVVBOVRNRHVrai1MQkdmMjFzY0ZoUTRHYWxRZDFsT1RxSm5sMEJUaXo?oc=5",
+          "published_at": "Wed, 30 Dec 2026 13:33:35 GMT",
           "lang": "en",
           "tags": []
         },
@@ -143,15 +208,6 @@
           "source_name": "WTOP News",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVRGWHVvaTFqVF9XSG1EaFNzbWFFTm9BOU0tNGhHRVhEQ2RSYWVHdWFYeDBVaHZNMmZmQWllUDVON1ZRd3NLd3VHMm5CdHpZeFpVa0FDcjlQZDhaRnR3WENEQTAyeGJRc0tRSkkxRGZVMFluWTNaQmFPMkVQazNHSjR1YkhKbC1PYlg5cFJ3OUwyaU1SSk1rMVM3R05FOTRCREZyTlc3dUFKTGpvQVZDYWZWMko2bk9T?oc=5",
           "published_at": "Wed, 30 Dec 2026 14:21:50 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "YEAR-ENDER - How Russian strikes affected Ukraine’s energy sector in 2026?",
-          "title_ja": "年末 - ロシアの攻撃は 2026 年にウクライナのエネルギー部門にどのような影響を与えましたか?",
-          "source_name": "Anadolu Ajansı",
-          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObTRCUm40TjV1dUVVVUpuakNqUDZRelY0Rnp1WlBCemJ4UTRCNkxITklOTVBuMWlTZ0dZRDdyTGh6Y0dDd3J2TFF5bVBwUWdKUnBFRkpjX2RkN1VGYlh4a0k4MWNVd3hVTjdLMlRwWkZaQ3pHd2tzSDBmM2Rscy1IbkU2c05IdUdKMTFsMF9CX2o0VXpsU1E3eDBVTjlUVk9SR2FVXzNvZDBXbS1VT04wcVNlUFRzTGd3WnFV?oc=5",
-          "published_at": "Wed, 30 Dec 2026 12:34:17 GMT",
           "lang": "en",
           "tags": []
         }
@@ -188,11 +244,11 @@
           "tags": []
         },
         {
-          "title_original": "中東のエネルギー輸送に回復の兆し、安全保障上のリスク残る中＝報道",
-          "title_ja": "中東のエネルギー輸送に回復の兆し、安全保障上のリスク残る中＝報道",
-          "source_name": "アラブニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPWTBxZm9ibks1anZxUTk2LXF4aHl0ajA1dFdBN2dkWjh1MExHYnBKVU9SNVV3elM3SmpwSGNhQlRTREhlYXctQXhKblhNSzBSaDJScUZYOWpxSkJ5UTY2TmEzZ2FpdF8tNGtQN2lUMmxQUDl2SUxRbllUTnNROTM2OTZOYkYtbmQ0X2kyY29XdmpOSnhiSkFJdkZsemlvcUw4QnRwS0VMc0lHRjA2Ump3U1JtbDljRHpobkJKMGpQdkVZNTJ5WHpzRkx3NVlXcEViTnlvZVFNRzdjWDJPdmFsWXdoTmlyb0hDamJxYmFUcngtcTRlN3NHenFZeUxZTTU5anBwRUVac1Z6SlJ1S1NiSG53Znh3Y2xGOXN1T04taEJDZTdpejE4WHhlU3FlVTZHZ052NUllVDhieTV6OXVVRVdCRFRlMTNtak1fUHNjMkpuWVhzNlVXM2Q1OE9CbEYtSEhGZUZoVE1JcDdadktkUlVodzJfd0ZCcmtBVjVqTjREaElzcWg4aGQ3bXN5b0tDbm5xTWxaczJyWFpsSVFPZlBaRzQ1dnBleU8zVzhSb2NwMG5lZDJVR0FCQQ?oc=5",
-          "published_at": "Wed, 30 Dec 2026 01:38:14 GMT",
+          "title_original": "【経済回顧2026】乱高下した原油価格、中東情勢に翻弄 27年も高止まりの見方根強く",
+          "title_ja": "【経済回顧2026】乱高下した原油価格、中東情勢に翻弄 27年も高止まりの見方根強く",
+          "source_name": "産経ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVltNmt6UUJ0RnZZREJVajZNVlJjd1IyMTQ1WHI2QTZCQzdRNjZTTFpDLUY1WmhxR2VRWktlbEVqSFlrUUZTeVU3WWpqSUF3dUM2R09hNDh4TldDUmxOODBMU21CcGJfVUdJRElGclhEWENrejY2N1R5bTZPWmlOYXdiQzNja1I5RzduLQ?oc=5",
+          "published_at": "Mon, 28 Dec 2026 11:27:48 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -206,11 +262,11 @@
           "tags": []
         },
         {
-          "title_original": "Oil Prices Extend Gains on Escalating Middle East Hostilities",
-          "title_ja": "中東の対立激化で原油価格が上昇幅拡大",
+          "title_original": "DIESEL SHORTAGE PERSISTS – Oil’s Iran War Recovery Masks a Stubborn Diesel Shortage: Bousso",
+          "title_ja": "ディーゼル不足は続く – 石油会社のイラン戦争復興が頑固なディーゼル不足を覆い隠している：ブッソ氏",
           "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkhhUjAwdlB6ckdSaEtIT2Q4ODRtdU1aeXZuVy1KZzF4SmZYdVh4RUh2eVl1em5oRURJMVgwcEp3SFJfU25ZU1o2OW9lS1FVQVVaalZwdGJOVlU1eTdoZ2RoV0gtb0VweEpoN0ZYU2NCX21MYTF2M2lESnM1WEJhWHc2VVhpR20yaEtHbFpraVoyMnF6VElF?oc=5",
-          "published_at": "Tue, 29 Dec 2026 22:19:02 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMnBOTlhVV3hFR0xjbEZhVVpMZjZTUGhpaE1hX3k1c0hsamxWWFNpT0JsSjlubk04QnlGMnZpVUpzdnAwZWdrMmN3Q00wdS1hVTlUNUtkZUVYZ0YzZDhpdUpHWDNsNGc3TjFOYWZMWXdDU2w1cjJxWVp3Vk5FUHFNTkpuT2l1TWE5eHFtbjlHakVIcS1xSlM4Vg?oc=5",
+          "published_at": "Wed, 30 Dec 2026 12:17:21 GMT",
           "lang": "en",
           "tags": []
         },
@@ -333,6 +389,15 @@
           "tags": []
         },
         {
+          "title_original": "Ebola in a conflict zone: DR Congo's double crisis",
+          "title_ja": "紛争地帯のエボラ出血熱：コンゴ民主共和国の二重危機",
+          "source_name": "DW.com",
+          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeDVXejBfcTU1ak5SS1pkVTNoUTNQSnc0cHJNNDhTaE9GNWIxWXJyRnNlc2dOREx2SEtJVjcycUNxb0FXTFdocnNESVFRejc2WUVSZ0p5bVIyOXNfaXd5WVdVMFoxM2N2S1FGRk1CZ3lPQTdUYTF6ZEpOWTNVV1Q1bi1BMU5rQWhaNEJrMVVB?oc=5",
+          "published_at": "Wed, 30 Dec 2026 01:00:25 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Special Report: DRC Peacebuilding and Conflict Transformation",
           "title_ja": "特別レポート: DRC の平和構築と紛争の変革",
           "source_name": "Genocide Watch",
@@ -347,15 +412,6 @@
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY24xdjMxeDBvaDBFMmV3WGw5NkM0QklmM3JvbUZ4Z0FmXzR1UHNxTHJCNWUwUVlON0kxcHlkbHcxODdSelBhem5sYXRVLTZ0M19BT0RWY09jWjdfSHk5Qkw5RF93RzRCdzJLcXhaWU9nQUF2YjRBOUsyU2J5T3B2ZWhWLU04aklaOU1wbXZld1lOR0t1SUNpczVWOWRTdlJlYjB4cHU2SGFpaVVMQ015aTV6M3RpMVdobnJ3Uw?oc=5",
           "published_at": "Mon, 28 Dec 2026 16:48:25 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Gemcorp Capital provides $475m credit facility to restart DRC copper and cobalt sites",
-          "title_ja": "Gemcorp Capital が DRC の銅とコバルトのサイトを再開するために 4 億 7,500 万ドルの融資枠を提供",
-          "source_name": "Africa Private Equity News",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR0J2VFQ2V3FYbmxoS3pLeWFJQmUyNkdPdldtc1lRUDNQMnZyLTU0Ymx1RGpDaC1oRkRlTXhzdUlSUmR6S3JMLWlNamNuMHItaVEycTZXRC1kTmswcHQtUDFyUHh6VUJ0LUs1eFB2YW5UVktCaVZxQTQzQTQ2d1FTTVRHazY?oc=5",
-          "published_at": "Wed, 30 Dec 2026 12:21:32 GMT",
           "lang": "en",
           "tags": []
         }
@@ -421,7 +477,7 @@
         {
           "title_original": "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears",
           "title_ja": "国防総省、台湾の恐怖の中で中国の軍事技術は進歩していると発言",
-          "source_name": "Bloomberg.com",
+          "source_name": "Bloomberg",
           "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDhwMmhIel91WEN0emFWX0tESHA3XzVKQVl4OGRsZFZrb0JnVmI2OWQ4dXFUb01xZ3RwNjVjeTVjSXNNNGszY1BqT2pxQUhoRXE0bVNmVlp3YUQtaFJKWVNXS0xROVg0ZGxSdURRd21iQ3plNFgtMXFYTklHRVItXzY3X004aE9ELUx1eHIzVTZjejJwY1Z6bUl0NG1uZ2xUVTRtaFFsZXlKM0ctbUhEck5RTHM?oc=5",
           "published_at": "Wed, 30 Dec 2026 01:16:00 GMT",
           "lang": "en",
@@ -442,15 +498,6 @@
           "tags": []
         },
         {
-          "title_original": "イラン戦争による原油価格への影響、的確に予測したアナリスト",
-          "title_ja": "イラン戦争による原油価格への影響、的確に予測したアナリスト",
-          "source_name": "WSJ",
-          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTlMVWlRSy1RRDdxdHBuUE9SaUFjS0pTYWlWbWtHTk5hWlY2cjJ5Y0V5RUI2dmRPN3FvSk53WDBnZEI0T2FXc0hCUkJCSEl6TFI3dkJ6MmY2anZDLXgtVFAzX1Vuc2I0MEZuM3NFdERDOHNMSDJfcDg2bGNIbmh6dGJLUWk4a0EtbFQwSWRFWk5FSE9ET2hBZlV6MDNoUXVVajl3SnZHMzYzZ1NVU0RPWXgyNlA?oc=5",
-          "published_at": "Wed, 30 Dec 2026 17:23:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "【解説】ホルムズ海峡に続き原油調達に懸念 サウジアラビアを攻撃するフーシ派の狙い（2026年12月28日掲載）",
           "title_ja": "【解説】ホルムズ海峡に続き原油調達に懸念 サウジアラビアを攻撃するフーシ派の狙い（2026年12月28日掲載）",
           "source_name": "日テレNEWS NNN",
@@ -460,11 +507,20 @@
           "tags": []
         },
         {
-          "title_original": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念 (ロイター)",
-          "title_ja": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念 (ロイター)",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHg0N0F2UnNKdTlUNks1RUdubDY0NmZVSlBCWWx3LU5qZUwxaXBnRVJJMFpvOGljTWNFaS1GcmxqXzJjNXVSbnU3RUdyRjh3U001NWFvSlJqQlFfX3JsdlJiY0FuS2NKX0NGNk9iLVZvM3VqcUgtcVJaSVdmdnlKSHJBZDVudEJzT0pEaUZB?oc=5",
-          "published_at": "Tue, 29 Dec 2026 02:16:21 GMT",
+          "title_original": "イラン戦争による原油価格への影響、的確に予測したアナリスト",
+          "title_ja": "イラン戦争による原油価格への影響、的確に予測したアナリスト",
+          "source_name": "WSJ",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTlMVWlRSy1RRDdxdHBuUE9SaUFjS0pTYWlWbWtHTk5hWlY2cjJ5Y0V5RUI2dmRPN3FvSk53WDBnZEI0T2FXc0hCUkJCSEl6TFI3dkJ6MmY2anZDLXgtVFAzX1Vuc2I0MEZuM3NFdERDOHNMSDJfcDg2bGNIbmh6dGJLUWk4a0EtbFQwSWRFWk5FSE9ET2hBZlV6MDNoUXVVajl3SnZHMzYzZ1NVU0RPWXgyNlA?oc=5",
+          "published_at": "Wed, 30 Dec 2026 17:23:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念",
+          "title_ja": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLMEplNkJNbHFMMExHcllwb3VHVE4xVVBub0NnQ2dMcWN3RzN2R0cxY2NPNU05dzFWbzZJdWt0UU02VXpEODFScnpIUVVINWgyVlBPWjdZZTN0LUJRZlBYTWw3OWhLWGEwQ1JHWWltd3BYb016U2czYjdUZ0szN0U?oc=5",
+          "published_at": "Tue, 29 Dec 2026 02:16:32 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -527,22 +583,20 @@
           ]
         },
         {
-          "title_original": "紅海でサウジタンカーを攻撃 海上封鎖宣言のフーシ派",
-          "title_ja": "紅海でサウジタンカーを攻撃 海上封鎖宣言のフーシ派",
-          "source_name": "山陽新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNXVzeXJPUXpzaDRQNFVobGJVYXRQS0xsWHFJMklpVW9jamxCeG9zUUZaa2pVeEVZVmZQOFNTcVdKZ0lrcDl0azJieVVER2xMZ0VmX0Y1aVpZODVMb3AzREg3STNGZGZRMWJPVUpXUXRLV1BlMDAtZDNLdWZ1S1B3ZTctdW4?oc=5",
-          "published_at": "Wed, 30 Dec 2026 03:40:39 GMT",
-          "lang": "ja",
-          "tags": [
-            "海運"
-          ]
-        },
-        {
           "title_original": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告（ロイター）",
           "title_ja": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告（ロイター）",
           "source_name": "Yahoo!ニュース",
           "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zUFQzZkxaNnlsWFpHNTM0WURMMVZGUUpwbGxzek80X2tMZ043UURnNWFMRnB0WmZPM0YwTnRwVjlEWjB3NG9sVzNmcDQ4bjBkR0lxYkJaZkJjY3Q1RGQwOXZ1WHI1dExHVVJSdHpBUWVsNTFmaHVZV0JRNk5kVms?oc=5",
           "published_at": "Wed, 30 Dec 2026 00:12:19 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
+          "title_ja": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
+          "source_name": "ニューズウィーク日本版",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zRDAzZE8ta1FDUzR6emdiT2V4TG9PNEJ4LVdncG9BY3dqWWxrVzFGbkt1UGF3U0k2cjhFRm82Y2NsR3ZWZW5HWks4cXliR281dGY3S1lhYzFfUF9MTElEbjJSUDdHY0U?oc=5",
+          "published_at": "Wed, 30 Dec 2026 00:12:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -852,7 +906,7 @@
         {
           "title_original": "Codelco’s Latest Output Drop Puts Reduced Copper Target in Doubt",
           "title_ja": "コデルコの最近の減産により、銅の削減目標に疑問が生じる",
-          "source_name": "Bloomberg.com",
+          "source_name": "Bloomberg",
           "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSG1EVXkzMWFJYVVLbWdpbF94bnN3WXFpWTlxQXI0b2oyc1RNOUthd25TMEVSaEdtemh2QzYwUC1paGlkSy14YTBpb3RhMzZGcTlBMGRkN0h4OHZCTGt0T0ZtNnpOSDh3elBwaVdBZ0JxUV9Ja0F6REpjOXFMOVNib0plT2trbFJfcXpxRXZCRV9vaVdoYnVMQjhNWDRaVTV0WF9RRkZWZ0xCMTdNMUJQWmEzTnZXZw?oc=5",
           "published_at": "Wed, 30 Dec 2026 15:04:01 GMT",
           "lang": "en",
