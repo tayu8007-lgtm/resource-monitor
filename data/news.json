@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:58:21.184187+00:00",
+  "updated_at": "2026-12-30T08:51:02.182858+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -18,6 +18,15 @@
           "tags": []
         },
         {
+          "title_original": "年末年始の停戦前に“ロシアがさらなる大規模攻撃を準備”ゼレンスキー大統領が警戒呼びかけ（2026年12月29日掲載）",
+          "title_ja": "年末年始の停戦前に“ロシアがさらなる大規模攻撃を準備”ゼレンスキー大統領が警戒呼びかけ（2026年12月29日掲載）",
+          "source_name": "日テレNEWS NNN",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemZVWW1idXJnUExvRjZGMnJNRXUzRlBKeTdONmRGMm40TE5qdHZlaF9nR05tdVN5Y2FBTnZhLS1RYjBscVE3MkVTaWRBRlB2bV9GcjlQcHp5aHNNTENaRXdpX21Fb1JZNnNJd0VmUXZhMU55T2Y3MzdjZXZXNS01R1lTUnE?oc=5",
+          "published_at": "Wed, 30 Dec 2026 04:48:03 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "対米従属の大軍拡と「戦争国家」づくりを許さない",
           "title_ja": "対米従属の大軍拡と「戦争国家」づくりを許さない",
           "source_name": "日本共産党",
@@ -32,15 +41,6 @@
           "source_name": "朝日新聞",
           "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81TDZXT1dpVF8yWXBYQ3NTQjZaYUJHZVZKeUZoWm9YOWh5UFZuRnZIc0Q5RVRQUTYxdzF6WTM1Mk9EeEc0NUpQazZTOGY3eWNfVGVDUmFKWS1kS1hxSUxaVnluTkU1eWc?oc=5",
           "published_at": "Mon, 28 Dec 2026 12:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "西南戦争150年｜連載・企画",
-          "title_ja": "西南戦争150年｜連載・企画",
-          "source_name": "熊本日日新聞社",
-          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wU0JjSUY5RV9xMnljTW0xSUdNWHQxYjctMEZvYkNYZ2UybGliVU13NlBOM3NBWE54NnN5cE5ObEx0WDVwdFg2Q2pOV043MTlNLUNvb1pRX0tzR1g0c3VtaU9kd05yVHlxMFotNkRHX1FVcUpjQ3h3?oc=5",
-          "published_at": "Tue, 29 Dec 2026 20:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -86,15 +86,6 @@
           "tags": []
         },
         {
-          "title_original": "大同特鋼が13日続伸､｢脱レアアース｣関連として物色される",
-          "title_ja": "大同特鋼が13日続伸､｢脱レアアース｣関連として物色される",
-          "source_name": "四季報オンライン",
-          "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fQV9ReEFmN0RLRUdaeHdEZ3loZ0xUdlVQNEZfUDIzQl9xckZnQ3RFay0zaVc3TzV6cm04Q1NzUDJxdVRrQ0dWY1Z2QmloWU13OGRoZnhMbw?oc=5",
-          "published_at": "Wed, 30 Dec 2026 04:07:33 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "LNG船の国内建造再開へ 国が支援",
           "title_ja": "LNG船の国内建造再開へ 国が支援",
           "source_name": "Yahoo!ニュース",
@@ -104,6 +95,15 @@
           "tags": [
             "インフラ"
           ]
+        },
+        {
+          "title_original": "大同特鋼が13日続伸､｢脱レアアース｣関連として物色される",
+          "title_ja": "大同特鋼が13日続伸､｢脱レアアース｣関連として物色される",
+          "source_name": "四季報オンライン",
+          "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fQV9ReEFmN0RLRUdaeHdEZ3loZ0xUdlVQNEZfUDIzQl9xckZnQ3RFay0zaVc3TzV6cm04Q1NzUDJxdVRrQ0dWY1Z2QmloWU13OGRoZnhMbw?oc=5",
+          "published_at": "Wed, 30 Dec 2026 04:07:33 GMT",
+          "lang": "ja",
+          "tags": []
         },
         {
           "title_original": "ＷＴＩ原油",
@@ -151,20 +151,20 @@
       "label": "ウクライナ東部・南部",
       "items": [
         {
-          "title_original": "ロシア、年末停戦前に攻勢 ウクライナのエネルギー施設被害",
-          "title_ja": "ロシア、年末停戦前に攻勢 ウクライナのエネルギー施設被害",
-          "source_name": "新潟日報",
-          "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqSkZxUDVYcEhONjd3MVV2aWZCZ3hzdDdJa1N4cDEzSWNLNFlpUW04SjFxZlBqR1g0bmhsM2FOZElEQ1FpZEczbUJnRi1LSEtLclpmSl9hYUhCMTRIeFE?oc=5",
-          "published_at": "Tue, 29 Dec 2026 20:21:52 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "ロシア軍、ウクライナのエネルギー・インフラ攻撃継続、全土で停電続く",
           "title_ja": "ロシア軍、ウクライナのエネルギー・インフラ攻撃継続、全土で停電続く",
           "source_name": "ウクルインフォルム通信",
           "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbTJ2ajlwdFVWUEc2MzAxd2NoWWgyeXFSRlB2S213VFpoME1CbDlOUTlFVXVQd3JNV0JwNmxpc1YxUkNSNk5UMjhZd3RwOEhOYXQ2eER0djIyV29IakFSM3drY29lTkNrVTZ1THg3MFhPS1BZTS1nOGo1YmdjbVNXSnNCX05oQV9qai0wSXlsX2NuLWxNSTNFU25mcGxpTC05ZEtrU1ExTVdWU2ZBS0xYSFk3QmhOd003MG9raE5PSW9kem_SAcgBQVVfeXFMTndMclFJWWJKWk5vSE13T3NYSEplUkVvdmNDYmFmaU1OVGsxWmk1aXhmN0p6YUJwdU9RdzZnTVhlSVhzTkprRWVBdXE4bi1MakdQQUZMeDVDRnkyRUdZYS1IeUZUZHZ0Z2Q4Y3owLUMwSFF0WE96cWE2dzdvNTMwcExiQXRFQ2d4RDZQZFF5THB2RVdtVXdEdlEwYWdaV3ZBVmM3eEpYbV9lNzVyeEhPc1l6QV94OGx1dl9JNEJaNWpQTndoYW40Uzc?oc=5",
           "published_at": "Sun, 27 Dec 2026 09:13:07 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "ロシア、年末停戦前に攻勢 ウクライナのエネルギー施設被害 | 全国のニュース",
+          "title_ja": "ロシア、年末停戦前に攻勢 ウクライナのエネルギー施設被害 | 全国のニュース",
+          "source_name": "福井新聞社",
+          "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xazZmMGhfNzhjcUcxeHlPR3poUWFDSXRqSUhnUFVLYlVWekRiNG9YMXZ6VUVJNmlScXNHUG9NREFWbW0zN0N4SmdZZHMxUTJXTkVqUXU4Y2p2SkptMlE?oc=5",
+          "published_at": "Tue, 29 Dec 2026 20:21:52 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -196,20 +196,20 @@
           "tags": []
         },
         {
+          "title_original": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+          "title_ja": "ロシア、捕虜交換と短期停戦に先立ってウクライナの軍事施設とエネルギー施設を攻撃",
+          "source_name": "The Washington Post",
+          "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdXlqLVVGMU82V3BCNjVZYWJTTE13M2Y3WUVET1c3bVdHY1BBSWQ1elh6RlFvWkpsMnRfYlZCcF9QRTYyQkFFbEFwamUxaFFMVklBUHVLR3FCMHlFLTdEOVk4UldwMnhZOC1TRFk5aGNnU3dlYkdMZEcyVk9kUTlVd2ZrcGpIeVdONlRqZzR0M3NGS3JPeWQ1SFBNczlSeFpKVmdjMzc0dS04WUE1ZHc5VEI1RDFMMDdyd2NSR0xDU3c0eFRkaTIzNFZiODlpeDJkeWFQaENwN2xmakFMeFE?oc=5",
+          "published_at": "Wed, 30 Dec 2026 08:50:09 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "The ways energy was weaponized in 2026",
           "title_ja": "2026 年にエネルギーが兵器化された方法",
           "source_name": "Marketplace.org",
           "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVFLRk5vNUxMblFrSTg1T3Q4RHFHQzdiczhMM0ttbml1TVRfa2Zyem9naVRfc2YwZkdVQ0w1Z1REQkI3cXU1WXBLSkUxaXVGYkd2RnlHcUxjOGFhd1J1MzBiZk9jWVYxRHQ2TU9YcURhRGgyeTVYZjFGaVBvOHAzZU5hQW5VZFMtMUZTVWhmcw?oc=5",
           "published_at": "Tue, 29 Dec 2026 22:00:34 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Putin, Fico discuss Ukraine war, Cuba crisis, energy cooperation in Moscow",
-          "title_ja": "プーチン大統領とフィコ大統領、モスクワでウクライナ戦争、キューバ危機、エネルギー協力について語る",
-          "source_name": "A News",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3hjZjFhSmRlWTdSRDhnOWNIRjdYMWhDQVRmX3hFUm9BNmRXbGRaWnN2cXo0c3d4TzVrejhQbURtaXZteE9yalNIYWxjSV9hZnhOUXpRcFhJTzZjNmNnV3lCWHp2cjYyQmIwbHFHbHRFTFJtaVBLOG5TM3Mxam1JQjFlQVI4X2JfSlBLc1M1eTJTVjdQbXJiNHRrY2xhQ2ZyMkVmLV9VWF9OcEEwQ3FpZlNBUdIBuAFBVV95cUxOOU9XcW5aSS1WZnJFcFVjN3lublFHWnlHLTVlY2pTdUpCd21IeUhFZ3A5enhMbnNIVV9VTkZ4X0JNSUZxODlWZDVMVmpISl9BSjVlWk0zTEYwUlBNUW5KT2cza2Zfc0U0ZDRhUnZVdjZ4ajgxNE1FMEU5TU1UV0ZERnN5VGpNWXlOdUZicWhnUVBDOFFBZ05zbzRBbHhRdkJ4eFd6c3RrQnVnY3pxS0RfQ0RBa0RRMWF2?oc=5",
-          "published_at": "Mon, 28 Dec 2026 11:25:43 GMT",
           "lang": "en",
           "tags": []
         }
@@ -375,20 +375,20 @@
           "tags": []
         },
         {
-          "title_original": "コンゴのエボラ死者7000人超 紛争で拡大止まらず (2026年12月27日掲載)",
-          "title_ja": "コンゴのエボラ死者7000人超 紛争で拡大止まらず (2026年12月27日掲載)",
-          "source_name": "ライブドアニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41TDRmaUlOU1B2YWMwX3QxclMtNFRDYXJpTUZrUUJ3RENvWjBmOWZ2bnJTa2R6WlY3dGlhVkY4YUZZR1FlQW0yRmtvUVp2bE1lNHNVT2hZTnJjZHNscHc?oc=5",
-          "published_at": "Sun, 27 Dec 2026 11:04:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "コバルト採掘業界は人権の失敗だ――何をする必要があるのか",
           "title_ja": "コバルト採掘業界は人権の失敗だ――何をする必要があるのか",
           "source_name": "World Economic Forum",
           "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdEMtbnN3emdhRGduSUNJbE83b0hfRW9XLXdMV2VoeEdpak5JT0Y3ZGY3QnVtU2lSbUdIUXVHZ0pzSXc0X0VjWGcwVzM4TFZiSFNtc1ZhSjVSejZQUDc0NmdXSlZoRG9tb0FjWnYxYlpQbGZlTWRaVkhsQS1LYmJEWHVPSW1xUQ?oc=5",
           "published_at": "Mon, 19 Oct 2026 00:59:55 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "コバルト価格が高値からほぼ半減、コンゴ民主共和国が11月末に再び輸出禁止措置",
+          "title_ja": "コバルト価格が高値からほぼ半減、コンゴ民主共和国が11月末に再び輸出禁止措置",
+          "source_name": "BigGo ファイナンス",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZeDNoQUFjRG5pLS13bkNnRUk0VGFzaldpbGR2V1NLNVNKLUxpam0wT2JzbDR4MW5qTWpHUjVIODM2cEVNczRqdHB4ZEZJZ09ydEVRZzlIckhySWNtbzFXUlZKcFZpM3lXd2owRndXWEFXNGhD?oc=5",
+          "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -402,20 +402,20 @@
           "tags": []
         },
         {
-          "title_original": "Democratic Republic of the Congo - Central Africa, Conflict, Resources",
-          "title_ja": "コンゴ民主共和国 - 中央アフリカ, 紛争, 資源",
-          "source_name": "Britannica",
-          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0FYQXJtVUNFY2J2RzBGZmNOdW95ZzB1eDV3ZW02V3piY2tVVzA5MUdjZURObmJoRkJETjJWRzlTcUdPZ0wybnNnS2tRTFJDYVkxS2xyQWQwXzNOSnBaUUMtRGZWZHkwTWxiQ0hmdUR2OFhnRndVa05pNnVtVGlqR0J0bFpfdE9RbWdWSDVyV2t2czhKSmVkSHpGLW01RDlQSlhobA?oc=5",
-          "published_at": "Sun, 27 Dec 2026 08:00:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "US-based Virtus secures $475 million financing for Congo copper, cobalt mines",
           "title_ja": "米国に本拠を置くヴィルタス、コンゴの銅・コバルト鉱山に4億7,500万ドルの資金調達を確保",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY24xdjMxeDBvaDBFMmV3WGw5NkM0QklmM3JvbUZ4Z0FmXzR1UHNxTHJCNWUwUVlON0kxcHlkbHcxODdSelBhem5sYXRVLTZ0M19BT0RWY09jWjdfSHk5Qkw5RF93RzRCdzJLcXhaWU9nQUF2YjRBOUsyU2J5T3B2ZWhWLU04aklaOU1wbXZld1lOR0t1SUNpczVWOWRTdlJlYjB4cHU2SGFpaVVMQ015aTV6M3RpMVdobnJ3Uw?oc=5",
           "published_at": "Mon, 28 Dec 2026 16:48:25 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Ranked: Cuba Has the World’s Fifth-Largest Cobalt Reserves",
+          "title_ja": "ランキング: キューバは世界第 5 位のコバルト埋蔵量を誇る",
+          "source_name": "Elements by Visual Capitalist",
+          "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaV9QZnNNVDVyZEZfelhjRHQ4VG9LdGhWT1M4bVNQY0oyYWNjY0VkZGg4SXBsSlF1YzExeXkyTklGZUZocVBwUXVRMG4wbWdjOXk5ckh2MTBYR2pFU29JMHZteUdRZk9rUzhNOEpndk04UU15VDA3NzNJNDBrbktIc2duMFJVWHI3SFZmdUVzMm9CS0F5bjVEZFpwcw?oc=5",
+          "published_at": "Wed, 30 Dec 2026 02:30:41 GMT",
           "lang": "en",
           "tags": []
         }
@@ -447,7 +447,7 @@
           "title_ja": "Book Review：台湾海峡の平和と安定のために日本にできることを問う書 評者・近藤伸二",
           "source_name": "週刊エコノミスト Online",
           "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JeWNXUlBlWHVEdHF2SzVxT1lIQnBFcmM5VkVWc1h1dkQxVEVDOHRpcTluN19zUy1nOS1tZ3Y5dG1zOGc2MUtjRm0zeW9nWDFRT21DMTFkSmVXUkQ0Wk1wOE5nOWFOX2Y3V3lMNUV1MkZwS2Y2cHRiWm9nc2tjTEE?oc=5",
-          "published_at": "Tue, 06 Oct 2026 07:00:00 GMT",
+          "published_at": "Thu, 01 Jan 1970 00:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -480,7 +480,7 @@
         },
         {
           "title_original": "US report warns of China's expanding military capabilities, rising military pressure around Taiwan | World News",
-          "title_ja": "米国の報告書は中国の軍事力拡大と台湾周辺での軍事的圧力の高まりを警告 |ワールドニュース",
+          "title_ja": "米国の報告書は、中国の軍事力の拡大と台湾周辺での軍事的圧力の高まりを警告 |ワールドニュース",
           "source_name": "Hindustan Times",
           "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTmlNODc2NTU0SHJFdmlPY05POTh2N256eWd4Uk5BbWdRV1hJVkVwS2VnQTFaZHdnRDBub1NJdVFwaHlZVFdvZnFIZkIzWVV0SWhLTmNJMHNPYlhzMU9TOXdHVkE1MTF4RFJJcmdNNHlJWUVLdFg1a0F6WG9UMU1aZ0ZQT1RfUGdXVGpDWlRmbUVidGEyNmQwUHRZNDVEM252RzQyZXRrRjRxSjhBSnk1MF9ObFpKbFJRQ2stSjd3SURKMmt4ZjNha0o2dU5pNk15VFhLaFJyX19kT0dGcmZ2LVBfUVZlcHk5dkZvS21mejDSAfYBQVVfeXFMUHFaaFQ3Z3BYNU9mOHlVYVNIVjJaR0FUc1RtTDZxdUJRQlpubVM4eDNfS283cVpPN3NkRXo3blRqMnc2Rkc0a0RSRFc2eWdGMlVGaS1YaEdHSm9pRDRkOUl5UHRFMU9iX3poMnNtblBTdWZLLUFfY1ZWNFZhbDFnT0dhVHBxX1ZwR25RMnhtS0lLQXRfZUI4bkh0OWpTRGFLWmpwR3dUZXNTLTk2WmZ4bjlPeW9HZ19keFFaVi13RlJyRVhlZFB1eGdUeF9HYXRRamZIdkpNaHU0TlBxb0p1eUVRZjZoSEpXXzY4Mlk4RXpiVXNWajZn?oc=5",
           "published_at": "Wed, 30 Dec 2026 05:29:53 GMT",
@@ -529,17 +529,6 @@
           "tags": []
         },
         {
-          "title_original": "Oil prices dip despite Gulf tanker attacks",
-          "title_ja": "湾岸タンカー攻撃にもかかわらず原油価格は下落",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-          "published_at": "Tue, 29 Dec 2026 22:33:19 GMT",
-          "lang": "en",
-          "tags": [
-            "海運"
-          ]
-        },
-        {
           "title_original": "Iran Says 3 Oil Tankers Struck Mines in Strait of Hormuz",
           "title_ja": "イラン、石油タンカー3隻がホルムズ海峡で機雷を攻撃したと発表",
           "source_name": "ASHARQ AL-AWSAT English",
@@ -551,11 +540,22 @@
           ]
         },
         {
-          "title_original": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
-          "title_ja": "ホルムズ海峡を揺るがす新造タンカー攻撃で原油価格が上昇",
-          "source_name": "Crude Oil Prices Today | OilPrice.com",
-          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM19iT2Q5akVsd0JTaHZYYVB4dEFSejJiQnNUcEdPZE9mMlBra1lIWlVsOTR6T3NCNHhsUzJESklFVEkyX2hJaU9MajFRM3BiVDVQYWJLMV9LeEtHSW1XQUk0X0M2RWM1NFNoeFRiaEp0cWxyUzI5RGZ1LWNYY2phSUxhSWt6SnpKT00tNE9YUFBlN0Q2QWFWbGxobXNrVjR6T2FpSHZYcHNjS2x6V05DQnMzVVA2QTA1T1ROc1l30gHDAUFVX3lxTFA1WUhkZ1k5b0g4WjlhVGgxX2hqYi1iMEJKc0RvcWxqRDEybmtxb3RjaGVHN3ByaGIxSU9sQTBXWDI2UXFITXBFZy1FSDVkR2FMbUpULURaanFzZGc4Y2tqRUFrcHVTc1RHOExJOGNWR0FTVFBNSzhJREhDeVFjNV9NcjJqNENfNHBjR1pLYmd0Nk1KbERqLTFYSmZ1b1RmWVJNaTBsNDFyc1BHY09aa1dYaHNha2lyVjNob2lyUzJYN2RDZw?oc=5",
-          "published_at": "Tue, 29 Dec 2026 06:30:00 GMT",
+          "title_original": "IRGC Reports Explosion of Two Tankers Smuggling Oil through Hormuz Strait",
+          "title_ja": "革命防衛隊、ホルムズ海峡で石油を密輸していたタンカー２隻の爆発を報告",
+          "source_name": "Tasnim",
+          "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlotMzlOYmRkZzVCejVTcVJMTGF0Z29hSE5Nb0R4QTdMNmF3d3k4MnNBa3FOMjd0SGV2aC1UbVZ3OVJtbUVwSlNMRUFCU0tEWjRqYVNqSHR4UUk2eUl2YkpSeEF1X0pfeHJ2UWo3LUJkN1Rpa1lldUxzRnRGUnNTVE51RFRnS25kTFhPb1RLRExkNkpiWmNRMjBySWw0N0FEY2ZGN1p3T1U0QXRRZS1fcmxDUzFpYTFXY2NIMVo2RTFTdGIw0gHKAUFVX3lxTE52WW50THo3bGRZZmkxaFZGX0UzRnp1cVNYblNVcF82Y3hBYzlYWTBzYzE0T29sd0ZuV2Fyd2JVaGVaOFg2ZGM0UjNoVGFvTDdvMEtQbGJMLXE0SnpSenRtbC1pZnZHSzR1RGhESElCUXpCMDR3WGt6UXdaWVZ6dXJHYVI1djQ5a3VOLWIxbHJQaEtMWkstaDd4OUM5WHBhbTVuSGRMMl9UWU52LW5ES2JmNHBrcmlXX0dFRWQ3Y1Vyd3VHcndPckYtS3c?oc=5",
+          "published_at": "Wed, 30 Dec 2026 06:08:15 GMT",
+          "lang": "en",
+          "tags": [
+            "海運"
+          ]
+        },
+        {
+          "title_original": "Two oil tankers hit naval mines in Strait of Hormuz, IRGC says",
+          "title_ja": "イラン革命防衛隊がホルムズ海峡で石油タンカー２隻が機雷を直撃したと発表",
+          "source_name": "AzerNews",
+          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43akF0dmZnZUMzSDhhc1IxOG1nVzVaS3hWMnZ5UGV1UjNJY3hxVE1FRHRhS2JnWXZ3Z2hCSFRTM3ZZQlotYlJHcUpydnZCTTlkQ240Uw?oc=5",
+          "published_at": "Wed, 30 Dec 2026 06:14:00 GMT",
           "lang": "en",
           "tags": [
             "海運"
@@ -585,6 +585,17 @@
           "tags": []
         },
         {
+          "title_original": "フーシ派、サウジのエネルギー施設攻撃を主張 紅海沿岸7港に退避警告、タンカー被害の報告も",
+          "title_ja": "フーシ派、サウジのエネルギー施設攻撃を主張 紅海沿岸7港に退避警告、タンカー被害の報告も",
+          "source_name": "NOVAIST",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HeXh5d0p1c0NLLUhMcFlnaHZISzRnZWhyUExPNllVenk4eTZaTjIxUDZpR1Z0NlU4azhjZktzVnUycEp3UFNjcGwwV1VoTkpzblJybS1nb3RoTFE0ZndjM2d5YTlsQ1ppOXc?oc=5",
+          "published_at": "Wed, 30 Dec 2026 08:02:46 GMT",
+          "lang": "ja",
+          "tags": [
+            "海運"
+          ]
+        },
+        {
           "title_original": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
           "title_ja": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
           "source_name": "ニューズウィーク日本版",
@@ -594,17 +605,8 @@
           "tags": []
         },
         {
-          "title_original": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
-          "title_ja": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
-          "source_name": "Infoseek",
-          "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nQ2pZTXF6VUZGRGNmMTRKLVlXbGpEclo1clJtSWp6V3psSTVfTXhTN0dMeVB4TFVhQk5kYzF3MzlzdVo3cmtEazJwVG9IdkNTbm9Tdk53cU1ad05vSzM5TFh4TmJIeUNkNGdaVW9B?oc=5",
-          "published_at": "Wed, 30 Dec 2026 00:12:19 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-          "title_ja": "イエメンのフーシ派、サウジのエネルギー施設への攻撃を主張、紅海の港に警告",
+          "title_ja": "イエメンのフーシ派がサウジのエネルギー施設への攻撃を主張、紅海の港に警告",
           "source_name": "Al Jazeera",
           "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5",
           "published_at": "Wed, 30 Dec 2026 04:31:16 GMT",
@@ -613,10 +615,10 @@
         },
         {
           "title_original": "Houthi-run organization calls for evacuation of all Saudi ports on Red Sea",
-          "title_ja": "フーシ派が運営する組織、紅海のサウジアラビアのすべての港からの避難を呼びかけ",
+          "title_ja": "フーシ派が運営する組織、紅海にあるサウジのすべての港からの避難を呼びかけ",
           "source_name": "The Jerusalem Post",
           "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zanh3YmxhRy1mdmI0blFMTERIZ1gyTm5ZeElpOHpyUkVBbU43c2ctUlduX0c0VDlYY0hkZW5KS0FBZDRyWnh2S2ZmakswcE0wSGRaX2xOb1p6Z05P?oc=5",
-          "published_at": "Tue, 29 Dec 2026 22:42:46 GMT",
+          "published_at": "Wed, 30 Dec 2026 02:26:46 GMT",
           "lang": "en",
           "tags": []
         },
