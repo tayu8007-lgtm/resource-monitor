@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:06:58.518868+00:00",
+  "updated_at": "2027-01-01T09:42:35.419980+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -36,11 +36,11 @@
           "tags": []
         },
         {
-          "title_original": "イラン外相「戦争への準備整う」、外交努力も模索 米は攻撃再開含め検討",
-          "title_ja": "イラン外相「戦争への準備整う」、外交努力も模索 米は攻撃再開含め検討",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2o4ajdpZkVUYXFaR1VsX3ZLckg3ckZfUUJUQ1NhTW9NVHdkWGNLNWZfRng0cUltQVFwMFZWUEdpNkdUcDBkU1Ryck5tRk5hcEQ4Sm5IZU9Cc1JFakZpdHpqaGtNRkVLbDI4ekhhdDBLZ2ZuZXMzZFE3d2N4UjFHUjdmSDQ4ODA?oc=5",
-          "published_at": "Fri, 01 Jan 2027 00:46:50 GMT",
+          "title_original": "「戦争のグローバル化」にどう向き合うか 厳しさ増す日本の安全保障環境 防衛研究所研究主幹・兵頭慎治",
+          "title_ja": "「戦争のグローバル化」にどう向き合うか 厳しさ増す日本の安全保障環境 防衛研究所研究主幹・兵頭慎治",
+          "source_name": "時事ドットコム",
+          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zTjRvck53VGk0ZW5FMHkyRGs5OUJUamJELURTY2NodnZINC02S1VuZWtEc0JDTG1BamxoNC1HYnBTaGM5MjVSV18xWE9MQ0x0S1dQNA?oc=5",
+          "published_at": "Fri, 01 Jan 2027 02:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -63,11 +63,11 @@
           "tags": []
         },
         {
-          "title_original": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-          "title_ja": "イランが地域協議を求める中、トランプ大統領、イラン攻撃について「差し迫ったものはない」と発言",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-          "published_at": "Fri, 01 Jan 2027 02:59:49 GMT",
+          "title_original": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+          "title_ja": "ロシアとウクライナ、新年2日間の停戦に入りさらに数百人の捕虜を交換",
+          "source_name": "AP News",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+          "published_at": "Fri, 01 Jan 2027 07:13:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -119,6 +119,15 @@
         {
           "title_original": "Oil top gainer among commodities in 2026, precious metals take a beating",
           "title_ja": "2026年にコモディティの中で原油がトップ、貴金属が逆転",
+          "source_name": "Reuters",
+          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+          "published_at": "Thu, 31 Dec 2026 20:21:17 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Oil top gainer among commodities in 2026, precious metals take a beating",
+          "title_ja": "2026年にコモディティの中で原油がトップ、貴金属が逆転",
           "source_name": "Mining.com",
           "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVF5amxDRWhNaTVYMVZHS2VFM25fM0tfYU9YZUZnY1JkNGtvam9mQ3RiZVFSU0xsb1pxVk0xTVM2V2VVdldNM3N0MTBWdzFDOFFrUmpxeHM4ekZ0Si1tX01Fd3NQU3hXSEc3SEtvVDNCSHg1dnJpejRTM0ltRWxTbFpLM1lvUGUtV3pSUURhckFSSGN2RHlleGdwbkJKN3RT?oc=5",
           "published_at": "Thu, 31 Dec 2026 21:19:18 GMT",
@@ -131,15 +140,6 @@
           "source_name": "Asia Times",
           "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcEJqWjR2NkF2dHA5cUd0SVZ4cFloWmpKbkVCa1U0Y3pJLU5WZG8yeTZJSTQ0TmlKZFBXNDdDcWRKaHFFVnE0dXB5dk40cEZyejY4N0pON1RFTUdnNEhVZDFDbG13V1B6VWVWRHp0bm5NM1NjbXZqS2ZEZjluelJpcF9oajA1TmNNeFZ1T3dvS1ZidWpoV0s0V2RqZw?oc=5",
           "published_at": "Thu, 31 Dec 2026 22:35:07 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "How Rare Earths Turbocharge the Sky-High Drone Industry",
-          "title_ja": "レアアースが空のドローン産業をどのように活性化するか",
-          "source_name": "ETF Database",
-          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2x5Smt6MWlHdERuZkpDcHRJNFdwZUFiN0tNdVV2RC16bjNOcXJYVUdhOWRHY05lUmZmdlFoY2QtU09CaDVHbFFkNGtJdkVjNHdzcV9ZQlN2VWZOaHU5N2tlQXk4R2xIdEFmdkVGeWduMDllaWU1ZUd4UmJZMVBsUEpxUGFUeWJpcF9Ibm1USV9fTlZ1UFNDdmRhQUpfeEJEM0E?oc=5",
-          "published_at": "Wed, 30 Dec 2026 18:09:25 GMT",
           "lang": "en",
           "tags": []
         }
@@ -194,11 +194,11 @@
           "tags": []
         },
         {
-          "title_original": "Russia and Ukraine begin final stage of their largest prisoner of war swap, Russian media say - ABC News",
-          "title_ja": "ロシアとウクライナ、最大規模の捕虜交換の最終段階を開始、ロシアメディアが報道 - ABCニュース",
+          "title_original": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News",
+          "title_ja": "ウクライナ、1,000機以上のドローンでロシアを標的、サンクトペテルブルクの石油ターミナルを攻撃 - ABCニュース",
           "source_name": "ABC News - Breaking News, Latest News and Videos",
-          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSGFTNzMzVFpBVHpPVmItZWMydlk3eDZqcV94LTZQY3hPOTNZWDVYZFV4cVFGWmFQYU10TWpKNHRZaEZNR05hREhLa01GVEdqYk1uQ0VKZ0FEOUIzbEw1T3d4dVRNZXZITVFxekFqUUhnVW9lcVJlSkhMYW93a25mUGZGZmJkNzFOMG4xb3lBOEtRZ3VnWHRPUU9zeFJzZXczZ1VsLVFVc3c1eEnSAbABQVVfeXFMUFFHUG9ybzZBUjdEdm12d2hYeG11SUhBaUVNZEQwSWZhR0kzeXJmUUdobjFBbTJjX1pqZnRpajZwSlMzLTV1QmY1U2c3MUkwQVpRTGc2TzNKdXpvbkRUMXNjY1hVVlRjY1J3ZUtFOGhWTXpCR29idVo0OXA4TDl6bEdLb19YS3FaUVVBOVRNRHVrai1MQkdmMjFzY0ZoUTRHYWxRZDFsT1RxSm5sMEJUaXo?oc=5",
-          "published_at": "Wed, 30 Dec 2026 13:33:35 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2JBZHpJRmxSRjRlVUdPQ2t2M3pnd0tOREZENS14dm5PcmF6cVM4dTVELUthZ3NDeGpmLVdGbktVRWJrM3FSc3JUYkNqS3BId2w2WnlvVmxEa1BFbXBwNHZfSWczaDl2X2hwRXVzOVpBNmhBZTA0emRkWUl0ODBBOUJ5YldURk52T0lrVUZBN3Jjc25qN0tJSEdxRVBBSnhEblp0TTNZZ1VUOURERkHSAbMBQVVfeXFMUHFoVzBiVmVUUDl0QkJxczhQUXRSblU2R1JobUI1bHE0UGFLQkpIdlJlWXpFTHV0YUN6akUyNllaVmNYQTctS2FObGU1dy1zV3hXUUlpNkw3MVhlaU5aREp3QjBLTXBDNzE4Y1dqZ21WR3JwU0JrOXZZRlN4MWR6aDY4Q2dtSlVxVGpLODNMZVF0S01EZm84djNsMlQ1b1AzV0ZWU1JtM09sU1ZLbjdqZEV4UFk?oc=5",
+          "published_at": "Fri, 01 Jan 2027 08:08:32 GMT",
           "lang": "en",
           "tags": []
         },
@@ -253,20 +253,11 @@
           "tags": []
         },
         {
-          "title_original": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-          "title_ja": "原油価格の高騰はイラン戦争の経済的損失を思い出させる",
-          "source_name": "The New York Times",
-          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
-          "published_at": "Thu, 31 Dec 2026 21:06:10 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
           "title_original": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
           "title_ja": "イランが地域協議を求める中、トランプ大統領、イラン攻撃について「差し迫ったものはない」と発言",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-          "published_at": "Fri, 01 Jan 2027 02:59:49 GMT",
+          "published_at": "Fri, 01 Jan 2027 09:23:20 GMT",
           "lang": "en",
           "tags": []
         },
@@ -276,6 +267,15 @@
           "source_name": "ABC30 Fresno",
           "source_url": "https://news.google.com/rss/articles/CBMi4xVBVV95cUxOaGdvUXBqS21KcFJIejMtRDl2R1k1bnBaQkNvQ1dNc3NaLVExUldaOVU1ZF8wbzl4SkpmM0hNM0pSX2g2dFpJTGc5Wl83cVUwQzRxcThiTVFqSE9TS1o0ZzZUUHFvUXliUC1lUXJvNzNTZGd3TGZWdTNKSjhQdHNUZkRSZ196ODRLT1NIVVlzLTRnbGxtcGFpUTdnQUM5VzRRNm5jSHJUdWFQNDQ0bE9rSVJzV2tzSW0zSGtzb3RxTTVfRVdDYjNRT2hkVDhUbG41S2E3Y2xsLU5yX2hnWjYyR0lNSXVXb3h6RHFvNXhKWkUtbHBpdWpDYU5mM2dScDZsbFZ6d2VGT0pLOVVVZzcyNlp0QXJfRGFNamJ1bUN2cVktODljQTJJQVRiZ204X2lMWDdhelBkNDZZc0ZYOHYxUmdiWHdpcUVuY3BiU0ZwdXhrOXZZbjFaREVQd3JaOEhsUzZaaTBWeWJVZmJqalNRMmtRUFNXTUpic3NvbVNtRjgwUERxUEUyejEyNkd6QXNYdnc2S25jLWx2XzhjNUNrU29MQmRwbGhDS0JhZ1J2aHozMWVEY1FLcHIwb2NVZFMzWFlVYjJXc3BtTWhSNWdaWjZHcHF6NzJ3UmdvOUQxcVNMWF8zY2Rwb1NTSjNYYTNsUnR2MUdZaGRhd0RNczVZUklRUVdfSGNSaEs5b3A3X3YtZmhfbU14cWtQOExLV0FqX296OHFac3FoT0Y0Vm5EaEwtSmVFZUg5Z1RPMkZESC0zUlZIQ0M0TzBHUmppeXpBbUktR1hTdnl0OHkzaUowTUFsTGxvdF9hS2lpeUFNODFrTmJQY2FMbGlIZ0pFdVcxaUpMVERlS0ZuYkFmU1FGdEw0S1dsd3dJSkxmbk1remdha09FSXg2emVCMnplX2szbDdEZUFfdWtleVd5SUhUQUpkak5yejZfQXhHZjJuaktwNDNQQjdmOWRqRnhJLTRqLUFITjBsQ3Q1Z3FoMHBfUk1YVU9SZGoxM1lyQXFnNy1vamtLcms1MUExb1JEbGZoRG1lNEhhcmYySTlhSVYzSzN3RmxOUkVpTWRCUV9xN1dKTHRCd2syNk9rd1h0UFJxYjFYRkx3NjQzNWZFUURxQ1ZVeUdxNHVUNzRJRVc4RVpmTzExU3g3VTRoWERBMVdBUFVYajBBZWxXdFhFV2FKLVlrSGJwVzM2a3MwYnkzaVNpeFRmSDJzRkJtUUVSQzdHLXFkWnJpUVRENkRfa3hUODBmUFk5Vi1nU2MwVEJQdHBXTjBoYmdEUnJtajNIbW1JTkh4MWYwS3R3TzN5RF9ud1hGTHhsbUZ2UkxjbmZXMnBZQlZIR1lTQ0Y0TU92amNnZ29kZzdPeXVOZUsxYUx6eXByUDVRcnVka3Mxck8tLUNnUWhOY1p3aFNneEJ2YTBpRXJSN0EtOU5iLV85VTQ0UEdKTHRsVWNyVzRKQkJvZE9PQ1UtdjExdkVnVFFUY2N2cGl5NVBRM1prTzVkREdUamJSdnJkTVFjMUE3SnZtVzJRcXExbkl4M05xU1lrZEFrc2tMVVh3NVFkSmk0bGNVejFLMFlFaVZWd1IwdWtUWnFhY1JvVHRWYWtCejBBd2FtbmFKMWp5U1VMbFFDcUsxaWZtWVdCNjBmaEdVVWQ0Z2M4YndFTzl3eUFMbVlDOWg2NzZaLVEzNWtSV0l1QjNpT1VxOFFJdEs1UXVwQ2MybEVlcEYtZ1ZUY0ZnTFZZM1gzNnZTZFpTRXYxLWRvVWZSZjV6ZE1ZX2V0M3g2dXYzTUlKY3YzUGJKQUVYUi1VcUl1elFLa21uNjZLLWdMMng0LTdLbHM4SkRIcXdKWS1DUTZnNXZWZWdRUEhCYVRNWUJCbGpYcEFXQ0ZnRVBSaVZraURCVU9ac3hPZmdMdDJoeGN5Yl83YUdSVGpMLV8wSU8xcWVhWEp3OHRBWGI3MUdDMlRKME9JcEJ6Q1Zyc3ZnY1lCNGhtck1QRDYtZG5sRzd1SWV2ZnZyUWNGUGpsYUhsSnZhRGNYaE5jWUxWa3VscEh6ODI1Z2hZaGpYQU0xcFIyRTlNTTNTT1FRRVM4amVUelVmQzlLaEZTS2twWUNrOGNxTkNmYnZDM1U4RFllUURfanJCanVXS2xVZ0gtSy02RGNja0RwbUl2VzZ0blBJN2lVdkJTZFJsTEw1dDN0Vm9MX1g1NXF2MVlyRkhXZHVzaWNNaWVWd2NUaEhTd2ZqRThObzdSQXBGZDhpRS1NRFZuWEh6cThyYUR3ZV9mRXhGRkV4UnlaWjQwWVIxbXJDNC1GaU1zMG5FRUxBRjY2VzM3WEF1Qzk3eU5qM05IWElCVm1lMXU4Wm5MVXJsckVmU0ZwaXhTeVk2VE1mdzhaQ1ZKekc3MnpjZnN1MjhOVEZTdTY3aXRsLXdmSEdSZlpMMktGaXJYdFJzaFhUYXRpbXFEYlJCZlZIdzd0a0RsQlY0bGVvb1FNN0c4b2lucjFjemgzLTJSTVB0UlMwWW41Z3dnTFZmUk1hcmdPT1QySTFmbTBIYVhXcU9UVWpWWXlkZ3RUcllaTHc1ZFZETHRpVUU0NmRFX2VKS0FjbUIzS1c2NXhDU3FNbC1IbWJiZk9KajlrNDA2eDdISGpoRUloajNGMzZyMEptSThBOWNwWEtRSjhIYTNMaWVNWk9WYl9WYnhCVmRMZGxoU1lIY0ZIQVVBOWxNa09VWEUzdTZiR1FsNmg1OFo3NVQ1VXRFTkZNWFpxVGFDOEFhdzkzOXpZeXVJVVRWTzA0MFp0RFZXWllEb1VSREZoanptQzhwaERqeTA1TUpZWDN6TTBCUk1sMThxbE5qUWlTSjdNLVlJMmlQSkNoa2lvMlk5bVpWeUZfeFRNSlBfWENqMzMxUi1KMV9UVmltd1RwWUZBR2pnWElXVmUxMmRFTE5wS29tcGlfV1FTaXlDdUIzdE9TbklTLW53RkRlQmQ1eGJrQlZFTTEtM0tRaTNvWm5jLV9WMlN6d25OTzlGeUo5Wm5Uc0hOZXVXX09VcUV4c1dYbUtnREM3X0NGOHZ2T1hKaW94TldwNEJPWmhUb0xsRmRpNHJZd0NEWHB3Zk00VE5wV2xiMURGNHZVUlFHQk5PS2ZGSjB2dVRJZnFBLTdfSFZoaUxuaFhqbEhOb01nblpuU0oweUFUYzRIX08tdnFORDdqeUJDbHMzSVlvZl9rY00xbmNuWThlQVNneWotNzQ3RUdzajVNaWYwel9SV2hLVzBPS05xS0dLdDgzbHp3NEtsbjBvaDFCTmJzX3c3b24xSU0yanFKRzJDNVA4ZnRRcVJSMzFFTE9KZ0xUSlRidThUOUlhS2Q2YkwzZTRpWlhtUTdVaWZGRXRoa3JoNFI2eGREd0FRTXlwLXI3S1pFSmhZSk1zNUU4Zjl0amx5MmVKOEdiNzFxUjlVVWkwWFRxOWRtRjdMcU1xWDNmOXB5TUZIcHM0TVVmSVd3WXhEQ2h1VDV4cHl4eUJhR3ZSR2FJeVNnSUMtaGVpeDVGUXR3TjBKMU5KRHZhUGhYcHdmNldKVUU3LWZqdWpCdUpia1hGQ1Y1TGxQZV9yRmI3Nm1aRThmMlRuMWdabERtc1FZS1lGaFc3QnFoQTNsYjdOUGZLLTVlYlQ0T3ZTWjVlNFd0emNRZ1MyY3dYY01mZDBnVEtpZEhpa0dkZmQwT2tXZkxQTEFtWUlMSlo1cTA?oc=5",
           "published_at": "Thu, 31 Dec 2026 16:36:25 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+          "title_ja": "原油価格の高騰はイラン戦争の経済的損失を思い出させる",
+          "source_name": "The New York Times",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
+          "published_at": "Thu, 31 Dec 2026 12:08:49 GMT",
           "lang": "en",
           "tags": []
         }
@@ -339,11 +339,11 @@
           "tags": []
         },
         {
-          "title_original": "Niger’s Expulsion Deadline Arrives for Thousands of Mahamid Arabs",
-          "title_ja": "ニジェール、数千人のマハミド系アラブ人に対する追放期限が到来",
-          "source_name": "The Defense Post",
-          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEckxjaDNuNkl0ckNwb3Z4UTJuVmI3ZzRMcGRzT0hRcnNnZFRxSFhIR2ExNWQ1emFzRzZpOC0xSmFlNUlBX0J1OHdlVkozOFJSa3hBVzhVUVR6MkhwVWNOV0ZJWExKdE1aUkxYTWhHcFVZak8zOEE?oc=5",
-          "published_at": "Thu, 31 Dec 2026 10:06:38 GMT",
+          "title_original": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+          "title_ja": "少数派アラブ人数万人が大規模追放命令を前にニジェールから逃亡",
+          "source_name": "The Guardian",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRlNzck1mRTBHY2s0X1JjRjJ3dlF0bGlLR1dFNlRaM2lnZEV0RFBxdWFiaFl2NEZfS3d3NlJJYnBiR2lPLVF3TmtRWGJiVVY2MHQ3Q3JfVzdDaEZ3WDZTQmx4blZNWUlVMTR0TUNhajN2Y1VHSWFMUUpob2tjQk5fODY1bjAtWTdObzBpQ1VTRGZudjgwdzdrcFZGNzM?oc=5",
+          "published_at": "Thu, 31 Dec 2026 05:00:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -390,19 +390,10 @@
         },
         {
           "title_original": "Rwanda deepens role in Congo conflict despite peace push, UN report says",
-          "title_ja": "ルワンダは和平推進にもかかわらずコンゴ紛争での役割を深めていると国連報告書が指摘",
+          "title_ja": "ルワンダは和平推進にも関わらずコンゴ紛争での役割を深めていると国連報告書が指摘",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2VyMkp2OVpJVTVOLWV0TU1oZG5vOVN4NUVPaUxSVW1xaFVkVk5idGxtLXdaTXdRWTJ1SzRZd3FpTzRiZmh2REZFUVp4U2JmTzZwQVJlczMwVU1td0cxS2oyaUVQM2dfRnY0bmYyMWFvaXJ5Unh4LTBJWlVuY3k2ZnJoMTd3RU5LYXZnek9iWG9UeXV4VnJCRXpqcTdXT2FhcVFjRlp0NUZNQjBYeW1UZlJtTVFyTkl5?oc=5",
           "published_at": "Thu, 31 Dec 2026 22:24:58 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-          "title_ja": "コンゴ民主共和国、反政府同盟が戦闘の「人道的一時停止」を発表",
-          "source_name": "Al Jazeera",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWldzQndZcGxZbHFOWkh3Q3FLTmdCXzJ1T25PMGd0RG5fY2VpYnh3ZU5Fak9YcVNzN1hXdE16YWRWd2RoeVY2M282a3l2TVA2YzhraVVQeC1rYWh0aHRQdGRWc0xSUlhTUVVMdE9HbTdfVUdweFJmci1DNUd3NTdqeno0M193eXBSWmcweGdQQzhZVkxsSUZUMFIzWmJWVHlTa21FaEQ3bGbSAa4BQVVfeXFMUF9LRFBBcDhxX00zdk0xRW15Zzl3NUhzeUsxMG9aVnVOWXpMMDRiSkpHdTY0bW92SU9PcUhKR2VOWnAyNFVaTnFqSjg4SldieXFhdy1PMmlKRWZqU1EzV1ZnTW9nSGNXTkNfY3FaeTl4SzFfQzJUMmc2SDhJWlhVYTA3bGVOYlJ4bk12TkNSSG5BY3plaER6dmNNOFJld2RSb0ZWdzVfM1Zod2JqWDVB?oc=5",
-          "published_at": "Thu, 31 Dec 2026 23:54:16 GMT",
           "lang": "en",
           "tags": []
         },
@@ -414,6 +405,15 @@
           "published_at": "Thu, 31 Dec 2026 13:39:54 GMT",
           "lang": "en",
           "tags": []
+        },
+        {
+          "title_original": "UN Report Accuses Rwanda Of Expanding Military Presence In DR Congo Despite Peace Deal",
+          "title_ja": "国連報告書、和平協定にもかかわらずコンゴ民主共和国で軍事プレゼンスを拡大しているとしてルワンダを非難",
+          "source_name": "Arise News",
+          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFN3VVNvWnVsZjAybXdTb0x4UE5PN25oZi1icFRFMnN0MVJIUk1JMWk2Z3I5X3o0S05HNWliWXRJMlBsSWN1T0pFdlVfZXFNSWxwTGh6Y19Va1EzRWNGTnNVbVpTWXpzS3FZVXJGTEJXZDRqekY0T0ZTaVRjSmtFMnoxSEVBLVVZa3lxbEIyUm5ITXBPQlpYOU13bzE2VmFvU1JldHo5SXJlS2NJ?oc=5",
+          "published_at": "Fri, 01 Jan 2027 09:00:09 GMT",
+          "lang": "en",
+          "tags": []
         }
       ]
     },
@@ -421,20 +421,20 @@
       "label": "台湾海峡",
       "items": [
         {
-          "title_original": "台湾海峡での開戦が米国経済に与える衝撃、研究機関は初年度のGDPが6.6%縮小の可能性を試算",
-          "title_ja": "台湾海峡での開戦が米国経済に与える衝撃、研究機関は初年度のGDPが6.6%縮小の可能性を試算",
-          "source_name": "BigGo ファイナンス",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kN29nNlJab2k5d0JPMDZORTJPNFFESEh2Q3V0bGJBNTU3YXdaTm9oNEc0d20xalk0dld3RUdfaXA0cnpoY3JOT01ZeWRyMHVHdzdQVjVEOHZCQlFZYkxJcGZUeE9ncWNGdWFoMVhuRlVuNFBh?oc=5",
-          "published_at": "Wed, 30 Dec 2026 13:55:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "中国、米国債を売却し金を備蓄――台湾海峡の緊張高まる中で",
           "title_ja": "中国、米国債を売却し金を備蓄――台湾海峡の緊張高まる中で",
           "source_name": "BigGo ファイナンス",
           "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HamJzX25CeGdZdDAySk5ta0FiS0psRGV0T29hRnpDR1JjdjkyRU5Oa0xrdUN3WHowci1jOW5Jck9PN3ZRV1FwNElrclZyVzZyNUR3Z0FiLUhGS1BDMXNoOVJrNGVodW1odGN1MnVOOGxEM2dl?oc=5",
           "published_at": "Mon, 28 Dec 2026 02:06:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "台湾海峡で戦闘が勃発すれば 調査機関、米国の初年度GDPが6.6%縮小の恐れと試算",
+          "title_ja": "台湾海峡で戦闘が勃発すれば 調査機関、米国の初年度GDPが6.6%縮小の恐れと試算",
+          "source_name": "BigGo ファイナンス",
+          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kN29nNlJab2k5d0JPMDZORTJPNFFESEh2Q3V0bGJBNTU3YXdaTm9oNEc0d20xalk0dld3RUdfaXA0cnpoY3JOT01ZeWRyMHVHdzdQVjVEOHZCQlFZYkxJcGZUeE9ncWNGdWFoMVhuRlVuNFBh?oc=5",
+          "published_at": "Wed, 30 Dec 2026 13:55:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -457,29 +457,29 @@
           "tags": []
         },
         {
-          "title_original": "Chinese Military Flights Near Taiwan Drop Sharply as Xi Jinping Eyes 'Unification Without War'",
-          "title_ja": "習近平国家主席が「戦争なき統一」を目指す中、台湾付近への中国軍便が激減",
-          "source_name": "조선일보",
-          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0VnaTBhVVJ5X2k2YXJwcEtwT2N3WmNrQTRDYXBYNXNtZVUyUjhMU3BVZGZLTU1uVi1SbmdkSXpmZ09fY3FMRWJoUXJ2RmlPU2dYOXE1SjIwaEZ6cHlDUFBCa29BQXRfOC14emNwZUNTbndlUDZUMUxFcWZmNDZRRlZEQ2g?oc=5",
-          "published_at": "Fri, 01 Jan 2027 05:59:37 GMT",
+          "title_original": "Is Trump’s Taiwan Remark Testing the Limits of US Support for the Island?",
+          "title_ja": "トランプ大統領の台湾発言は米国の台湾支持の限界を試しているのか?",
+          "source_name": "Modern Diplomacy",
+          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3JDZlpyemUzYXQ4VWc2VVU5V014cDJsT1ZKcHB0SHNoSUVIVERHbGo1aF84MG5ETHhoVVlVTHpXWmFnbktnaU9ZSnlzUHZzc2VEaFNRNThLR3NOS2lNQzloU0dKTUw4cWFoTGtJTjBqekt5R0FYVE1OamFCUkUyeUhOVnV0LTN6alhuRkxIUUdCLW4zcXVtc181Q1BHQk5SRXJMUFRweFpoWVk0LV9Z?oc=5",
+          "published_at": "Fri, 01 Jan 2027 07:15:32 GMT",
           "lang": "en",
           "tags": []
         },
         {
           "title_original": "Taiwan’s Lai Urges Military to Better Prepare to Counter China",
           "title_ja": "台湾の頼氏、軍に中国に対抗する準備を強化するよう要請",
-          "source_name": "Bloomberg.com",
+          "source_name": "Bloomberg",
           "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEJERFR1SEkzYi1KcFlUeFF6TENyVkY3cnZwb0FBWm5mT1Zpd0NISE5WSnFycTVBU2J5TjBtQlZ6dWVXcnJTcEJDLWVfU2RjaFJONzBYSk5EVDczLS1lYWI3N3htRjM0bUVSMm1sS1o3dm1jVG5aQTlhUnppbGI2WVRhUjRYR2JSMEs3RjJvcFJCSFZUQ3VSYUVMY0w5NkZoNDA5MW1Ma3FvNHA0UFpjZmM2MA?oc=5",
           "published_at": "Thu, 31 Dec 2026 06:40:00 GMT",
           "lang": "en",
           "tags": []
         },
         {
-          "title_original": "Pentagon Says China Kept Refining Taiwan Invasion Options Throughout 2025",
-          "title_ja": "国防総省、中国は2025年を通じて台湾侵略の選択肢を磨き続けたと発表",
-          "source_name": "The Defense Post",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zWFdaaG9zdkg5OEo0Y2VCZFYySkJIWGRaQU9ZbFctdE8zN3VUX2Rua1FSUHJjSG1NOUpqRjhnbEZqTGp2SWpOSkFFdlpISEZrUThyNmFhOURyQzJtSURjcEFBSXk4dThQMWFoMlJyekN5cXN0?oc=5",
-          "published_at": "Thu, 31 Dec 2026 10:01:29 GMT",
+          "title_original": "Chinese Military Flights Near Taiwan Drop Sharply as Xi Jinping Eyes 'Unification Without War'",
+          "title_ja": "習近平国家主席が「戦争なき統一」を目指す中、台湾付近への中国軍便が激減",
+          "source_name": "조선일보",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0VnaTBhVVJ5X2k2YXJwcEtwT2N3WmNrQTRDYXBYNXNtZVUyUjhMU3BVZGZLTU1uVi1SbmdkSXpmZ09fY3FMRWJoUXJ2RmlPU2dYOXE1SjIwaEZ6cHlDUFBCa29BQXRfOC14emNwZUNTbndlUDZUMUxFcWZmNDZRRlZEQ2g?oc=5",
+          "published_at": "Fri, 01 Jan 2027 05:59:37 GMT",
           "lang": "en",
           "tags": []
         }
@@ -507,20 +507,22 @@
           "tags": []
         },
         {
+          "title_original": "ホルムズ海峡で相次ぎタンカー炎上 ブレント原油、一時94ドル台に",
+          "title_ja": "ホルムズ海峡で相次ぎタンカー炎上 ブレント原油、一時94ドル台に",
+          "source_name": "日本経済新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yY0pLUTFicnR4a19FLU95OFVMZ0hIVTluSEtvSVJlLV9VQjZOTXJjNzVJWkk2cDJONnhBMFJybUxOR2FWZnFyNl9LMVJqZTBheEFmcnlTdlg3RTYwdGZ2WXN4bHVzemQ0elVNOQ?oc=5",
+          "published_at": "Wed, 23 Dec 2026 08:00:00 GMT",
+          "lang": "ja",
+          "tags": [
+            "海運"
+          ]
+        },
+        {
           "title_original": "イラク、シリア経由で2回目の原油輸出－ホルムズ海峡回避を模索",
           "title_ja": "イラク、シリア経由で2回目の原油輸出－ホルムズ海峡回避を模索",
           "source_name": "TBS NEWS DIG",
           "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92VUxtaU9mZnRJTVdpV3Z6Q1VUdk5MNnY4dVZURl9KMVBfQzFIZGdCcFFkVW1Fa096ZllWYjA0aGdqcXhnbXEtVU1qUVpfZkQyMS0xUzlpLWFveXZUNjVJeUxqWGJRclh6ZkhyNXpyRS1haWZj?oc=5",
           "published_at": "Wed, 30 Dec 2026 09:21:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念 (ロイター)",
-          "title_ja": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念 (ロイター)",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHg0N0F2UnNKdTlUNks1RUdubDY0NmZVSlBCWWx3LU5qZUwxaXBnRVJJMFpvOGljTWNFaS1GcmxqXzJjNXVSbnU3RUdyRjh3U001NWFvSlJqQlFfX3JsdlJiY0FuS2NKX0NGNk9iLVZvM3VqcUgtcVJaSVdmdnlKSHJBZDVudEJzT0pEaUZB?oc=5",
-          "published_at": "Tue, 29 Dec 2026 02:16:21 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -536,24 +538,24 @@
           ]
         },
         {
-          "title_original": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-          "title_ja": "イランが地域協議を求める中、トランプ大統領、イラン攻撃について「差し迫ったものはない」と発言",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-          "published_at": "Fri, 01 Jan 2027 02:59:49 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Six Tankers Catch Fire in Strait of Hormuz, Iran Naval Forces Say",
-          "title_ja": "ホルムズ海峡でタンカー6隻が火災、イラン海軍が発表",
-          "source_name": "Tasnim",
-          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlJOVlBTcGh3WmRjV2xNVGhYekh3VXBSWU05T1JfR1lZeVh6LXpsSUxxNlh6dFdoT1ptbTZTWTJERS1qbEVqRDBiUWt4cnJXbG01X1A1M196WWZjSTU1LUJ4a1pkbDh6MDVGZ3BtU29hMXFHWklnRzNuU2lHYThzdGpjSlZSNkJZZGl2U29NRWVMSzNQYVNDZmRyZFFXVm9Fa3JLUVZPSnc1Q0o2UnRuRGg2bGRRTlVN0gG-AUFVX3lxTE04WEFpbHJVZDRYaTJ2cTRrMzA2X1ROZlpmV3pCQWFWSGhfdnhQYUl5VV9VQlh3N0wtSXRlVndmZ1JfMVU3UDdjdGtJZkpWVGNfSzVsNGZ2Nk5rSG52WGJCaEtHeXdldk91QVQyMU43VmtremVFM3g5Y3dMcmd6akZ3emhRMnp5ZlduR1VWOXdQMVlaY1FNNEVSNnRaUGhYTmI3MmZ5RjVXa0VUNEtQZ1BjTGtTTThnVzVvY3BjTEE?oc=5",
-          "published_at": "Fri, 01 Jan 2027 06:11:19 GMT",
+          "title_original": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz",
+          "title_ja": "イラン、ホルムズ海峡で艦雷攻撃後、石油タンカー２隻が火災発生と発表",
+          "source_name": "Anadolu Ajansı",
+          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeWRnMHpZRE1kenViaml2LXV1Qk1Dc0VxVFotR1U5Vms2d3cyNE1lSjdaUGNxcVJIWGZEa3k1SVpuN1N6Mi1oaVVlUDJDXzVvZHdPeE04ZHM2bURaT2hYNk5HQS1Wc04tQkVKdTl6aWliY0NMUGhKVTFLQzYtWUQ0bzI0c0Y1OFFJZ3JYQnN3Vm1VS0JibUt4MWR6aEFHS0xJcDdDT05fVy00b0lJYmxGN3d6Xy1sVXJabjJyd3g4Zw?oc=5",
+          "published_at": "Fri, 01 Jan 2027 09:25:41 GMT",
           "lang": "en",
           "tags": [
             "海運"
           ]
+        },
+        {
+          "title_original": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
+          "title_ja": "イラン、ホルムズ海峡の管理を強化、船舶に対し無許可航路の使用を警告",
+          "source_name": "Middle East Monitor",
+          "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUGlISmRTSUZUM09RblpQOUZoTTZiaDlxZDVBbTd6d2NJOGR3bUZNemw0cmp4WDh3R1VMVElsUFdIdUswUVE1TGZfRjVDWmZUOEdzanhJX2dNWlBlOExXUUgzcDk4blpFVTdTc0d5dGRxV2w0UllZeVpERVRYaEFUNElEdlBHS1FGOF9BVUtLYjEzMzNLazF5Nm9xSHB5Uy1XZnI3emRVQzdQaXAwNzlwSlZfRHVEQmV0VjA3VldKUGpOVXpyYXc4bGUtQVBuQdIB0wFBVV95cUxOdUw0RUFyY3BLZ294OVZ4cDZ1WUhTY2p2RldfTnlhaVphNFhYT0drSTlwWWxlS0NNRUNkNDFocDF3a1lrU2RyRTBMTUM2Y1BSVDQwbXA3X1lBaUZ4NlRaUV8zZ3lSRmxPb2FhckR6ekM4dVN0UnZoWUFINzNScThma3ljeEZrdy1CQWw4YkQ5ZUVOUlpiUkFlZUR0alh1d1YxWVExM2hpdk1ESEZIOE5GU2pCSWl0V2pXRGdseGk2cmktU3Z2SVIwNkJmSHZXNE43Y0xB?oc=5",
+          "published_at": "Fri, 01 Jan 2027 08:01:14 GMT",
+          "lang": "en",
+          "tags": []
         }
       ]
     },
@@ -583,15 +585,6 @@
           ]
         },
         {
-          "title_original": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
-          "title_ja": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZGV5MlEtN1ZzWGlycEZGMWxtZ082ZS1RbWRPZlgtSVpDUUhmSzRwR3RBbHg2TERSanZpZnBERHNEZjdhVG9nT2dvLURVUW1KUWJFaHhHd2tmNEd5M3dTLWZheS1EdVFyUW9MRlN6WVEzSWQ2bHdfY3p6RGlyODdadE1CQUl1MGs?oc=5",
-          "published_at": "Wed, 30 Dec 2026 00:12:35 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "紅海でサウジタンカーを攻撃 海上封鎖宣言のフーシ派",
           "title_ja": "紅海でサウジタンカーを攻撃 海上封鎖宣言のフーシ派",
           "source_name": "山陽新聞",
@@ -603,11 +596,20 @@
           ]
         },
         {
-          "title_original": "More Ships Change Course in the Red Sea After Houthi Threats, Shipping Data Shows",
-          "title_ja": "フーシ派の脅威を受けて紅海で航路を変える船舶が増加、船舶データが示す",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNm4xcEVDa201dEJsd2R6VFdHRWhIVU9TOWlIZFVWQWtZaHJmdmIzRTgzTFhSV0RuM0RHdXE0ekpQYk96dlMtUnZvdWVqdFRVODBWajAtcE4tV2pBQVUxUHdjWm50dE1Hb0FibWF2aTNsVEdOR3VTUm03Q3o2NDRGc295d1l6eUNpLVFhMHl5SHBHNjdMT1hNbzNINXdmOW84ZnA3Wm5UdmdfUEg0MlVTUQ?oc=5",
-          "published_at": "Thu, 31 Dec 2026 18:00:06 GMT",
+          "title_original": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
+          "title_ja": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
+          "source_name": "ニューズウィーク日本版",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zRDAzZE8ta1FDUzR6emdiT2V4TG9PNEJ4LVdncG9BY3dqWWxrVzFGbkt1UGF3U0k2cjhFRm82Y2NsR3ZWZW5HWks4cXliR281dGY3S1lhYzFfUF9MTElEbjJSUDdHY0U?oc=5",
+          "published_at": "Wed, 30 Dec 2026 00:12:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "Saudi-Led Coalition Clears 26 Suspected Houthi Naval Mines From Red Sea Shipping Routes",
+          "title_ja": "サウジ主導連合、紅海航路からフーシ派の疑いのある海軍機雷26個を撤去",
+          "source_name": "The Media Line",
+          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2J3NzRuRmdFaUpXUFp1RzJzbmFqcXEtbkNPMy1Jd2tsSXc3UTRGcGlmdDJiMlZ3RkFHX2xrUkdockdLMU5QUmlYZGhuSzI0TWdURk91MFVBMDNzenk1RWpSeUYxdWc0TGtjQmZKQ09adW1PQkpmWElyWks4Q0kxWjFlR21IVnZvOFU1bURjT2ZUT3lGbnhzNHVJMFkwX2E5aGJFbFhHMEFpaUhCd19CaXEtZGpLV2NSRVlRODZwMWc?oc=5",
+          "published_at": "Fri, 01 Jan 2027 09:22:01 GMT",
           "lang": "en",
           "tags": [
             "海運"
@@ -694,7 +696,7 @@
         },
         {
           "title_original": "Analysis: China courts the world’s most war-torn country in bid for ocean access",
-          "title_ja": "分析：中国は海洋アクセスを求めて世界で最も戦争で荒廃した国に訴訟を起こす",
+          "title_ja": "分析：中国は海洋アクセスを求めて世界で最も戦争で荒廃した国に法廷を開く",
           "source_name": "Heartlander News",
           "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaG9ieTBHQjM2RWF1MjFrb0o4aU9lOV9LYVRRc1dGaEhPQmFBeFp4a0llVkphMU5hTkE3UGtwUlV3SFpjWTBBeW1TQ0k0dm5TdmlRZXd5SWdrenBXVEJfYXd1czU3NFFNUWR5d2dCZ3F1b1NHUkNCVFBUYTVhamFvSUw5Wjl1WnlEZ3hUOG9lNW43QTcwZmMwVGNJWjlwc2NSZDVwcDI4QWlBTmc?oc=5",
           "published_at": "Wed, 30 Dec 2026 15:58:51 GMT",
@@ -808,20 +810,20 @@
           "tags": []
         },
         {
-          "title_original": "ロシア、カザフ原油の輸出をバルト海から黒海へ変更",
-          "title_ja": "ロシア、カザフ原油の輸出をバルト海から黒海へ変更",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFpXeTZSU3lnSEM1Qlp4Z1ZzZXhwMGVZUEptQ0hNM0xDM3lYQzdGdDR3bGVjQkNPcTN6TWlGcm10QlBZRlk3WVpMNV9BZUo2UnUteVRRTTZ0R3FFbW5hcFJOVU9TdldZd084Q0NMOEwyNGR4Rmc1OENKWnJ6YlpjWGJ2VjVWUQ?oc=5",
-          "published_at": "Tue, 18 Aug 2026 07:00:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "ウクライナ産小麦はガザやシリアに届けられたが、黒海は２０２６年最も危険な海上ルート＝国連世界食糧計画",
           "title_ja": "ウクライナ産小麦はガザやシリアに届けられたが、黒海は２０２６年最も危険な海上ルート＝国連世界食糧計画",
           "source_name": "ウクルインフォルム通信",
           "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOLThjcVpKem8za2g4WWRHbkFMMVN1VXlfT1huTWRxSXEyTS1rUHl0N2pxcncxY2Y1SGZKc2ZicnpEVm9xM2JXZUZRSWE5eVFwZ2cxSW12dVRjdmhXMGlGQTFyMGJYVWdGZUpMQ3d5N0JoOWRNaTZVdjE2MG9BTGpnT2tyTlRvQ0lKeFRTcWVPQk83bm9KcmNmMjBuYmtOZjhBWVZzS045UWRwdUpYakwyM3NES1hxMkpzcUJ6UWlhdWFsM2ZRX0hzbDJrT2xqZmJ1YWxSRFE1UzZVRGxOS184Tm0xSEZNUkMzRnVaV245eE5lWkF1OG5IdkFZMTg0RzRZZUEzeXZnNnhJajRVdW1BWUo2QXPSAZoCQVVfeXFMT051LVZxZFRyVWtwREN0OUpHWko2b3U2OThhOGhmcVZROXlteXhnb2ZwSFoyRFZZc0xibHkwRVpxSTU2RDZ4c09CaFNGNy1RNGpZWURvbTRkdHh4SmQ1d05DVE95dTlTRUxEbFBCZjg4VXh5dS1tQU9ickN3SUlJd1FWdXF1SkFDZTVnMTk0Z2NaOWg4SG5FYUs5SGx0WmRhWGlaVVgwRGlOZHlpS3Z0VXFMLTIyRXFUeEFSMXF6ZVliaEZWVlBTOUp0ZTF4T3dRaWU4U2xzck9TYjB2WC1zRkRvOTlldjZMT1BDal94ckljMzNTSG1XQVlFNU42ZTc0YUp5U1JVT3RwcWFQOFV3S1daSVRUVy1WU2lB?oc=5",
           "published_at": "Sat, 28 Nov 2026 08:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "シカゴ穀物市場、小麦が続落 黒海経由の輸出再開への期待感が相場を圧迫",
+          "title_ja": "シカゴ穀物市場、小麦が続落 黒海経由の輸出再開への期待感が相場を圧迫",
+          "source_name": "産経ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TTUZiaGloek50NDBEcUp1SHR3WHdQQTM4LTk4Vm5ENnl5WGlVVkJZRi1uTHVhU2Y3SnlOSldPVFRMYTBmQzVRM1E2eTYwY0x3T1NpMDdfbDN5RXl3N0FHMWZKcVFXNUI4N3l3Z2VNUnp4ZFY4cUE?oc=5",
+          "published_at": "Sat, 26 Sep 2026 07:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -835,20 +837,20 @@
           "tags": []
         },
         {
+          "title_original": "Russian Oil Exports by Arctic Route Jump Amid World Freight Crisis, Data Shows",
+          "title_ja": "世界貨物危機の中で北極ルートによるロシア石油輸出が急増、データが示す",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGliTEFnUU5XbE1MOFk1blQ4QjUwQW9WcVdtUWQwN1dSTkNZMVdkYklLYTNYakUxdFk5OVdfeDFLMkh3eWJtaHQ1U1o2RXUyQkdDTHp5dE1DMV9NcGFwNUVxUEFZc2pVYnZsMzVoaXJCNHdLWVZ1N2ktRl9EanUxbFlSZ09lbXBRRTJFWHRCZHdlbGs1VXo3Y0dfSGlPWkJsQ1F0MUNpakRUdS1Y?oc=5",
+          "published_at": "Thu, 31 Dec 2026 15:33:34 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Russia’s Shift to Oilseeds Tightens Wheat Outlook, Boosts Vegetable Oil Role",
           "title_ja": "ロシアの油糧種子へのシフトで小麦の見通しが厳しくなり、植物油の役割が高まる",
           "source_name": "CMB News",
           "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPci1iZXRWZ2stVE9POWZfMllIdi1nRzA1Ujc4QTZiZmpUV1RZclRCRk5oVGlCNjl4VDJhYmUzMy1RdUNLODU2b0hqS1BSSTBuRVhaX2hHeGpXSnNsODFiU19IdTlUaFVCcUhFUi16VndoZFBoMXB0MWxadHVWRU0wUUhnWGNLemRvLUdxM3NYQUduVGFCYmF1Wl9zbGdOaWdDemw3aUlVQXhnNEVJSjhVbVpaNWY?oc=5",
           "published_at": "Fri, 01 Jan 2027 05:48:06 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Russian Oil Exports by Arctic Route Jump Amid World Freight Crisis, Data Shows",
-          "title_ja": "データによると、世界貨物危機の中で北極ルートによるロシアの石油輸出が急増",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGliTEFnUU5XbE1MOFk1blQ4QjUwQW9WcVdtUWQwN1dSTkNZMVdkYklLYTNYakUxdFk5OVdfeDFLMkh3eWJtaHQ1U1o2RXUyQkdDTHp5dE1DMV9NcGFwNUVxUEFZc2pVYnZsMzVoaXJCNHdLWVZ1N2ktRl9EanUxbFlSZ09lbXBRRTJFWHRCZHdlbGs1VXo3Y0dfSGlPWkJsQ1F0MUNpakRUdS1Y?oc=5",
-          "published_at": "Thu, 31 Dec 2026 15:33:34 GMT",
           "lang": "en",
           "tags": []
         }
@@ -895,7 +897,7 @@
         },
         {
           "title_original": "Chile faces higher costs as the U.S. targets refined copper with tariffs of up to 30%",
-          "title_ja": "米国が精製銅に最大30％の関税を課すことを目標にしているため、チリはコスト高に直面している",
+          "title_ja": "米国が精錬銅に最大30％の関税を課す中、チリはコスト高に直面",
           "source_name": "Latin Times",
           "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iZERBN3JCTzRmS3pFWmo1QTBSNW1mUFpQdWhiMmpSZDh0UC1mbHdDZ3drRjRKQXRqNmNQWllFc0JEcEFJOEtTUkxfNmxWZDR6Q1lhaWQ2ZzZZZEhBR1k4elBYdzZXWTgyQVFRcnNLeFJ5OWdhV0JoNg?oc=5",
           "published_at": "Thu, 31 Dec 2026 22:09:13 GMT",
@@ -906,7 +908,7 @@
         },
         {
           "title_original": "Argentina's new copper projects to total US$20.3bn, nearly double Chile's",
-          "title_ja": "アルゼンチンの新たな銅プロジェクトは総額203億ドルに達し、チリのほぼ2倍となる",
+          "title_ja": "アルゼンチンの新たな銅プロジェクトは総額203億米ドルに達し、チリのほぼ2倍となる",
           "source_name": "BNamericas",
           "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUJuM3MwdkxWb0VtLV81SEN1TDFLR0p3Ynp2Y2UtQXh3c3RNejdTcm92bElmWU9jTWRPT0ZsbGV4Sl9FaUZwaE1zcGtZTXpjOHNscHJnMF91eG1jblJfY2M3RGJ0MXVCWlBsRVFyV00waHdrRHdmWHp0STk0OFNzaUtTSFhDaGV4LXctdkVvcDRmTGtPbF9qRjJnVllqRzZsQnFTRE5R?oc=5",
           "published_at": "Thu, 31 Dec 2026 14:47:38 GMT",
@@ -916,7 +918,7 @@
         {
           "title_original": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs",
           "title_ja": "チリ、トランプ大統領の銅関税をめぐり米国に懸念を表明すると誓う",
-          "source_name": "Bloomberg.com",
+          "source_name": "Bloomberg",
           "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmdNaFo5cVdTQUJBcFdfUGdFWXZwUE1ObFJNdGFDX0dXenhqT09rYkVoX2tScHpFYnBMaDR4bEhNUk52S2U0M2U3ZGF4VUR5Y1JZdW51SjliUnVpU2FfUUVpMFFENkFZdnRBNlUzTDdaRWNuUUNiMmprZV9aMG01VDR1WjBHdlp4b0s5Q0NPOFA2aVpkUlNDZDVnanNKbjBjclQ3LXEzTlhISGNHTVJLdXo3a3FsZw?oc=5",
           "published_at": "Thu, 31 Dec 2026 14:50:29 GMT",
           "lang": "en",
@@ -939,20 +941,20 @@
           "tags": []
         },
         {
-          "title_original": "軍民技術、輸出管理強化へ 中国のレアアース規制念頭に",
-          "title_ja": "軍民技術、輸出管理強化へ 中国のレアアース規制念頭に",
-          "source_name": "山陽新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYktiQUV4OS1HbTRqLUZONDMwQVdoSFV2TEpuU19FVm5pYXpwQ2Z5bWZmZXZRblhBU2ozcWRkV2tVU3ZwbThCZjUzSjhVMGNNdU5BblhNblpfSk9HS29hd3k3MXViNTFyZHNIR3E4Q2FtNjI0?oc=5",
-          "published_at": "Thu, 31 Dec 2026 15:56:15 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "中国、レアアース規制強化検討 米半導体規制に報復 | ロイター",
           "title_ja": "中国、レアアース規制強化検討 米半導体規制に報復 | ロイター",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYW1ncVFmMlBKTGgxal84TkM3U1dDdFJFMlRObkp4QmxmclBlU2pINGJ3bTlFRU4yWDFOd04tUUtHc21lWEJkdTI3dlJoT3JYTFd6ejBSTHc5dVVoVFRwbkFoOTdjYVZWVUpvekNsUWJ1azlsQ2RMcWNqOS1DLU42cmdwUQ?oc=5",
           "published_at": "Wed, 23 Dec 2026 08:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "中国がレアアース輸出禁止を検討か、トランプはAI半導体規制法案に難色──米中貿易休戦は半年延長",
+          "title_ja": "中国がレアアース輸出禁止を検討か、トランプはAI半導体規制法案に難色──米中貿易休戦は半年延長",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TYy1VV0tuSnZKZXd4WExKaUNvWkFDQ1ZHYjcwcHZjdTRYTTBFa1JEQk0yRTJPd3V5bkg5eTV6X1NVUGpIOFo5U0UtTWtsR1Q1QjJVSU53LXZKYXVIZDlubHpiMThtYUNtMDFHcFg3d0EzSG5FQnJYb3ZyRTNqWkk?oc=5",
+          "published_at": "Thu, 24 Dec 2026 01:45:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -966,34 +968,32 @@
           "tags": []
         },
         {
-          "title_original": "Is the China-US Trade War About to Restart?",
-          "title_ja": "米中貿易戦争は間もなく再開されるのか？",
-          "source_name": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-          "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3d3Si00V3BMY2tFdnhwVkxaeG50Vzd2VUo2dy05T3M3UmNXSy00eEdFc2I1cUwwTUs4TFEyTkViTVdEc1dqX3NjQlBkRUhDT0UxbmtMTTZIR3Rtb3pBWnV0cjBXZ1FkZDc2WlVQTXlMOXBTZWN3OFd2QUhVanlpdQ?oc=5",
-          "published_at": "Thu, 31 Dec 2026 14:43:22 GMT",
+          "title_original": "The Chokepoint Trap: Why America’s New AI Chip Law Could Backfire On Its Own Supply Chains",
+          "title_ja": "チョークポイントの罠: 米国の新しい AI チップ法が自国のサプライチェーンに逆効果になる理由",
+          "source_name": "Outlook India",
+          "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTDdqV2ZNLXk2RFRUMFpFWGNxZ0NFdENRQi0zeWwzcmFoUjhrWHdCRmFmYkl3bHF1dXEya1R5TlVWVU9FdkhWZTNTX2paVkhrWGlXVkdyTGZudl84akMxNmNkMWhudW9UZEkydDJFTXBjbkkxX1dKR1hOODQ2Q1VHYlIzWmZkS2dFOFRxMlVWUU9qcEhDdEhiQ2dKdHNiZkNFV0VBWFRBMndwN19lWTYtVHZkSVctM05aSjhYb3BuQ2RmczFVZ2fSAdMBQVVfeXFMUFlMLTdMbWRNeTg3MUl1c1NSVDVwQllLdkJJQVhHN3JVY2dnQl9TQUdxaXRFOExsNVN1d2JocUNvTmR0YTNrcDd6anY2OE5MN0FNejB6TmJpWWxtUjdjcmU4aHZkRkJtdlZrUEdhUjZEbUpjTUtxUHc1OW5vNWZKczhHWkNYNnpadkVfa1VvSzEtM0hjZjVWYlB0U09HT3ZfYm9nQVdMbnkxSzVhZzNpSFBhWkJGTXIwT29LRGVTM3JENkVHM3dGd2szbUhKenlEaDVwOA?oc=5",
+          "published_at": "Fri, 01 Jan 2027 09:23:35 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs",
+          "title_ja": "USAR、国会議員、CRML、UUUUは2026年損失の見通し—中国が輸出抑制を検討する中、タイはミャンマー鉱山の停止を求める",
+          "source_name": "Stocktwits",
+          "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSzZ2d2ZmWTdvTGZ1eFd1WDVJQzNXLUR5OExDU0hablJKVHNrSDdWOUhTcUFfTmgwaWZjZ3ZEWkwzZVcwNDAxa281Ty1ldE1xa0pZbWJzblY1SUZ6d3h2XzV1MXpHbEJXb0VITzVaOGdpRWY2Q2tYci1fNVFVRENMTENJbTU1c2c3dy1JSEtPNUt1WGhpclgzdlRKMmVKRlhSTTBZVTFhTTJqeFExdVNYc2dnYlZDRkdsc1VkajBYUzY5UG5XQnpQZWxUR2ZHVWVOS2NhUkdlYmg4M3FoNWE4?oc=5",
+          "published_at": "Fri, 01 Jan 2027 03:38:43 GMT",
           "lang": "en",
           "tags": []
         },
         {
           "title_original": "Exclusive | ‘More powerful than rare earths’: China has plenty of ways to hit back at the US",
-          "title_ja": "独占 | 「レアアースより強力」：中国には米国に反撃する方法がたくさんある",
+          "title_ja": "独占 | 「レアアースよりも強力」：中国には米国に反撃する方法がたくさんある",
           "source_name": "South China Morning Post",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWktVbkR5QW9oc0gzUUJmVjZFWGxBenppRzhVbV9wSW51MGJRbXZjZlRvWHFHYmhscDc4Y1lRQW1BZzloXzlPcXRxVzl6RTRnVVlHTmNzakYtTzZHdG5aVDZxZ3NXQUJyUmVscW41MzI1QklCOFJnUG1BdzBPcW1vYS1qb0o1VGd3cXRqVVhHZUFpTV9FTTg0ckFTTU9VLUotdk1ESGE3QjVYcXNXT1FzVkpJUW1PbDlu0gG4AUFVX3lxTFAycVY4MWZRMnpZTnJGSnpRRjdvcTh6VnQ0MEpQeWJXT0VYRVdmdzJLUk9lNDJxOUtZZ2d2U05QbWhHUkxYNFNCRzhBUHc5NUZTc2FKbHE1UDZYd2I5b2lWWkNIZTF0N2k1Y0lOazAtZnVaWktOZFk1WHFCZnhiTG5MdmNLLVhHdmVUVEprSEtjN0ZjN0Nmblk4WGZ3dzVtRERib2V5UTJJLWRHOFNFSHZhdUJ6Z2Q1U0E?oc=5",
           "published_at": "Tue, 29 Dec 2026 13:00:08 GMT",
           "lang": "en",
           "tags": [
             "インフラ"
-          ]
-        },
-        {
-          "title_original": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives (SMH)",
-          "title_ja": "輸出規制に対する中国の対応は「ワイルドカード」だが、AI需要は変わっていない：アイブス（SMH）",
-          "source_name": "Seeking Alpha",
-          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTWU2NjVrb29MbmhvN2M5RTdLMkZta2FvR0Z0MUc1Z0c5dTkxQWRicjkxS2NnVkdiV29FZDUtWWJ4S1JWckQxdEIxMHZsSmZCV3Jyb2MxSDYzd3BvX1pRX1RxOTFrekpYQ05CVGRhSEZ1bHBBSDhRc2g1VXdyQWxGT0h2MXR1VHBLVFJraFlPdXRRd0h0NFM4RXdkbHotaEp5aEdwUHZ2UmVSOS15SEVWMm4wdlI0ems?oc=5",
-          "published_at": "Thu, 31 Dec 2026 16:55:57 GMT",
-          "lang": "en",
-          "tags": [
-            "規制・制裁"
           ]
         }
       ]
@@ -1035,33 +1035,6 @@
           "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CaEcyaVlPZnJ3SEtMUnNJOWU0Q0huTjVLLUswVUtFUVdrN0lDRXZaekRpTzZuT2NMTGlSZWp6X1FJYy1hOVdIcjAyTVhyWmp1Ml9UTFE3VmtXNnZTVWd5Q1k0WEJETnhjQkNHQURSUGVrQnpyWmxPNk52aGJPLUU?oc=5",
           "published_at": "Tue, 15 Sep 2026 07:00:00 GMT",
           "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "Kazakhstan’s Oil Output Plummets After Drone Attacks Forced Exporting Terminal Closure, Sources Say",
-          "title_ja": "関係者によると、ドローン攻撃で輸出ターミナル強制閉鎖を受け、カザフスタンの石油生産量が急落",
-          "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUEN3X1RsX3VzbUFYalIxUExOdi1DaVBsNnVkTV9LS0F4dm9XS2xxc0p5UmxzWWVzblYzZzlRMnBHMVNqX1pQeFhmcnFxX0ROQmo2TWRWYUlFZC1xdlcyUzJfT0VOMWhoaUxOZWx3OVc2M2JYQzkxeHZuakxVc2NjZ25GaGNzQjF4aThHR1lydWdXZ2NJM0ZpWERqdTN3VUxNbW01UnVwV3BPd25IZDV4d002U0RyZ0djZFVPSGdUUEZiTDIzaWp3?oc=5",
-          "published_at": "Thu, 31 Dec 2026 18:09:34 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Economy, politics and energy: What awaits Kazakhstan in 2027?",
-          "title_ja": "経済、政治、エネルギー: 2027 年のカザフスタンには何が待っているのでしょうか?",
-          "source_name": "Euronews.com",
-          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1g3Sm43NzJDVVhzV0JuVXVOOTJ2QmlrOEdoOVctVTlNSnpjYnIyck9aTWVSekFvbk5TODFUZklTRkZqVXNCNXYyX2ZVVGlvVVFvdDNHOXA5bWJpczBNQmo3Y2ljY1pDY3Bhd2w4emF0SFh0by1rT0U3WVRSVXZOcmdCRVc4REs3aTI2RHA1cmJwUVRRa3BvRmNR?oc=5",
-          "published_at": "Thu, 31 Dec 2026 11:15:19 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "The United States Is Broadening Its Economic Stake in Central Asia",
-          "title_ja": "米国は中央アジアにおける経済的関与を拡大している",
-          "source_name": "RealClearWorld",
-          "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSmpJQTZ2dHFSV2pma2JXaVUtamVXVXFVX0lPRzlocDUzZnY1M3h3U2dJd05BNHNKendGX0VtR0M0Ym96YzZVNF9Qd293SnNxdTB6VzBDUWVQSlBEZVE5dkxBcV9SZUhHb0JCaFlyUTFEcnpfQVVqUDQtd1YzeUFiSllLRU11Y1hvSnVFeEllY2NNV0V5elZPa05rMm9lSnBPbC1ZcWJQaXNuUXlNZzlVX3F3R19PTy0tRmF2N0g1MmROUll6WFVDUGtn?oc=5",
-          "published_at": "Thu, 31 Dec 2026 13:18:36 GMT",
-          "lang": "en",
           "tags": []
         }
       ]
