@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:50:15.016685+00:00",
+  "updated_at": "2027-01-01T06:56:19.207167+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -8,15 +8,6 @@
     "global_conflict": {
       "label": "世界の戦争・紛争",
       "items": [
-        {
-          "title_original": "ロシアとウクライナ、さらに捕虜交換　一時停戦はおおむね維持",
-          "title_ja": "ロシアとウクライナ、さらに捕虜交換　一時停戦はおおむね維持",
-          "source_name": "BBC",
-          "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3cFJQUndLWXVhdEpQSnpBa3c2V2E1TEtOcHlGZnZUS3M3WktXa1JOVDNkLTJoNVAwNFhfTGhmV1FXM014NlZYNERVUS1RWk92YTFjZ1hpUURRV1hrTGxjSNIBZkFVX3lxTFBjT2dtY1BGT3ZkcXh6ak1YZFBKc1hUV3JqdVBpSEVYT3N6SFI4YXNGNmpSQTU2YUFxY3hUWnBjaEtBWFo2cmhNT0Nsd0RrRzBMZnlhV3ctbFBpWllfSHhnSVFObW82dw?oc=5",
-          "published_at": "Fri, 01 Jan 2027 04:30:18 GMT",
-          "lang": "ja",
-          "tags": []
-        },
         {
           "title_original": "イラン、中東全域に広がる「痛みを伴う」戦争警告 トランプ氏が攻撃再開を検討する中",
           "title_ja": "イラン、中東全域に広がる「痛みを伴う」戦争警告 トランプ氏が攻撃再開を検討する中",
@@ -27,11 +18,20 @@
           "tags": []
         },
         {
-          "title_original": "「戦争のグローバル化」にどう向き合うか 厳しさ増す日本の安全保障環境 防衛研究所研究主幹・兵頭慎治",
-          "title_ja": "「戦争のグローバル化」にどう向き合うか 厳しさ増す日本の安全保障環境 防衛研究所研究主幹・兵頭慎治",
-          "source_name": "時事ドットコム",
-          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zTjRvck53VGk0ZW5FMHkyRGs5OUJUamJELURTY2NodnZINC02S1VuZWtEc0JDTG1BamxoNC1HYnBTaGM5MjVSV18xWE9MQ0x0S1dQNA?oc=5",
-          "published_at": "Fri, 01 Jan 2027 02:00:00 GMT",
+          "title_original": "ロシアとウクライナ、さらに捕虜交換　一時停戦はおおむね維持",
+          "title_ja": "ロシアとウクライナ、さらに捕虜交換　一時停戦はおおむね維持",
+          "source_name": "BBC",
+          "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3cFJQUndLWXVhdEpQSnpBa3c2V2E1TEtOcHlGZnZUS3M3WktXa1JOVDNkLTJoNVAwNFhfTGhmV1FXM014NlZYNERVUS1RWk92YTFjZ1hpUURRV1hrTGxjSNIBZkFVX3lxTFBjT2dtY1BGT3ZkcXh6ak1YZFBKc1hUV3JqdVBpSEVYT3N6SFI4YXNGNmpSQTU2YUFxY3hUWnBjaEtBWFo2cmhNT0Nsd0RrRzBMZnlhV3ctbFBpWllfSHhnSVFObW82dw?oc=5",
+          "published_at": "Fri, 01 Jan 2027 04:30:18 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "ウクライナとロシア停戦概ね維持 東部ハルキウでは無人機攻撃で子ども1人死亡",
+          "title_ja": "ウクライナとロシア停戦概ね維持 東部ハルキウでは無人機攻撃で子ども1人死亡",
+          "source_name": "テレ朝NEWS",
+          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBacEltMnBjaUZqbDlvQXdwMG9YMC1BWlZWTGRhc0FDczNBY1VKQVh6d2FOVFp5c0lyYXBwUl84N1hyZzFnU1czSEkyOW9VMFBQbXZkbWtRSmVoMFZuRF9vbllLV2pEMzhvSG00WUVYa3hieFJnaHhLR0hn?oc=5",
+          "published_at": "Fri, 01 Jan 2027 05:25:41 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -67,7 +67,7 @@
           "title_ja": "ロシアとウクライナ、停戦違反の非難の応酬で新年を迎える",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-          "published_at": "Fri, 01 Jan 2027 00:31:08 GMT",
+          "published_at": "Fri, 01 Jan 2027 02:45:08 GMT",
           "lang": "en",
           "tags": []
         }
@@ -235,20 +235,20 @@
           "tags": []
         },
         {
-          "title_original": "７月の貿易赤字６３４５億円 中東原油輸入量３２％減",
-          "title_ja": "７月の貿易赤字６３４５億円 中東原油輸入量３２％減",
-          "source_name": "山陽新聞",
-          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yWEhXUUpEak0xdDBvLWN2eU1EYkhqOWtnN3huWEFGNVcwN0p4Z3JSRGgzUV9sdXNVT0J6NjJjbGk5WEhRSEpFeEh2dDZvbVJLNTlqNy11T2Y?oc=5",
-          "published_at": "Thu, 31 Dec 2026 05:50:07 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "石油統計速報／12月の原油輸入量5.3％増、中東依存度は76.0％",
           "title_ja": "石油統計速報／12月の原油輸入量5.3％増、中東依存度は76.0％",
           "source_name": "物流ニュースのLNEWS",
           "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RZ29FQThPNUlNb3hFRW5memdnUDA2aG1QN1FYQ2NvTDNOY2xBd2JWamplN0pjTlQ5X3F0Z1dkR0hpQnZ5QUxId1cyaXNDbjFFdHM2Rw?oc=5",
           "published_at": "Mon, 28 Dec 2026 04:46:35 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "７月の貿易赤字６３４５億円 中東原油輸入量３２％減",
+          "title_ja": "７月の貿易赤字６３４５億円 中東原油輸入量３２％減",
+          "source_name": "山陽新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yWEhXUUpEak0xdDBvLWN2eU1EYkhqOWtnN3huWEFGNVcwN0p4Z3JSRGgzUV9sdXNVT0J6NjJjbGk5WEhRSEpFeEh2dDZvbVJLNTlqNy11T2Y?oc=5",
+          "published_at": "Thu, 31 Dec 2026 05:50:07 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -390,7 +390,7 @@
         },
         {
           "title_original": "Rwanda deepens role in Congo conflict despite peace push, UN report says",
-          "title_ja": "ルワンダは和平推進にも関わらずコンゴ紛争での役割を深めていると国連報告書が指摘",
+          "title_ja": "ルワンダは和平推進にもかかわらずコンゴ紛争での役割を深めていると国連報告書が指摘",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2VyMkp2OVpJVTVOLWV0TU1oZG5vOVN4NUVPaUxSVW1xaFVkVk5idGxtLXdaTXdRWTJ1SzRZd3FpTzRiZmh2REZFUVp4U2JmTzZwQVJlczMwVU1td0cxS2oyaUVQM2dfRnY0bmYyMWFvaXJ5Unh4LTBJWlVuY3k2ZnJoMTd3RU5LYXZnek9iWG9UeXV4VnJCRXpqcTdXT2FhcVFjRlp0NUZNQjBYeW1UZlJtTVFyTkl5?oc=5",
           "published_at": "Thu, 31 Dec 2026 22:24:58 GMT",
@@ -466,20 +466,20 @@
           "tags": []
         },
         {
+          "title_original": "Chinese Military Flights Near Taiwan Drop Sharply as Xi Jinping Eyes 'Unification Without War'",
+          "title_ja": "習近平国家主席が「戦争なき統一」を目指す中、台湾付近への中国軍便が激減",
+          "source_name": "조선일보",
+          "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0VnaTBhVVJ5X2k2YXJwcEtwT2N3WmNrQTRDYXBYNXNtZVUyUjhMU3BVZGZLTU1uVi1SbmdkSXpmZ09fY3FMRWJoUXJ2RmlPU2dYOXE1SjIwaEZ6cHlDUFBCa29BQXRfOC14emNwZUNTbndlUDZUMUxFcWZmNDZRRlZEQ2g?oc=5",
+          "published_at": "Fri, 01 Jan 2027 05:56:10 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Pentagon Says China Kept Refining Taiwan Invasion Options Throughout 2025",
           "title_ja": "国防総省、中国は2025年を通じて台湾侵略の選択肢を磨き続けたと発表",
           "source_name": "The Defense Post",
           "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zWFdaaG9zdkg5OEo0Y2VCZFYySkJIWGRaQU9ZbFctdE8zN3VUX2Rua1FSUHJjSG1NOUpqRjhnbEZqTGp2SWpOSkFFdlpISEZrUThyNmFhOURyQzJtSURjcEFBSXk4dThQMWFoMlJyekN5cXN0?oc=5",
           "published_at": "Thu, 31 Dec 2026 10:01:29 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Trump’s repeated Taiwan assertions stoke concerns over US defence: analysts",
-          "title_ja": "トランプ大統領の度重なる台湾主張で米国防衛への懸念が高まる：アナリストら",
-          "source_name": "South China Morning Post",
-          "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYm43QnFhOWVvcTVPdTVJZkFkdGs2S3lFY3FsZVp3dlhlQUxMdV9sN3p5YVBqc1dmYzItWVFMRnI5QWVMTkxIX3ZLaGhYejVlN0JlS3JLS01EeUdDM2tZNWx1ejYyUW5kbnJ6Uzg4VlUtVEp0SU5taDNONjZKRDlWMVhEaTB1SmhYbURwS2ZTWThjSFFhOE9GeTZLMFNYVTVOUXp3YzVkOE5zTFZTTG5TZVhtNV9UTlljX3I0TVlsNThsZmNsZUJaNWhIc0FYTVVuWXpJS9IB1AFBVV95cUxNX0t3NkZydUE1SW0wQ3lzcktxV2tJU0h2QTB3aXpXdkp1T1BQeGNNMWx0dk9QRUxwamg5RTdBVDZtd0p1SGV0M2JKNktJd0RLbmU1MW9iVGtaY2ZMLTBrQlBzVEI3ckpIUkc4Qm1pQU1Zcm1Sem1lTXkyeTFjcnk1ZDRGSVp3V1dfOGxOOXZ2ZXVpc2pGWFY3YkZpQVhDWWJPRmpGeTE1UFQ0NTE5S09tdmI1azYxYzJCTlNDMG9sTHhmbFhVZWhzTlllVVhTSUlDaTJkcA?oc=5",
-          "published_at": "Thu, 31 Dec 2026 11:31:53 GMT",
           "lang": "en",
           "tags": []
         }
@@ -547,13 +547,15 @@
           ]
         },
         {
-          "title_original": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-          "title_ja": "イランが地域協議を求める中、トランプ大統領、イラン攻撃について「差し迫ったものはない」と発言",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-          "published_at": "Fri, 01 Jan 2027 02:59:49 GMT",
+          "title_original": "Six Tankers Catch Fire in Strait of Hormuz, Iran Naval Forces Say",
+          "title_ja": "ホルムズ海峡でタンカー6隻が火災、イラン海軍が発表",
+          "source_name": "Tasnim",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlJOVlBTcGh3WmRjV2xNVGhYekh3VXBSWU05T1JfR1lZeVh6LXpsSUxxNlh6dFdoT1ptbTZTWTJERS1qbEVqRDBiUWt4cnJXbG01X1A1M196WWZjSTU1LUJ4a1pkbDh6MDVGZ3BtU29hMXFHWklnRzNuU2lHYThzdGpjSlZSNkJZZGl2U29NRWVMSzNQYVNDZmRyZFFXVm9Fa3JLUVZPSnc1Q0o2UnRuRGg2bGRRTlVN0gG-AUFVX3lxTE04WEFpbHJVZDRYaTJ2cTRrMzA2X1ROZlpmV3pCQWFWSGhfdnhQYUl5VV9VQlh3N0wtSXRlVndmZ1JfMVU3UDdjdGtJZkpWVGNfSzVsNGZ2Nk5rSG52WGJCaEtHeXdldk91QVQyMU43VmtremVFM3g5Y3dMcmd6akZ3emhRMnp5ZlduR1VWOXdQMVlaY1FNNEVSNnRaUGhYTmI3MmZ5RjVXa0VUNEtQZ1BjTGtTTThnVzVvY3BjTEE?oc=5",
+          "published_at": "Fri, 01 Jan 2027 06:11:19 GMT",
           "lang": "en",
-          "tags": []
+          "tags": [
+            "海運"
+          ]
         }
       ]
     },
@@ -561,8 +563,8 @@
       "label": "バブ・エル・マンデブ海峡（紅海）",
       "items": [
         {
-          "title_original": "フーシ派、紅海南部で機雷敷設か 海運要衝へ影響懸念―イエメン",
-          "title_ja": "フーシ派、紅海南部で機雷敷設か 海運要衝へ影響懸念―イエメン",
+          "title_original": "フーシ派、紅海南部で機雷敷設か 海運要衝へ影響懸念―イエメン：時事ドットコム",
+          "title_ja": "フーシ派、紅海南部で機雷敷設か 海運要衝へ影響懸念―イエメン：時事ドットコム",
           "source_name": "時事ドットコム",
           "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OWXUzZGtfb2xLNzFjUHBzM0xFSll0TnVrcGVEcVhtNTQwOUVHdTYtaFdFQkk0Z0ZodkhubXdVOTBtemc0VUhtVUJ6UjRWWjBUMEw1Z1pSYjZabmw0dnViaHE0OA?oc=5",
           "published_at": "Fri, 01 Jan 2027 00:08:00 GMT",
@@ -626,7 +628,7 @@
         },
         {
           "title_original": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-          "title_ja": "フーシ派が紅海南部の石油チョークポイントに機雷を配備、サウジ軍が発表",
+          "title_ja": "フーシ派が紅海南部の石油チョークポイントに地雷を配備、サウジ軍が発表",
           "source_name": "CNBC",
           "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
           "published_at": "Thu, 31 Dec 2026 16:18:46 GMT",
@@ -827,7 +829,7 @@
         },
         {
           "title_original": "Euronext wheat posts 24% yearly rise as Black Sea disruption boosts EU exports",
-          "title_ja": "黒海の混乱でEUの輸出が増加、ユーロネクストの小麦は年率24％上昇",
+          "title_ja": "黒海の混乱でEU輸出が増加、ユーロネクスト小麦は年率24％上昇",
           "source_name": "Marine Link",
           "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaDBoY1J0ODdrUld2eG9sQktDMG1yM0ttVl80X0JwbDA0QzRzM09SUk5ObUhHSjJQRzBkb0R2c0RhbTN2Z1FTQk9rSFoxSGF3ekQzQU5CN3hsYlc3RWp1aElUaEVORUl4UGJQZWVPUzBVcWVVSTVfd2xSUVdvdnNzdzdfLU9ITWRmWWlGRWFhY1MzLVc5MmtsVDZvM0dOUEtCOWNYbGYtRQ?oc=5",
           "published_at": "Thu, 31 Dec 2026 18:49:31 GMT",
@@ -836,7 +838,7 @@
         },
         {
           "title_original": "Russian Oil Exports by Arctic Route Jump Amid World Freight Crisis, Data Shows",
-          "title_ja": "世界貨物危機の中で北極ルートによるロシア石油輸出が急増、データが示す",
+          "title_ja": "データによると、世界貨物危機の中で北極ルートによるロシアの石油輸出が急増",
           "source_name": "EnergyNow.com",
           "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGliTEFnUU5XbE1MOFk1blQ4QjUwQW9WcVdtUWQwN1dSTkNZMVdkYklLYTNYakUxdFk5OVdfeDFLMkh3eWJtaHQ1U1o2RXUyQkdDTHp5dE1DMV9NcGFwNUVxUEFZc2pVYnZsMzVoaXJCNHdLWVZ1N2ktRl9EanUxbFlSZ09lbXBRRTJFWHRCZHdlbGs1VXo3Y0dfSGlPWkJsQ1F0MUNpakRUdS1Y?oc=5",
           "published_at": "Thu, 31 Dec 2026 15:33:34 GMT",
@@ -895,7 +897,7 @@
         },
         {
           "title_original": "Argentina's new copper projects to total US$20.3bn, nearly double Chile's",
-          "title_ja": "アルゼンチンの新たな銅プロジェクトは総額203億米ドルに達し、チリのほぼ2倍となる",
+          "title_ja": "アルゼンチンの新たな銅プロジェクトは総額203億ドルに達し、チリのほぼ2倍となる",
           "source_name": "BNamericas",
           "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUJuM3MwdkxWb0VtLV81SEN1TDFLR0p3Ynp2Y2UtQXh3c3RNejdTcm92bElmWU9jTWRPT0ZsbGV4Sl9FaUZwaE1zcGtZTXpjOHNscHJnMF91eG1jblJfY2M3RGJ0MXVCWlBsRVFyV00waHdrRHdmWHp0STk0OFNzaUtTSFhDaGV4LXctdkVvcDRmTGtPbF9qRjJnVllqRzZsQnFTRE5R?oc=5",
           "published_at": "Thu, 31 Dec 2026 14:47:38 GMT",
