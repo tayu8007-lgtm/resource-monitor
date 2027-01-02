@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:37:50.688168+00:00",
+  "updated_at": "2027-01-02T01:48:23.114789+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -27,20 +27,20 @@
           "tags": []
         },
         {
+          "title_original": "露ウクライナ、一時停戦2回目終了 双方が前線付近で違反行為か",
+          "title_ja": "露ウクライナ、一時停戦2回目終了 双方が前線付近で違反行為か",
+          "source_name": "毎日新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9feEJmNWNmYzZDSUExMEl4V2NGb2NYTmgwSHlVTGthZWN0bHUwZ3hIaGQwWTRjX3VFYTFfVTBhaDFGWFdfcnRpU1Etb0xyTk9RbTM1Mlp5U2pCN290bXFHclZIaDZFOUJW?oc=5",
+          "published_at": "Fri, 01 Jan 2027 23:59:57 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "イラン、中東全域に広がる「痛みを伴う」戦争警告 トランプ氏が攻撃再開を検討する中",
           "title_ja": "イラン、中東全域に広がる「痛みを伴う」戦争警告 トランプ氏が攻撃再開を検討する中",
           "source_name": "CNN.co.jp",
           "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KN09wTHpzQmZHeGNNeV9OZHZlV1lNOG1PZTZSbUk3NUk2WDV1ZTdybnlrSlc0bHRzdDA4T09PMGlmOWVjaHdub2FyN3hicWZ4?oc=5",
           "published_at": "Fri, 01 Jan 2027 00:41:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "露とウ 年末年始の一時停戦が終了",
-          "title_ja": "露とウ 年末年始の一時停戦が終了",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45OTNCY0lMcV91SkYtNEpfYU16aWVUTllDQjNOODFsZjJhcnNDWkpCMjE5ZG1PS2JiT0Vwd0FmOVMyZmJ3ZmdSU2hNVFNBLV9Y?oc=5",
-          "published_at": "Fri, 01 Jan 2027 22:52:26 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -121,18 +121,18 @@
           "title_ja": "中国が重要鉱物の輸出規制を強化する中、日本は2027年から深海レアアース採掘に資金提供",
           "source_name": "DW.com",
           "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTFLNDk0MTJtcy05N1dMOHR1QVhNTWswRzBDRFlGbFBSZl9XbWtkYzJxenQwRE1MbmxDdjlIZGtId3JUaEthQnRFaEhPU0RyVEVBRnNGaGNDQ18tX21hNlN3a1RWcnk3NS1VR3AwNHhNMVFOMjhucEdRejhGdHp6YtIBgAFBVV95cUxQQWlNTkQ4TGU0RXZFY0VRZXN2LVA5cUluRjJyZ1lVSnhVWlgzN0F6U3pud3ZvdnhSa0lSMGFoYUV1SlBlREhhUVJJWDJzSS03eVZtakJ4LUR0N05KbjItM1Y5TThaQmYyZVVZWlZMc2J1M1dzdXFud3hnclFwQU5BYw?oc=5",
-          "published_at": "Fri, 01 Jan 2027 20:54:41 GMT",
+          "published_at": "Fri, 01 Jan 2027 13:23:14 GMT",
           "lang": "en",
           "tags": [
             "規制・制裁"
           ]
         },
         {
-          "title_original": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
-          "title_ja": "2027 年にレアアースに投資するには: 知っておくべき 3 つの銘柄",
-          "source_name": "Nasdaq",
-          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wQWY3ODFkTDNNMlZoem41YkhKSzlqX3Z0Q1JKRTRoVm4xbVo3Ym1VSkdfSzRrcENRTHIxekF6ZzM3TDkwMVpzaUkyNGNFbENUYmFScmhmMm5EVjJSaEdoNi1NXzVrZl9GZkVUSjBTZm8waVJKZjhVd0JpS0RGQQ?oc=5",
-          "published_at": "Fri, 01 Jan 2027 19:05:00 GMT",
+          "title_original": "Automotive Rare Earths Beyond Magnets: Supply Risks",
+          "title_ja": "磁石を超えた自動車用レアアース: 供給リスク",
+          "source_name": "Rare Earth Exchanges",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0Yl9oZU5XcmJXM01naDYwbVB6U01GWW8xU3BzdXhtSmJjdWRaNDhxekV4Q1BjalY0a3dyNHVULXZ5cEdtVUpOakpfNHF6MVd1ZzFxS0lVTzUycmVlQ0lZYnF4bG5hVEtSR1F3NWM5bHhFNmFCNDVxdUxkTVM2Zm8?oc=5",
+          "published_at": "Fri, 01 Jan 2027 22:02:52 GMT",
           "lang": "en",
           "tags": []
         },
@@ -205,11 +205,11 @@
           "tags": []
         },
         {
-          "title_original": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-          "title_ja": "ロシアとウクライナ、違反主張にもかかわらず新年の停戦維持で捕虜交換を拡大",
-          "source_name": "BBC",
-          "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-          "published_at": "Thu, 31 Dec 2026 20:15:31 GMT",
+          "title_original": "Russia and Ukraine begin final stage of their largest prisoner of war swap, Russian media say - ABC News",
+          "title_ja": "ロシアとウクライナ、最大規模の捕虜交換の最終段階を開始、ロシアメディアが報道 - ABCニュース",
+          "source_name": "ABC News - Breaking News, Latest News and Videos",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSGFTNzMzVFpBVHpPVmItZWMydlk3eDZqcV94LTZQY3hPOTNZWDVYZFV4cVFGWmFQYU10TWpKNHRZaEZNR05hREhLa01GVEdqYk1uQ0VKZ0FEOUIzbEw1T3d4dVRNZXZITVFxekFqUUhnVW9lcVJlSkhMYW93a25mUGZGZmJkNzFOMG4xb3lBOEtRZ3VnWHRPUU9zeFJzZXczZ1VsLVFVc3c1eEnSAbABQVVfeXFMUFFHUG9ybzZBUjdEdm12d2hYeG11SUhBaUVNZEQwSWZhR0kzeXJmUUdobjFBbTJjX1pqZnRpajZwSlMzLTV1QmY1U2c3MUkwQVpRTGc2TzNKdXpvbkRUMXNjY1hVVlRjY1J3ZUtFOGhWTXpCR29idVo0OXA4TDl6bEdLb19YS3FaUVVBOVRNRHVrai1MQkdmMjFzY0ZoUTRHYWxRZDFsT1RxSm5sMEJUaXo?oc=5",
+          "published_at": "Wed, 30 Dec 2026 13:33:35 GMT",
           "lang": "en",
           "tags": []
         }
@@ -279,7 +279,7 @@
           "title_ja": "原油価格の高騰はイラン戦争の経済的損失を思い出させる",
           "source_name": "The New York Times",
           "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
-          "published_at": "Thu, 31 Dec 2026 21:06:10 GMT",
+          "published_at": "Thu, 31 Dec 2026 12:08:49 GMT",
           "lang": "en",
           "tags": []
         }
@@ -329,7 +329,7 @@
           "title_ja": "データによると、2026年には政治的暴力が増加した。今年はさらに悪化する可能性があります。",
           "source_name": "The Washington Post",
           "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZk9PZ2QtelVmSTRYVkh3OHhsaVVwRGxGd180VlZHOG1zMUFIS3VDSjNaSGlSeGlHekswS1pKVkptdEFEMUsyLTlpeXdRbVEzWHY0TkQwd0VmU213NkIwd3pxN1piU1hjMFVRSVlNQ01FS0VYenpzTi1JUnczZ3lyQWxTN25UY0NHZjYxVHFFVjRzZm5yRnd4Z0ZqX3hqMXJsaG9meXAxWjNIWmhzSFpFc3J0Zw?oc=5",
-          "published_at": "Fri, 01 Jan 2027 23:07:56 GMT",
+          "published_at": "Sat, 02 Jan 2027 01:12:14 GMT",
           "lang": "en",
           "tags": []
         },
@@ -394,7 +394,7 @@
         },
         {
           "title_original": "Rwanda deepens role in Congo conflict despite peace push, UN report says",
-          "title_ja": "ルワンダは和平推進にもかかわらずコンゴ紛争での役割を深めていると国連報告書が指摘",
+          "title_ja": "ルワンダは和平推進にも関わらずコンゴ紛争での役割を深めていると国連報告書が指摘",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2VyMkp2OVpJVTVOLWV0TU1oZG5vOVN4NUVPaUxSVW1xaFVkVk5idGxtLXdaTXdRWTJ1SzRZd3FpTzRiZmh2REZFUVp4U2JmTzZwQVJlczMwVU1td0cxS2oyaUVQM2dfRnY0bmYyMWFvaXJ5Unh4LTBJWlVuY3k2ZnJoMTd3RU5LYXZnek9iWG9UeXV4VnJCRXpqcTdXT2FhcVFjRlp0NUZNQjBYeW1UZlJtTVFyTkl5?oc=5",
           "published_at": "Thu, 31 Dec 2026 22:24:58 GMT",
@@ -462,7 +462,7 @@
         },
         {
           "title_original": "Is time on America’s side in the Taiwan Strait?",
-          "title_ja": "台湾海峡では時間は米国側にあるのか？",
+          "title_ja": "台湾海峡で時間は米国側にあるのか？",
           "source_name": "Noahpinion",
           "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfSm5iVExuZ3NWakx4TVRrQUlqbnBQcC03U0FOLU9GSmZ6ZXp3VzNHTjR6NDdEbnh0TFhqNVZaemxMX1dYc3BQZWkzYm83d3dOdmNxQ0pReFRURUVtVDhMZWFSUWdmSllfZFU4UDFtVVRUN1lKM3M4?oc=5",
           "published_at": "Fri, 01 Jan 2027 14:41:01 GMT",
@@ -532,7 +532,7 @@
         },
         {
           "title_original": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News",
-          "title_ja": "米国、世界の石油市場を混乱させる封鎖の中、ホルムズ海峡で機雷敷設船を標的に - ABCニュース",
+          "title_ja": "封鎖で世界の石油市場が混乱する中、米国、ホルムズ海峡で機雷敷設船を標的に - ABCニュース",
           "source_name": "ABC News - Breaking News, Latest News and Videos",
           "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
           "published_at": "Fri, 01 Jan 2027 09:00:27 GMT",
@@ -554,7 +554,7 @@
         },
         {
           "title_original": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz",
-          "title_ja": "イラン、ホルムズ海峡で機雷攻撃後、石油タンカー２隻が火災発生と発表",
+          "title_ja": "イラン、ホルムズ海峡で艦雷攻撃後、石油タンカー２隻が火災発生と発表",
           "source_name": "Middle East Monitor",
           "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3BkQi1VNjAzX2N1Qm9USExhOGtxeHFpSF9FLXZlYVdpRU5fand4V0R1U1R2ekF1WTBhVEcxSDZ0X01tSGsxSVB4My1DZW5PZFRGbnRhUU9sQThidFNyb2tNb09Namw5V3pBc20xbnhVVUJfZS1lREYzZVpFRlhNa3ZEcWFJTmpSZzliS3JncGtOcmRmUmNSRW1CQ0hXenJVbjl3RmZ6UldsajJtUGpkZE9mRmNIaDRicTY3bjFjdDFhTk3SAcgBQVVfeXFMTlJOT0ZOd2lRSkx4UGJPRnVwQldBcGFJSy1PWXJVLVF5X05sM2pfRmJwT1RNYkR4cElOa2l1d0lxREk1d3RDOWkwODRQTGx4dm94MjZEOWp2c2M2SUNMZzZCN3JaVE53bkhuLWw2YlVkQ2hjU0xVSXMybk5lcEpHLXRzeENlVUEtMV82NmExQVFDWk5mMjlSWlY4YkdNSmNqUFMydzV4bEdubGhCWnpNNzVHYmVybjBtc1dmRnNnSkdRc1oxVTBjdWo?oc=5",
           "published_at": "Fri, 01 Jan 2027 14:05:15 GMT",
@@ -580,20 +580,22 @@
           ]
         },
         {
+          "title_original": "【図解】紅海南部で機雷敷設か＝フーシ派、海運要衝へ影響懸念―イエメン（時事通信）",
+          "title_ja": "【図解】紅海南部で機雷敷設か＝フーシ派、海運要衝へ影響懸念―イエメン（時事通信）",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLRFFCYUtsMGg5WS1VYnh2STNJVnhlTmNtTDEtcTVYakhuOHU2OTFRNWRTTE9zdkJ4a3hCSDRodEFMcjktSUVXT2tNUFk1Y1FZX1pxbnc1bVBHNVZ5UjVfcHVvaExGRGRDYTM0UEVrRUQtbGlTeTBjXzZDLW93VzA?oc=5",
+          "published_at": "Fri, 01 Jan 2027 00:10:20 GMT",
+          "lang": "ja",
+          "tags": [
+            "海運"
+          ]
+        },
+        {
           "title_original": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
           "title_ja": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告",
           "source_name": "Reuters",
           "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZGV5MlEtN1ZzWGlycEZGMWxtZ082ZS1RbWRPZlgtSVpDUUhmSzRwR3RBbHg2TERSanZpZnBERHNEZjdhVG9nT2dvLURVUW1KUWJFaHhHd2tmNEd5M3dTLWZheS1EdVFyUW9MRlN6WVEzSWQ2bHdfY3p6RGlyODdadE1CQUl1MGs?oc=5",
           "published_at": "Wed, 30 Dec 2026 00:12:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告（ロイター）",
-          "title_ja": "フーシ派、サウジ各地のエネ施設攻撃と発表 紅海沿岸全港に退避警告（ロイター）",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zUFQzZkxaNnlsWFpHNTM0WURMMVZGUUpwbGxzek80X2tMZ043UURnNWFMRnB0WmZPM0YwTnRwVjlEWjB3NG9sVzNmcDQ4bjBkR0lxYkJaZkJjY3Q1RGQwOXZ1WHI1dExHVVJSdHpBUWVsNTFmaHVZV0JRNk5kVms?oc=5",
-          "published_at": "Wed, 30 Dec 2026 00:12:19 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -629,11 +631,11 @@
           "tags": []
         },
         {
-          "title_original": "Houthis Have Begun Mining Southern Red Sea Shipping Lanes, Coalition Says",
-          "title_ja": "フーシ派が紅海南部の航路で採掘を開始、連合軍が発表",
-          "source_name": "The Defense Post",
-          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbTNSN0ZYd1ZTRFNxVlJMek9UWlB3Yk1BckRYMnhpTFQxVTFqVlJ6dFM2eVdpbGNkaldpM3BRRHlZVjdRMGx3d3lFOVlGV2w2NUpnc3pqcHRpZ3psRnZPbXgzRDhjWEgtMkh0ejJtSV8wZUdKVWJvZEVIMnNrYTRQY3g2MFBzbUpkLV91dWNMZlpCNFVpelBKX2NDdWdTblRLai1tRkNVZWFRcHZFdExDdA?oc=5",
-          "published_at": "Fri, 01 Jan 2027 04:14:02 GMT",
+          "title_original": "More Ships Change Course in the Red Sea After Houthi Threats, Shipping Data Shows",
+          "title_ja": "フーシ派の脅威を受けて紅海で航路を変える船舶が増加、船舶データが示す",
+          "source_name": "EnergyNow.com",
+          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNm4xcEVDa201dEJsd2R6VFdHRWhIVU9TOWlIZFVWQWtZaHJmdmIzRTgzTFhSV0RuM0RHdXE0ekpQYk96dlMtUnZvdWVqdFRVODBWajAtcE4tV2pBQVUxUHdjWm50dE1Hb0FibWF2aTNsVEdOR3VTUm03Q3o2NDRGc295d1l6eUNpLVFhMHl5SHBHNjdMT1hNbzNINXdmOW84ZnA3Wm5UdmdfUEg0MlVTUQ?oc=5",
+          "published_at": "Thu, 31 Dec 2026 18:45:54 GMT",
           "lang": "en",
           "tags": [
             "海運"
@@ -771,20 +773,22 @@
           ]
         },
         {
+          "title_original": "Panama Canal limits ship transits due to El Nino drought",
+          "title_ja": "パナマ運河、エルニーニョ干ばつのため船舶の通行を制限",
+          "source_name": "India Shipping News",
+          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHpyaEtqSDBhc0tpclBEQy12dnBLYzFDdDlINDVFLTVhS2tyYlFvd1U4WExoeUo3Mjl5b2p6QVM2eUxYSkFPRTRrVmVvd3hjbG9hN3R1S01tTlhoTDY0Z2RYSVdfbV91U0xKRi1lT1RHYnNqQlR2eExlV0JoYzhkZTdJaVk1N2J6blFUZkJ6MHlwT29jdGtZYnZieWRkcGduVFp6Vkp0Z0k0cERnUGNR?oc=5",
+          "published_at": "Sat, 02 Jan 2027 00:57:42 GMT",
+          "lang": "en",
+          "tags": [
+            "規制・制裁"
+          ]
+        },
+        {
           "title_original": "Panama Canal to Cut Daily Ship Transits as Drought Reduces Water Supply",
           "title_ja": "パナマ運河、干ばつで水の供給量が減少し、毎日の船舶の輸送を削減へ",
           "source_name": "Global Trade Magazine",
           "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQjNGdGdCZ1ZIdjNlQ0dNVE45cGgySEdhVlp2Wkkyc0RCVXNmMERhQjhKelc0cjUwMHFXaFQyRnBOaUxxa1NiWEZIcERfQWpYaWtuNll2ZnlNdkxtWkd5OWk2aDVFY011b01YSGFSZDBRekJJc2xHakszdWphcnFCWTNDaE55dGI4QkUxQ19CSnlza1hkSDIxbGZFNW9pT2Q0X2dzcVpR?oc=5",
           "published_at": "Fri, 01 Jan 2027 07:44:09 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Driest November forces Panama Canal to adjust draft – El Niño to peak",
-          "title_ja": "11月の最も乾燥したパナマ運河は喫水の調整を余儀なくされ、エルニーニョはピークに達する",
-          "source_name": "Shipping Telegraph",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2JSTVNuQ1k2Tm5qNFFPdVJYYXF5UFBzVlFYNmkwblFXY1ViNmVZQnNqdnVJLVB2ajdOdzhfVzhfVEZTSW9wbHd3SWFYRUs3bF9WR09OWEw3NnBuaVRHRy1aM0J0a2sycjRZbG1tVk1UaUZpcUtQNHNqcVlPLUpSa19GTmU1VGlTNFQxZm44TmM2VEFGWUl0bkItdW13anpoSTkxUkZtMHoybGRxVFlsaERwQQ?oc=5",
-          "published_at": "Wed, 30 Dec 2026 08:00:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -882,20 +886,20 @@
           "tags": []
         },
         {
-          "title_original": "チリ、アングロとコデルコの銅鉱山統合計画を見直しへ－河川汚染受け",
-          "title_ja": "チリ、アングロとコデルコの銅鉱山統合計画を見直しへ－河川汚染受け",
-          "source_name": "Bloomberg",
-          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Bdkx1VFdQMGZERHptUGFYN0IzWUZhT2pYYXhGWTJQRHRPZVYwUXZMNjFVNVNWZ1BKYVh3YktTTldWYjFvaHpCQ3JHVlVfNy0zaWJ0SllYTXRSQUpqbVpZV0xmVmtYV2ZYdklfRTY5Z2JNRmdBUU1V?oc=5",
-          "published_at": "Mon, 28 Dec 2026 00:49:00 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "銅はCOVID-19との闘いに役立つか？チリから学ぶ3つの教訓",
           "title_ja": "銅はCOVID-19との闘いに役立つか？チリから学ぶ3つの教訓",
           "source_name": "World Economic Forum",
           "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbFBpelNCT1dwUW1sbnRSVENnT1NPS1pWSGNLZWFCR1lJd2VmUnpjY0tjNk8wRnJud2pTZDh6cFZhWEVxQlFCbGZiZWdoWi1QaEJ6Y2ExNmRORW1WWmpZNFJTQzdCd2ttX1FfOXVtSnBPakYyVFlNdG1zTXhuaXVkeUI4b3NTZFVpUy1IVFpib1hMeUtmcG8tT2hLVk9XRUFKRmhobk5TWDQ4Q1owODg2RmxTNA?oc=5",
           "published_at": "Tue, 27 Oct 2026 08:23:53 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "チリ、アングロとコデルコの銅鉱山統合計画を見直しへ－河川汚染受け",
+          "title_ja": "チリ、アングロとコデルコの銅鉱山統合計画を見直しへ－河川汚染受け",
+          "source_name": "Bloomberg",
+          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Bdkx1VFdQMGZERHptUGFYN0IzWUZhT2pYYXhGWTJQRHRPZVYwUXZMNjFVNVNWZ1BKYVh3YktTTldWYjFvaHpCQ3JHVlVfNy0zaWJ0SllYTXRSQUpqbVpZV0xmVmtYV2ZYdklfRTY5Z2JNRmdBUU1V?oc=5",
+          "published_at": "Mon, 28 Dec 2026 00:49:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -921,7 +925,7 @@
         },
         {
           "title_original": "Argentina's new copper projects to total US$20.3bn, nearly double Chile's",
-          "title_ja": "アルゼンチンの新たな銅プロジェクトは総額203億ドルに達し、チリのほぼ2倍となる",
+          "title_ja": "アルゼンチンの新たな銅プロジェクトは総額203億米ドルに達し、チリのほぼ2倍となる",
           "source_name": "BNamericas",
           "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUJuM3MwdkxWb0VtLV81SEN1TDFLR0p3Ynp2Y2UtQXh3c3RNejdTcm92bElmWU9jTWRPT0ZsbGV4Sl9FaUZwaE1zcGtZTXpjOHNscHJnMF91eG1jblJfY2M3RGJ0MXVCWlBsRVFyV00waHdrRHdmWHp0STk0OFNzaUtTSFhDaGV4LXctdkVvcDRmTGtPbF9qRjJnVllqRzZsQnFTRE5R?oc=5",
           "published_at": "Thu, 31 Dec 2026 14:47:38 GMT",
@@ -974,7 +978,7 @@
           "title_ja": "中国が重要鉱物の輸出規制を強化する中、日本は2027年から深海レアアース採掘に資金提供",
           "source_name": "DW.com",
           "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTFLNDk0MTJtcy05N1dMOHR1QVhNTWswRzBDRFlGbFBSZl9XbWtkYzJxenQwRE1MbmxDdjlIZGtId3JUaEthQnRFaEhPU0RyVEVBRnNGaGNDQ18tX21hNlN3a1RWcnk3NS1VR3AwNHhNMVFOMjhucEdRejhGdHp6YtIBgAFBVV95cUxQQWlNTkQ4TGU0RXZFY0VRZXN2LVA5cUluRjJyZ1lVSnhVWlgzN0F6U3pud3ZvdnhSa0lSMGFoYUV1SlBlREhhUVJJWDJzSS03eVZtakJ4LUR0N05KbjItM1Y5TThaQmYyZVVZWlZMc2J1M1dzdXFud3hnclFwQU5BYw?oc=5",
-          "published_at": "Fri, 01 Jan 2027 20:54:41 GMT",
+          "published_at": "Fri, 01 Jan 2027 13:23:14 GMT",
           "lang": "en",
           "tags": [
             "規制・制裁"
