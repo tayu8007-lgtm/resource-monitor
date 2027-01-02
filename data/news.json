@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:38:31.982671+00:00",
+  "updated_at": "2027-01-02T05:34:21.439722+00:00",
   "sources_used": [
     "Google News RSS (JA/EN)",
     "GDELT DOC 2.0 API (ArtList)"
@@ -18,20 +18,20 @@
           "tags": []
         },
         {
-          "title_original": "露とウ 年末年始の一時停戦が終了",
-          "title_ja": "露とウ 年末年始の一時停戦が終了",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45OTNCY0lMcV91SkYtNEpfYU16aWVUTllDQjNOODFsZjJhcnNDWkpCMjE5ZG1PS2JiT0Vwd0FmOVMyZmJ3ZmdSU2hNVFNBLV9Y?oc=5",
-          "published_at": "Sat, 02 Jan 2027 03:38:11 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
           "title_original": "過去の停戦局面を検証 日米株価指数は停戦の3〜4週前から上昇 野村證券ストラテジストが解説",
           "title_ja": "過去の停戦局面を検証 日米株価指数は停戦の3〜4週前から上昇 野村證券ストラテジストが解説",
           "source_name": "野村證券",
           "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11TFh2cS1RUjFNaGk0WXJ3dGp6MTRFbF9IemFqU0laSXBLYlpGR2RlT3lQQzVxdnJZd2EzYW85MVdKS04tYUFDNnIwZlgyYWVMSFl4bk9peEUtRlNZa0xr?oc=5",
           "published_at": "Wed, 30 Dec 2026 08:00:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
+          "title_original": "露とウ 年末年始の一時停戦が終了",
+          "title_ja": "露とウ 年末年始の一時停戦が終了",
+          "source_name": "Yahoo!ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45OTNCY0lMcV91SkYtNEpfYU16aWVUTllDQjNOODFsZjJhcnNDWkpCMjE5ZG1PS2JiT0Vwd0FmOVMyZmJ3ZmdSU2hNVFNBLV9Y?oc=5",
+          "published_at": "Fri, 01 Jan 2027 22:50:05 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -106,22 +106,20 @@
           ]
         },
         {
-          "title_original": "米、精錬銅に15％輸入関税、27年1月1日から | ロイター",
-          "title_ja": "米、精錬銅に15％輸入関税、27年1月1日から | ロイター",
+          "title_original": "対イラン攻撃再開、原油さらに押し上げ イランの報復規模注視",
+          "title_ja": "対イラン攻撃再開、原油さらに押し上げ イランの報復規模注視",
           "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVMnd0Z1lyUHc4Z2RYYnFlNEpMelRVYUN4Zy1kWUF2RUZCZExRbTlwcTBtT0RFd0VxbEVxZWNzcUphU1VNYzV0RmRhbDJGRGxaUV9maUZja2QzZERnRG1pZGZzbGpBSTh2YjY1WGNYcXpqU2lOWTBkM1ZNT3ZMUQ?oc=5",
-          "published_at": "Thu, 31 Dec 2026 03:07:00 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oVm5KeTMwWlFuX1BWbFFnS3hoa09NQjJmX012MnQ0U0VsUU9mVElwLVNMQXBsTS1HWGdPM183Z3Q0cUphU2hwV3ZZcFJEeklZMjBudUh4Qkl3SzdyWm82cFdpcXJFVXZiaTZBNnJGNFlvaEtBMDBOeXpHYzA1N0E?oc=5",
+          "published_at": "Sat, 02 Jan 2027 05:04:10 GMT",
           "lang": "ja",
-          "tags": [
-            "規制・制裁"
-          ]
+          "tags": []
         },
         {
           "title_original": "Japan funds deep-sea rare earth mining from 2027 as China tightens export controls on critical minerals",
           "title_ja": "中国が重要鉱物の輸出規制を強化する中、日本は2027年から深海レアアース採掘に資金提供",
           "source_name": "DW.com",
           "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTFLNDk0MTJtcy05N1dMOHR1QVhNTWswRzBDRFlGbFBSZl9XbWtkYzJxenQwRE1MbmxDdjlIZGtId3JUaEthQnRFaEhPU0RyVEVBRnNGaGNDQ18tX21hNlN3a1RWcnk3NS1VR3AwNHhNMVFOMjhucEdRejhGdHp6YtIBgAFBVV95cUxQQWlNTkQ4TGU0RXZFY0VRZXN2LVA5cUluRjJyZ1lVSnhVWlgzN0F6U3pud3ZvdnhSa0lSMGFoYUV1SlBlREhhUVJJWDJzSS03eVZtakJ4LUR0N05KbjItM1Y5TThaQmYyZVVZWlZMc2J1M1dzdXFud3hnclFwQU5BYw?oc=5",
-          "published_at": "Fri, 01 Jan 2027 12:25:38 GMT",
+          "published_at": "Fri, 01 Jan 2027 16:25:38 GMT",
           "lang": "en",
           "tags": [
             "規制・制裁"
@@ -137,11 +135,11 @@
           "tags": []
         },
         {
-          "title_original": "Oil top gainer among commodities in 2026, precious metals take a beating",
-          "title_ja": "2026年にコモディティの中で原油がトップ、貴金属が逆転",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-          "published_at": "Thu, 31 Dec 2026 20:21:17 GMT",
+          "title_original": "Rare earths and why the US has winning hand",
+          "title_ja": "レアアースと米国が勝てる理由",
+          "source_name": "Taiwan News",
+          "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5seG9NZzRyMEQtMU1JMW96ck12Z2RadWtVVFBoWC1WX0NkZ3pnXzE1Z19rWWRTMm9fbFZzQ3VMLWZIZllkS0lvTjVEYmo1aHZ4MnZCOQ?oc=5",
+          "published_at": "Sat, 02 Jan 2027 04:47:00 GMT",
           "lang": "en",
           "tags": []
         }
@@ -205,11 +203,11 @@
           "tags": []
         },
         {
-          "title_original": "Trump announces new US strikes on Iran, threatens to destroy energy infrastructure",
-          "title_ja": "トランプ大統領、イランへの新たな攻撃を発表、エネルギーインフラを破壊すると脅す",
-          "source_name": "The Kyiv Independent",
-          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORlByVkRQY1dpYkRvTFJXUEhNdThuWmdTZVRhTkllU2gwNndXNUVxRm9ydlowQnE3TVpTUUo4SzJWcHpucUEyVldmczBTeHU2UlhTaWJxVHA3N2hlRnJ2QUlYeWtuUVM4azVwOWU5ZW9fOVVqVXhGbnZCVFhBQUZ5b3NZbW5jYWVLZTRSYlhLbHU2YXdrU1dNM2tYSkdWOHNXdDBiMWc2cUREZDZGNVZF?oc=5",
-          "published_at": "Fri, 01 Jan 2027 23:20:00 GMT",
+          "title_original": "Russia and Ukraine begin final stage of their largest prisoner of war swap, Russian media say - ABC News",
+          "title_ja": "ロシアとウクライナ、最大規模の捕虜交換の最終段階を開始、ロシアメディアが報道 - ABCニュース",
+          "source_name": "ABC News - Breaking News, Latest News and Videos",
+          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSGFTNzMzVFpBVHpPVmItZWMydlk3eDZqcV94LTZQY3hPOTNZWDVYZFV4cVFGWmFQYU10TWpKNHRZaEZNR05hREhLa01GVEdqYk1uQ0VKZ0FEOUIzbEw1T3d4dVRNZXZITVFxekFqUUhnVW9lcVJlSkhMYW93a25mUGZGZmJkNzFOMG4xb3lBOEtRZ3VnWHRPUU9zeFJzZXczZ1VsLVFVc3c1eEnSAbABQVVfeXFMUFFHUG9ybzZBUjdEdm12d2hYeG11SUhBaUVNZEQwSWZhR0kzeXJmUUdobjFBbTJjX1pqZnRpajZwSlMzLTV1QmY1U2c3MUkwQVpRTGc2TzNKdXpvbkRUMXNjY1hVVlRjY1J3ZUtFOGhWTXpCR29idVo0OXA4TDl6bEdLb19YS3FaUVVBOVRNRHVrai1MQkdmMjFzY0ZoUTRHYWxRZDFsT1RxSm5sMEJUaXo?oc=5",
+          "published_at": "Wed, 30 Dec 2026 13:33:35 GMT",
           "lang": "en",
           "tags": []
         }
@@ -264,20 +262,20 @@
           "tags": []
         },
         {
+          "title_original": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+          "title_ja": "イランに対する攻撃の再燃により、原油価格に新たな上昇圧力がかかる",
+          "source_name": "Yahoo Finance",
+          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU0lYTzlyTnRrWUJCZzhvelAzNnhCQWg5MnN6RmU5Q1lUTzR6c3dURFp2VF94X2w5dkFTS21JNTVMS0c2SXljTzdLc0ZsM3N6VGVONC1MQlh0NTByMVRaSUpodmY1czFBbVBWRVM5M3A2dEI5eWJLSVV2V24wUHI1aXl0YXp1QkVPOUo0VTNGMGs?oc=5",
+          "published_at": "Sat, 02 Jan 2027 04:25:00 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Middle East conflict threatens Tyrone petrol and household costs as global oil prices soar",
           "title_ja": "世界的な原油価格の高騰により、中東紛争がチロンのガソリンと家計のコストを脅かす",
           "source_name": "www.omaghnow.co.uk",
           "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM05PTExZMlgzTXNPM2RJcDlYNWdtZy1nWTVHVXhyVXhGVHNLelNIQlVZRk9iZUNEQWNWek80bldoRGpPbWkwQncxejZyT01CTkJCczBNdlVlNkdsaHBJQ3VHNHpSZjJMbmlVdkhwMVM4cUxCY0F3U2lGRzFzTVU1NHBWLVFmUm1CTm5EcWpDenJhQmNFQzlSa181elMyVWcyNW5Bamw3b3lHZHR5bzZrSnZFRmFCakti?oc=5",
           "published_at": "Sat, 02 Jan 2027 00:18:00 GMT",
-          "lang": "en",
-          "tags": []
-        },
-        {
-          "title_original": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-          "title_ja": "原油価格の高騰はイラン戦争の経済的損失を思い出させる",
-          "source_name": "The New York Times",
-          "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
-          "published_at": "Thu, 31 Dec 2026 12:08:49 GMT",
           "lang": "en",
           "tags": []
         }
@@ -327,7 +325,7 @@
           "title_ja": "データによると、2026年には政治的暴力が増加した。今年はさらに悪化する可能性があります。",
           "source_name": "The Washington Post",
           "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZk9PZ2QtelVmSTRYVkh3OHhsaVVwRGxGd180VlZHOG1zMUFIS3VDSjNaSGlSeGlHekswS1pKVkptdEFEMUsyLTlpeXdRbVEzWHY0TkQwd0VmU213NkIwd3pxN1piU1hjMFVRSVlNQ01FS0VYenpzTi1JUnczZ3lyQWxTN25UY0NHZjYxVHFFVjRzZm5yRnd4Z0ZqX3hqMXJsaG9meXAxWjNIWmhzSFpFc3J0Zw?oc=5",
-          "published_at": "Sat, 02 Jan 2027 04:12:33 GMT",
+          "published_at": "Sat, 02 Jan 2027 05:07:56 GMT",
           "lang": "en",
           "tags": []
         },
@@ -355,6 +353,15 @@
       "label": "コンゴ民主共和国東部",
       "items": [
         {
+          "title_original": "コンゴ紛争、１カ月間の停戦合意 エボラ出血熱の流行地で支援促進",
+          "title_ja": "コンゴ紛争、１カ月間の停戦合意 エボラ出血熱の流行地で支援促進",
+          "source_name": "山陽新聞",
+          "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5My1BcDR1MHdhSnIzdWEzUWxLOTRuMFVVVHlLSXpqSklycGhVb0NpcnMxeWRIUzdfYkVFQmcxaGhOMm1OMjJzQXVrTjM5ajlPSTMwd2hmTTI?oc=5",
+          "published_at": "Fri, 01 Jan 2027 13:24:00 GMT",
+          "lang": "ja",
+          "tags": []
+        },
+        {
           "title_original": "コンゴ紛争、1カ月間の停戦合意 エボラ出血熱の流行地で支援促進",
           "title_ja": "コンゴ紛争、1カ月間の停戦合意 エボラ出血熱の流行地で支援促進",
           "source_name": "北海道新聞デジタル",
@@ -378,15 +385,6 @@
           "source_name": "クラウドファンディング - READYFOR",
           "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXQmpwVlRWcFV4d3RRZlFQN3RlY2c1RmxpVk03eUlZRjFLS1hOZHYwMXZLbFc0RndQNG1ZZjlfZmE3d3VwOHhIaHNVUHZUak0tdWgxdA?oc=5",
           "published_at": "Fri, 01 Jan 2027 01:32:46 GMT",
-          "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "コンゴ紛争、1カ月間の停戦合意 エボラ出血熱の流行地で支援促進 (共同通信)",
-          "title_ja": "コンゴ紛争、1カ月間の停戦合意 エボラ出血熱の流行地で支援促進 (共同通信)",
-          "source_name": "Yahoo!ニュース",
-          "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnUxN2lqQUdIN0dhTG15ZDdrVnRSY3JLQUYwazFEcGZ2bFl0Vk5GSGpDMGUxYXM0ZXBRbmdFelZaTjNDX2J6RUI5cGltMzRydGV3TGEtOGJyUUJZZldBWTNhN1ByNUhWUGJfcElYVFU4Sm1CX29RNlVVNHhHM2NlY1RJNG1JQy1IZWI1dnp3?oc=5",
-          "published_at": "Fri, 01 Jan 2027 13:21:06 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -495,7 +493,7 @@
           "title_ja": "日本の原油・ナフサの代替調達は持続する？ 安定供給を巡る2つのリスク 野村證券エコノミストが解説",
           "source_name": "野村證券",
           "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tb1JuLVB0dC01bjFWY2JHdWN4LW9CZGZIWEVZbWI4eFNBOXZQdlE2RDNBRFpWNVNMTERQRnJGZlVrZ09iNmVWcHEzWU9RSEM4emZGQmUzUk00aEF3cG53?oc=5",
-          "published_at": "Thu, 01 Jan 1970 00:00:00 GMT",
+          "published_at": "Wed, 30 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -520,11 +518,11 @@
           ]
         },
         {
-          "title_original": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念",
-          "title_ja": "原油先物小幅高、ホルムズ海峡の船舶攻撃で供給懸念",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLMEplNkJNbHFMMExHcllwb3VHVE4xVVBub0NnQ2dMcWN3RzN2R0cxY2NPNU05dzFWbzZJdWt0UU02VXpEODFScnpIUVVINWgyVlBPWjdZZTN0LUJRZlBYTWw3OWhLWGEwQ1JHWWltd3BYb016U2czYjdUZ0szN0U?oc=5",
-          "published_at": "Tue, 29 Dec 2026 02:16:00 GMT",
+          "title_original": "イラン再攻撃で国際原油価格が高騰…北海ブレント原油は100ドル突破か",
+          "title_ja": "イラン再攻撃で国際原油価格が高騰…北海ブレント原油は100ドル突破か",
+          "source_name": "매일경제",
+          "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BV0dmaE10cWFJY3hMUjhwXzN2V3RDUjNnRkhlNGJSeG9NLVBQYmtLWHBMa3NyLWszSl81cmZpenJGdHhxR29HQm9CbTVWMWc?oc=5",
+          "published_at": "Sat, 02 Jan 2027 04:56:26 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -540,6 +538,15 @@
           ]
         },
         {
+          "title_original": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
+          "title_ja": "米軍はホルムズ海峡のイランの島に「あらゆる爆弾の母」と呼ばれる爆弾を投下したと発表",
+          "source_name": "KOB 4",
+          "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVUJmdmY5SVBDV0NnRFpSMnY0bjNhM3puZzNxbGk0UU91NTVVcXBqbFdXMnB0cmZuMlVhRzBHbHNsTzFGNXFRRzd1Y2RzNFBMLVJ4VFZZbXA1SlhORmktOGlWdmppNU0tMV9FLTdYZWFySkFWS1dJcVJydnZKSk1WZ2wwc1pIalUxYmFXMW9tZHdPdV9Wc09KcFZLWEhVQW0zOG9RREJ1b3B6OGNXU3NaVkJEbDhNWFVnVzZXRlhvOUZ3a2RoRlBJTWd0ZWxiUGkzbmRGSTlhWDVSZEJKc0E?oc=5",
+          "published_at": "Sat, 02 Jan 2027 02:42:56 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
           "title_original": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
           "title_ja": "ホルムズ海峡を迂回するパイプラインは中東原油の重要な出口となる",
           "source_name": "U.S. Energy Information Administration (EIA) (.gov)",
@@ -549,15 +556,6 @@
           "tags": [
             "インフラ"
           ]
-        },
-        {
-          "title_original": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
-          "title_ja": "米軍はホルムズ海峡のイランの島に「あらゆる爆弾の母」と呼ばれる爆弾を投下したと発表",
-          "source_name": "KOB 4",
-          "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVUJmdmY5SVBDV0NnRFpSMnY0bjNhM3puZzNxbGk0UU91NTVVcXBqbFdXMnB0cmZuMlVhRzBHbHNsTzFGNXFRRzd1Y2RzNFBMLVJ4VFZZbXA1SlhORmktOGlWdmppNU0tMV9FLTdYZWFySkFWS1dJcVJydnZKSk1WZ2wwc1pIalUxYmFXMW9tZHdPdV9Wc09KcFZLWEhVQW0zOG9RREJ1b3B6OGNXU3NaVkJEbDhNWFVnVzZXRlhvOUZ3a2RoRlBJTWd0ZWxiUGkzbmRGSTlhWDVSZEJKc0E?oc=5",
-          "published_at": "Sat, 02 Jan 2027 02:42:56 GMT",
-          "lang": "en",
-          "tags": []
         }
       ]
     },
@@ -699,11 +697,11 @@
           "tags": []
         },
         {
-          "title_original": "Analysis: China courts the world’s most war-torn country in bid for ocean access",
-          "title_ja": "分析：中国は海洋アクセスを求めて世界で最も戦争で荒廃した国に法廷を開く",
-          "source_name": "Heartlander News",
-          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaG9ieTBHQjM2RWF1MjFrb0o4aU9lOV9LYVRRc1dGaEhPQmFBeFp4a0llVkphMU5hTkE3UGtwUlV3SFpjWTBBeW1TQ0k0dm5TdmlRZXd5SWdrenBXVEJfYXd1czU3NFFNUWR5d2dCZ3F1b1NHUkNCVFBUYTVhamFvSUw5Wjl1WnlEZ3hUOG9lNW43QTcwZmMwVGNJWjlwc2NSZDVwcDI4QWlBTmc?oc=5",
-          "published_at": "Wed, 30 Dec 2026 15:58:51 GMT",
+          "title_original": "China Explored Military Footholds Near India, Pentagon Report Says",
+          "title_ja": "中国がインド近くの軍事拠点を探索、国防総省の報告書が指摘",
+          "source_name": "IndiaWest",
+          "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMEFJUHJpV1VVSW9pR3RVZVN4N1pTTlpVQVA5TlJtMGExVjZMbjRKRjVkUjhpN29NV2N4M0dJWWtETGZGelpyLW5WVC1ULW9RU3dacjlmSjN6WjdXUVdLWjVyY1FiNHhSVzE1VkV1cGd6ai1EdUJNYkJfQmhDNE1HV3FVSFQ4VlVpanBhSVFsWWxBQQ?oc=5",
+          "published_at": "Fri, 01 Jan 2027 16:48:45 GMT",
           "lang": "en",
           "tags": []
         }
@@ -823,21 +821,12 @@
           "tags": []
         },
         {
-          "title_original": "ウクライナ穀物収穫量、来年は半減も 黒海の港湾封鎖で＝農業相",
-          "title_ja": "ウクライナ穀物収穫量、来年は半減も 黒海の港湾封鎖で＝農業相",
-          "source_name": "Reuters",
-          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUV83aFA0NXVuZ0h1N0x3R2lqamZpZEhsWGV6LXZ1amJXTGlKOHZwZVNpc1hiMW1icEpRMWlNdWdsTXhmVmFfYThsSXlLX0NFcE5YRzlOWkpRZXI4NFRxcHBQd1BQZ29pclphajhSWkVFcGJueTk4RkJOTXZyQW5IbFFseVRTQQ?oc=5",
-          "published_at": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "title_original": "シカゴ穀物市場、小麦が続落 黒海経由の輸出再開への期待感が相場を圧迫",
+          "title_ja": "シカゴ穀物市場、小麦が続落 黒海経由の輸出再開への期待感が相場を圧迫",
+          "source_name": "産経ニュース",
+          "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TTUZiaGloek50NDBEcUp1SHR3WHdQQTM4LTk4Vm5ENnl5WGlVVkJZRi1uTHVhU2Y3SnlOSldPVFRMYTBmQzVRM1E2eTYwY0x3T1NpMDdfbDN5RXl3N0FHMWZKcVFXNUI4N3l3Z2VNUnp4ZFY4cUE?oc=5",
+          "published_at": "Sat, 26 Sep 2026 07:00:00 GMT",
           "lang": "ja",
-          "tags": []
-        },
-        {
-          "title_original": "Ukraine's farmers struggle to sell harvest amid war, drought",
-          "title_ja": "ウクライナの農家、戦争と干ばつの中、収穫物を売るのに苦労している",
-          "source_name": "DW.com",
-          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORHhTb1g1R2RIRzUybW9xc0dNb1RrSXdIaG5IV0Z2MlFfVFJVejdNX0dzR01ZbldSekw2eXdzaWNWcERvbF9DTjgwUGNWYjVKY0poQWlEeXduSUNkVGMydVNZQzdpZXpQUFVDLTdOY25jLVFVTFdtalBPMVQ4U0UxbHR0N1BFYV93V2p5a25Wc1MwRk9wVlHSAZYBQVVfeXFMUFRKWkxxcW5ua0xhTTBOLWt4S3dqdTZUUTIzbGJFT1RoLTUycDAwVG5uZ21SdFdVNlhkbC02azZOZ20wbkdvczE4UlpITDcwbGJ0dUllaVhXdDJISk9sb3JRTTZSTlduYkw3QUdYMHRvWTJnSjlTYVNuM0VaaHlhXzJyLUF1RWFKMTRHdG1jSXlERVZRMnZn?oc=5",
-          "published_at": "Fri, 01 Jan 2027 07:55:20 GMT",
-          "lang": "en",
           "tags": []
         },
         {
@@ -850,11 +839,20 @@
           "tags": []
         },
         {
-          "title_original": "Chevron CEO Says Depleted Crude Oil Buffers Could Lead to Higher Prices",
-          "title_ja": "シェブロンCEO、原油バッファーの枯渇が価格上昇につながる可能性があると発言",
+          "title_original": "Ukraine's farmers struggle to sell harvest amid war, drought",
+          "title_ja": "ウクライナの農家、戦争と干ばつの中、収穫物を売るのに苦労している",
+          "source_name": "DW.com",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORHhTb1g1R2RIRzUybW9xc0dNb1RrSXdIaG5IV0Z2MlFfVFJVejdNX0dzR01ZbldSekw2eXdzaWNWcERvbF9DTjgwUGNWYjVKY0poQWlEeXduSUNkVGMydVNZQzdpZXpQUFVDLTdOY25jLVFVTFdtalBPMVQ4U0UxbHR0N1BFYV93V2p5a25Wc1MwRk9wVlHSAZYBQVVfeXFMUFRKWkxxcW5ua0xhTTBOLWt4S3dqdTZUUTIzbGJFT1RoLTUycDAwVG5uZ21SdFdVNlhkbC02azZOZ20wbkdvczE4UlpITDcwbGJ0dUllaVhXdDJISk9sb3JRTTZSTlduYkw3QUdYMHRvWTJnSjlTYVNuM0VaaHlhXzJyLUF1RWFKMTRHdG1jSXlERVZRMnZn?oc=5",
+          "published_at": "Fri, 01 Jan 2027 07:55:20 GMT",
+          "lang": "en",
+          "tags": []
+        },
+        {
+          "title_original": "Russian Western Oil Exports Curbed by Bad Weather, Drones",
+          "title_ja": "ロシア西側石油輸出、悪天候とドローンで抑制",
           "source_name": "EnergyNow.com",
-          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjVCYnExdHM4dnlfdTVHblFtdks1SjJ5Y2p0d0c5V2lXbzdIaGJkbm5kVnFWY2dSYl9IVEJtVU1fZEVyc0FYbi1CT1NZOEpNS3pVT3kwRTJOS1I5dFNmVUNVQnRHM25ORWtxek9hLWRCSnRTR1VsS3JhLW5YMlBESGxrdkp0dklaT2xJNkYxNEdrcjEtVE5LcDdhMm9OYWJFRjZfVw?oc=5",
-          "published_at": "Fri, 01 Jan 2027 14:09:44 GMT",
+          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN05HRnVxQUM4UG1nbGpBQUNZNWN3WGhRZkJkTWJmRDlyNWFNRGsyYlliUjBLaW1mM1BkMG5pa1BBTllHa2VfODZwX3hFdy1rZnl4MXlZODQ4Unl3SVlaSVFDaUlmMGJSZmk4S1FUajVXbVhmUE1FdmplWUVlMFBLQ1RHby01WXRfN2F6dXQyTDI?oc=5",
+          "published_at": "Fri, 01 Jan 2027 14:10:53 GMT",
           "lang": "en",
           "tags": []
         }
@@ -956,7 +954,7 @@
           "title_ja": "中国がレアアース輸出禁止を検討か、トランプはAI半導体規制法案に難色──米中貿易休戦は半年延長",
           "source_name": "Yahoo!ニュース",
           "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TYy1VV0tuSnZKZXd4WExKaUNvWkFDQ1ZHYjcwcHZjdTRYTTBFa1JEQk0yRTJPd3V5bkg5eTV6X1NVUGpIOFo5U0UtTWtsR1Q1QjJVSU53LXZKYXVIZDlubHpiMThtYUNtMDFHcFg3d0EzSG5FQnJYb3ZyRTNqWkk?oc=5",
-          "published_at": "Thu, 24 Dec 2026 01:45:00 GMT",
+          "published_at": "Thu, 24 Dec 2026 08:00:00 GMT",
           "lang": "ja",
           "tags": []
         },
@@ -974,7 +972,7 @@
           "title_ja": "中国が重要鉱物の輸出規制を強化する中、日本は2027年から深海レアアース採掘に資金提供",
           "source_name": "DW.com",
           "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTFLNDk0MTJtcy05N1dMOHR1QVhNTWswRzBDRFlGbFBSZl9XbWtkYzJxenQwRE1MbmxDdjlIZGtId3JUaEthQnRFaEhPU0RyVEVBRnNGaGNDQ18tX21hNlN3a1RWcnk3NS1VR3AwNHhNMVFOMjhucEdRejhGdHp6YtIBgAFBVV95cUxQQWlNTkQ4TGU0RXZFY0VRZXN2LVA5cUluRjJyZ1lVSnhVWlgzN0F6U3pud3ZvdnhSa0lSMGFoYUV1SlBlREhhUVJJWDJzSS03eVZtakJ4LUR0N05KbjItM1Y5TThaQmYyZVVZWlZMc2J1M1dzdXFud3hnclFwQU5BYw?oc=5",
-          "published_at": "Fri, 01 Jan 2027 12:25:38 GMT",
+          "published_at": "Fri, 01 Jan 2027 16:25:38 GMT",
           "lang": "en",
           "tags": [
             "規制・制裁"
